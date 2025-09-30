@@ -7,5 +7,6 @@ Go to:
   - [Newsletter Preparation](https://github.com/Camshron/markdownprojects/wiki/Newsletter-Preparation)
   - [Outlook](https://github.com/Camshron/markdownprojects/wiki/Outlook)
   - [Sharepoint](https://github.com/Camshron/markdownprojects/wiki/Sharepoint)
+  - [Sitecore](https://github.com/Camshron/markdownprojects/wiki/Sitecore)
 
 # Technology Onboarding
