@@ -1,5 +1,3 @@
-# Newsletter Preparation
-
 ## Salesforce
 
 ### 1.  Navigate to Email Studio
