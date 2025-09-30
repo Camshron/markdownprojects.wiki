@@ -3,5 +3,5 @@ Go to:
 # MD Student News
   - [Access & Apps](https://github.com/Camshron/markdownprojects/wiki/Access-&-Applications)
   - [Branding Guidelines](https://github.com/Camshron/markdownprojects/wiki/Branding-Guidelines)
-
+  - [Newsletter Preparation](https://github.com/Camshron/markdownprojects/wiki/Newsletter-Preparation)
 # Technology Onboarding
