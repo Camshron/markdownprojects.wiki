@@ -1,5 +1,3 @@
-# SharePoint
-
 ## Login  
 
 - Go to [MD Student News SharePoint](https://indiana.sharepoint.com/sites/MedNet-MDSN).  
