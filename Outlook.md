@@ -1,5 +1,3 @@
-# Outlook
-
 ## Organize Email Submissions
 
 - Open the MDS News inbox.
