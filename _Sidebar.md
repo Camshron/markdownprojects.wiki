@@ -8,5 +8,6 @@ Go to:
   - [Outlook](https://github.com/Camshron/markdownprojects/wiki/Outlook)
   - [Sharepoint](https://github.com/Camshron/markdownprojects/wiki/Sharepoint)
   - [Sitecore](https://github.com/Camshron/markdownprojects/wiki/Sitecore)
+  - [Smartsheet](https://github.com/Camshron/markdownprojects/wiki/Smartsheet)
 
 # Technology Onboarding
