@@ -1,5 +1,3 @@
-# Smartsheet
-
 ## How to Fill Out the Editorial Calendar
 
 1. Status Text
