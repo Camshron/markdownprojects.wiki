@@ -1,4 +1,4 @@
-Welcome to the markdownprojects wiki!
+Welcome to my Markdown Projects Wiki!
 
 You will see all of the tutorial documents that I have created in this space.
 
