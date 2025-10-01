@@ -53,8 +53,9 @@ Below is just a sample of some of the guidelines:
 - First reference: **Nick McLain, MD, PhD.**
 - Later references: use last name only: **McLain wrote this…**
 - Job titles:  
-   >**Before the name** → *capitalize*:  
+   **Before the name** → *capitalize*:  
     > *Communications Specialist Nick McLain*  
-   >**After the name** → *lowercase*:  
+   
+   **After the name** → *lowercase*:  
     > *Nick McLain, communications specialist, said that…*
   
