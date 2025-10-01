@@ -28,7 +28,7 @@ Below is just a sample of some of the guidelines:
 ## 📰 Headlines
 - Headlines use **sentence case**:  
   > “Nick disagrees with Strat Comm team”  
-  >**not**  
+  _**Not**_  
   > “Nick Disagrees With Strat Comm Team”
 - For MD Student News items, add the phase to the headline:  
   **“Phase 3: Select Transitions 3 track today”**
