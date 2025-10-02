@@ -19,5 +19,4 @@ Go to:
   - [Assisting New Employees with Initial Log-In](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Assisting-New-Employees-with-Initial-Log-In)
   - [Granting Printer Access to New Employees](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Granting-Printer-Access-to-New-Employees)
   - [Assigning a Phone Number to a New Employee](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Assigning-a-Phone-Number-to-a-New-Employee)
-  - [Phone Number Assignment & 911 Acknowledgement](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Phone-Number-Assignment-&-911-Acknowledgement)
-  - [Notify the Employee](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Notify-the-Employee)
+ 
