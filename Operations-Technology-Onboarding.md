@@ -1,8 +1,11 @@
 ## Table of Contents
-- [Purpose](#purpose)
-- [Responsibilities](#Responsibilities)
-- [Definitions](#Definitions)
-- [Setting Up New Employee Workspace](#Setting-Up-New-Employee-Workspace)
+- [Purpose](##purpose)
+- [Responsibilities](##Responsibilities)
+- [Definitions](##Definitions)
+  - [Setting Up New Employee Workspace](###Setting-Up-New-Employee-Workspace)
+  - [Assign a Computer to a New Employee](##Assign-a-Computer-to-a-New-Employee)
+
+
 
 ## Purpose
 
