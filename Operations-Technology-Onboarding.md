@@ -8,11 +8,14 @@ To document the the step-by-step process for setting up a new employee's workspa
 - Assisting with initial log-in.  
 - Providing printer access, and assigning a phone number.
 
+---
 ## Responsibilities
 
 **Role:** Curriculum Data Coordinator
 
 **Primary Responsibility:** Oversee and complete all onboarding workspace setup tasks.
+
+---
 
 ## Definitions
 
@@ -28,6 +31,8 @@ To document the the step-by-step process for setting up a new employee's workspa
 **Eduroam**
 : The standard Wi-Fi connection on the Indiana University Campus, IU Indianapolis, Regional Campuses, and many other universities in the United States and worldwide.
 
+---
+
 ### Setting Up New Employee Workspace
 
 1. Prepare Office Space
@@ -41,6 +46,8 @@ To document the the step-by-step process for setting up a new employee's workspa
 2. Device Connectivity
    - Verify that all devices connect and are operational.
 
+---
+
 ### Assign a Computer to a New Employee
 
 1. Confirm Equipment Information.
@@ -48,6 +55,8 @@ To document the the step-by-step process for setting up a new employee's workspa
    - Confirm the Service Tag (ST #) with the new employee.
 2. Update Lifecycle Tracking.
    - Enter and confirm user and laptop information in the Lifecycle Tracking Guide. Access the guide via the designated platform.
+
+---
 
 ### Assisting New Employees with Initial Log-In
 
@@ -61,12 +70,16 @@ To document the the step-by-step process for setting up a new employee's workspa
 2. Verification
    - Ensure that the employee has successfully logged into their laptop.
 
+---
+
 ### Granting Printer Access to New Employees
 
 See [[printersetup]] for more information
 
 > ⚠️**Note:** If the employee still does not have access, after setup, contact [htshelp@iu.edu](htshelp@iu.edu) for assistance.
-  
+
+---  
+
 ### Assigning a Phone Number to a New Employee
 
 1. Access Telecom Services Request
@@ -91,9 +104,13 @@ See [[printersetup]] for more information
 
 4. **Click** Submit.
 
+--- 
+
 ### Phone Number Assignment & 911 Acknowledgement
 
 1. You will be notified by **CAITS** once the new phone number has been assigned.
+
+--- 
 
 ### Notify the Employee
 
@@ -107,4 +124,4 @@ See [[printersetup]] for more information
 
 - Visit the [911 Acknowledgement Form](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911).
 
----
+
