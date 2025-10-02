@@ -23,7 +23,7 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 ##### Stakeholders Version (One email)
 
-> ⚠️ **Exception:** Not sent between Christmas and New Year and reduced number of emails between June and July due to lack of entries.
+> ⚠️ **Exception:** Not sent between Christmas and New Year and reduced number of emails between June and July due to lack of entries.⚠️
 
 **Faculty & Staff Data Extensions:**
 
@@ -39,7 +39,7 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 ##### Phase-Specific Versions (Four Emails)
 
-> ⚠️**Important:** We don’t want students to unsubscribe, so these emails should use the transactional template.
+> ⚠️**Important:** We don’t want students to unsubscribe, so these emails should use the transactional template.⚠️
 
 **Phase 1 Year 1 Data Extension:**
 
@@ -98,7 +98,7 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 Send every Tuesday at 3:00 PM ET.
 
-> ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June and July due to lack of entries.
+> ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June and July due to lack of entries.⚠️
 
 Template: **Commercial template**
 
