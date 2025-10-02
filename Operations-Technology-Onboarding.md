@@ -81,8 +81,9 @@ See [[printersetup]] for more information
 
 ---  
 
-### Assigning a Phone Number to a New Employee
+### Phone Access
 
+#### Assigning phone number
 1. Access Telecom Services Request
      - [Navigate to Telecom Services Request](https://uits.iu.edu/services/wifi-and-networks/telecommunications/index.html).
 2. Complete Service Request
@@ -107,13 +108,13 @@ See [[printersetup]] for more information
 
 --- 
 
-### Phone Number Assignment & 911 Acknowledgement
+#### Phone Number Assignment & 911 Acknowledgement
 
 1. You will be notified by **CAITS** once the new phone number has been assigned.
 
 --- 
 
-### Notify the Employee
+#### Notify the Employee
 
 1. Send the assigned phone number to the employee.
 2. Instruct the employee to complete the 911 Acknowledgement using one of the methods below:
