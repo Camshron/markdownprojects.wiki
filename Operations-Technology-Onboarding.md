@@ -2,7 +2,7 @@
 - [Purpose](#purpose)
 - [Responsibilities](#Responsibilities)
 - [Definitions](#Definitions)
-- [Setting Up New Employee Workspace](#Setting)
+- [Setting Up New Employee Workspace](#Setting_Up_New_Employee_Workspace)
 
 ## Purpose
 
