@@ -1,6 +1,6 @@
 ## Table of Contents
-- [Scope & Definitions](#purpose)
-- Onboarding Procedure
+- [Scope & Definitions](#Purpose)
+- Onboarding Procedure(#Onboarding-Procedure)
   - [Setting Up New Employee Workspace](#Setting-Up-New-Employee-Workspace)
   - [Assign a Computer to a New Employee](#Assign-a-Computer-to-a-New-Employee)
   - [Assisting New Employees with Initial Log-In](#Assisting-New-Employees-with-Initial-Log-In)
@@ -43,6 +43,9 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 **Eduroam**
 : The standard Wi-Fi connection on the Indiana University Campus, IU Indianapolis, Regional Campuses, and many other universities in the United States and worldwide.
+
+---
+## Onboarding Procedure
 
 ---
 
