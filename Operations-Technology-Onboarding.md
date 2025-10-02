@@ -1,6 +1,6 @@
 ## Table of Contents
 - [Scope & Definitions](#Purpose)
-- Onboarding Procedure(#Onboarding-Procedure)
+- [Onboarding Procedure](#Onboarding-Procedure)
   - [Setting Up New Employee Workspace](#Setting-Up-New-Employee-Workspace)
   - [Assign a Computer to a New Employee](#Assign-a-Computer-to-a-New-Employee)
   - [Assisting New Employees with Initial Log-In](#Assisting-New-Employees-with-Initial-Log-In)
