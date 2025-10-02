@@ -1,3 +1,9 @@
+## Table of Contents
+- [Purpose](#purpose)
+- [Responsibilities](#Responsibilities)
+- [Definitions](#Definitions)
+- [Setting Up New Employee Workspace](#Setting Up New Employee Workspace)
+
 ## Purpose
 
 To document the the step-by-step process for setting up a new employee's workspace.
