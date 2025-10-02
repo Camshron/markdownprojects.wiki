@@ -83,47 +83,40 @@ See [[printersetup]] for more information
 
 ### Phone Access
 
-#### Assigning phone number
-1. Access Telecom Services Request
-     - [Navigate to Telecom Services Request](https://uits.iu.edu/services/wifi-and-networks/telecommunications/index.html).
-2. Complete Service Request
-     - **Click** on Internal Services Requests.
-     - **Select** Internal to IU.
-3. Initiate a Teams Calls Service Request
-   - **Click** on Teams Calls Service Request.
-   - **Fill out** the Teams Calls Service Request with the following values.
+**Steps to Assign and Activate a Phone Number for a New Employee:**
 
-    | Field| Entry|
-    |------|------|
-    |Submitted For| Another User|
-    |Account Number| 1280098|
-    |Campus| IN-Indianapolis|
-    |New phone number needed?|Yes|
-    |Equipment| No - We just use headsets|
-    |USB Type| Only required if requesting a phone|
-    |Equipment Delivery| Only required if requesting a phone|
-    |Details| Include building and office/cubicle number|
+1. **Assigning Phone Number**  
+   - Access Telecom Services Request: [Navigate to Telecom Services Request](https://uits.iu.edu/services/wifi-and-networks/telecommunications/index.html)  
+   - Complete Service Request:  
+     - **Click** on Internal Services Requests  
+     - **Select** Internal to IU  
+   - Initiate a Teams Calls Service Request:  
+     - **Click** on Teams Calls Service Request  
+     - **Fill out** the request with these values:
 
-4. **Click** Submit.
+        | Field | Entry |
+        |-------|-------|
+        | Submitted For | Another User |
+        | Account Number | 1280098 |
+        | Campus | IN-Indianapolis |
+        | New phone number needed? | Yes |
+        | Equipment | No - We just use headsets |
+        | USB Type | Only required if requesting a phone |
+        | Equipment Delivery | Only required if requesting a phone |
+        | Details | Include building and office/cubicle number |
 
---- 
+   - **Click** Submit
 
-#### Phone Number Assignment & 911 Acknowledgement
+2. **Phone Number Assignment & 911 Acknowledgement**  
+   - You will be notified by **CAITS** once the new phone number has been assigned  
+   - Instruct the employee to complete the 911 Acknowledgement using one of the methods below:  
 
-1. You will be notified by **CAITS** once the new phone number has been assigned.
+     > ⚠️**Important: Activation Delayed Until Complete**  
+     > The assigned phone number will **not be activated** until the employee completes the 911 Acknowledgement form
 
---- 
+   - **Direct Link:** [911 Acknowledgement Form](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911)
 
-#### Notify the Employee
-
-1. Send the assigned phone number to the employee.
-2. Instruct the employee to complete the 911 Acknowledgement using one of the methods below:
- 
->    Important: Activation Delayed Until Complete
-    The assigned phone number will **not be activated** until the employee completes the 911 Acknowledgement form.
-
-**Direct Link:**
-
-- Visit the [911 Acknowledgement Form](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911).
+3. **Notify the Employee**  
+   - Send the assigned phone number to the employee
 
 
