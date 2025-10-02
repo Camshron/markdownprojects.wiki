@@ -14,3 +14,4 @@ Go to:
 
   - [911 Acknowledgement](https://github.com/Camshron/markdownprojects/wiki/911-Acknowledgement)
   - [Assigning a Laptop](https://github.com/Camshron/markdownprojects/wiki/Assigning-Computers-to-New-Employees)
+  - [Assisting with Initial Laptop Login](https://github.com/Camshron/markdownprojects/wiki/Assisting-with-Login-for-New-Laptop)
