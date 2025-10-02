@@ -10,7 +10,8 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ## Responsibilities
 
-**Role:** Curriculum Data Coordinator</br>
+**Role:** Curriculum Data Coordinator
+
 **Primary Responsibility:** Oversee and complete all onboarding workspace setup tasks.
 
 ## Definitions
