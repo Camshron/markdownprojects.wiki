@@ -1,12 +1,13 @@
 ## Table of Contents
 - [Scope & Definitions](#purpose)
-- [Setting Up New Employee Workspace](#Setting-Up-New-Employee-Workspace)
-- [Assign a Computer to a New Employee](#Assign-a-Computer-to-a-New-Employee)
-- [Assisting New Employees with Initial Log-In](#Assisting-New-Employees-with-Initial-Log-In)
-- [Granting Printer Access to New Employees](#Granting-Printer-Access-to-New-Employees)
-- [Assigning a Phone Number to a New Employee](#Assigning-a-Phone-Number-to-a-New-Employee)
-- [Phone Number Assignment & 911 Acknowledgement](#Phone-Number-Assignment-&-911-Acknowledgement)
-- [Notify the Employee](#Notify-the-Employee)
+- Onboarding Procedure
+  - [Setting Up New Employee Workspace](#Setting-Up-New-Employee-Workspace)
+  - [Assign a Computer to a New Employee](#Assign-a-Computer-to-a-New-Employee)
+  - [Assisting New Employees with Initial Log-In](#Assisting-New-Employees-with-Initial-Log-In)
+  - [Granting Printer Access to New Employees](#Granting-Printer-Access-to-New-Employees)
+  - [Assigning a Phone Number to a New Employee](#Assigning-a-Phone-Number-to-a-New-Employee)
+  - [Phone Number Assignment & 911 Acknowledgement](#Phone-Number-Assignment-&-911-Acknowledgement)
+  - [Notify the Employee](#Notify-the-Employee)
 
 
 
