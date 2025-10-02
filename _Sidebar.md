@@ -11,3 +11,5 @@ Go to:
   - [Smartsheet](https://github.com/Camshron/markdownprojects/wiki/Smartsheet)
 
 # Operations Technology Onboarding
+
+ - [Technology Onboarding-New Employees](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Setting-Up-New-Employee-Workspace) 
