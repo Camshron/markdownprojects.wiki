@@ -1,4 +1,4 @@
-
+# Branding Guidelines
 
 To learn more about the IU branding guidelines visit the  
 [Indiana University Branding Guide](https://medicine.iu.edu/style-guide).  
