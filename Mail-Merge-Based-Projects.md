@@ -86,17 +86,29 @@ This is useful if you are going to create address labels or name labels that wil
 
  1. Create a list of names in Excel.
  2. Create columns
-   - Name
-   - Title 
-   - Department
+    - Name
+    - Title 
+    - Department
  3. **Save As** and close the sheet.
-   - It is quite possible that you send someone a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.  
+    - It is quite possible that you send someone a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.  
  4. Open a Word document
-   - Click the **Mailing Tab**
-   - Click **Start Mail Merge**
-   - Click **Labels**
-     - Assuming you are using Avery labels, select Label Vendor **Avery US Labels.**
-   - Select **Self Adhesive Name Badge.**
+    - Click the **Mailing Tab**
+    - Click **Start Mail Merge**
+    - Click **Labels**
+      - Assuming you are using Avery labels, select Label Vendor **Avery US Labels.**
+    - Select **Self Adhesive Name Badge.**
+ 5. Click **Select Recipients.**
+ 6. Click **Use An Existing List.**
+ 7. Click **OK** on the next screen.
+ 8. Click **Insert Merge Field.**
+ 9. Click **Next: Preview Your Email Message**
+ 10. Click **Complete the Merge.**
+ 11. When you complete the mail merge and send the emails, you will have no indication that anything happened nor will you receive a SENT email in your mailbox, so it is in your best interest to add your name and email address to the list. 
+
+---
+ > **Note:**
+---
+
  
 
  
