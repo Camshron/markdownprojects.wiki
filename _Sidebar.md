@@ -1,7 +1,7 @@
 Go to:
 
 # MD Student News
-- [Applications](https://github.com/Camshron/markdownprojects/wiki/)
+- [Applications](https://github.com/Camshron/markdownprojects/wiki/MD-Student-News-Wiki#Applications)
  
 
 # Operations Technology Onboarding
