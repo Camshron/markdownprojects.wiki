@@ -101,7 +101,7 @@ See [[printersetup]] for more information
 2. Instruct the employee to complete the 911 Acknowledgement using one of the methods below:
 
 ---    
-> **Important:** Activation Delayed Until Complete. The assigned phone number will **not be activated** until the employee completes the 911 Acknowledgement form.
+> ⚠️**Important:** Activation Delayed Until Complete. The assigned phone number will **not be activated** until the employee completes the 911 Acknowledgement form.
 ---
 **Direct Link:**
 
