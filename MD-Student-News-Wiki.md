@@ -93,9 +93,9 @@ Below is just a sample of some of the guidelines:
   **“Phase 3: Select Transitions 3 track today”**
 
 
-> ---
+ ---
 > ⚠️**Exception:** Events for the calendar can use **Title Case** since they are proper names.
-> ---
+ ---
 
 
 ### 👉 Call to Action
