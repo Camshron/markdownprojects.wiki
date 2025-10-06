@@ -6,9 +6,13 @@ Curriculum Data Coordinator
 
 ## Definitions
 **Concatenate**: Formula that combines fields in Excel.
+
 **Delimited**: Uses special characters to tell Excel where to split values into two or more columns.
+
 **Mail Merge**: The automatic addition of names and addresses from a database to letters and envelopes to facilitate sending mail, especially advertising to many addresses.
-**Text-to-Columns: Separates the text in one column to many columns.
+
+**Text-to-Columns**: Separates the text in one column to many columns.
+
 
 ## Tutorials
 This group is a list of projects you may be asked to do. Part 1 (below), while not a project, is an important skill that will help you organize the projects.
@@ -60,6 +64,42 @@ This is useful if you are going to create address labels or name labels that wil
     - Assuming you are using Avery labels, select Label Vendor Avery US Labels
     - Select Self Adhesive name badge.
 
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/880dcd3b-4446-4256-bb30-89d01f361b98" />
+
+ 8. Click **Select Recipients**
+    - Click **Use an existing list.**
+    - Click **Ok** on the next screen.
+ 9. Click **Insert Merge Field**
+    - Add fields that you need and adjust them according to how you want them to look.
+
+<img width="300" height="277" alt="image" src="https://github.com/user-attachments/assets/87425535-e498-44dd-a083-62b46916c6b6" />
+
+ 10. Click **Update Labels**
+    - You will notice that the other labels will populate.
+    - If you need to make other changes, only edit the first field.
+    - Click **Update Labels** to see the changes.
+ 11. Click **Finish & Merge**
+ 12. Click **Print Documents**
+ 13. Make sure you have added the Avery Labels to the printer before clicking **Print**.
+
+### Creating Name Badges
+
+ 1. Create a list of names in Excel.
+ 2. Create columns
+   - Name
+   - Title 
+   - Department
+ 3. **Save As** and close the sheet.
+   - It is quite possible that you send someone a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.  
+ 4. Open a Word document
+   - Click the **Mailing Tab**
+   - Click **Start Mail Merge**
+   - Click **Labels**
+     - Assuming you are using Avery labels, select Label Vendor **Avery US Labels.**
+   - Select **Self Adhesive Name Badge.**
+ 
+
+ 
 
 
 
