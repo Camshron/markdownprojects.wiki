@@ -5,10 +5,13 @@ Curriculum Data Coordinator
 
 ## Definitions
 >**Concatenate** – Formula that combines fields in Excel.
+>
 >**Delimited** – Uses special characters to tell Excel where to split values into two or more columns.
->**Mail Merge** –  the automatic addition of names and addresses from a database to letters and and envelopes to facilitate sending mail, especially advertising, to many addresses.
+>
+>**Mail Merge** –  the automatic addition of names and addresses from a database to letters and and envelopes to facilitate sending mail, especially >advertising, to many addresses.
+>
 >**Text-to-Columns** – Separates the text in one column to many columns.
-
+>
 ### Tutorials
 This group is a list of projects you may be asked to do. Part 1 (below), while not a project, is an important skill that will help you organize the projects.
 
