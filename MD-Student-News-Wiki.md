@@ -54,8 +54,11 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 
 - You may receive a follow-up email from IU’s CRM team with required trainings. Please complete them as instructed.
 
-<!---Page 1 End-->---
+<!---Page 1 End-->
+---
+
 <!---Page 2 Start-->
+
 ## Branding Guidelines
 
 To learn more about the IU branding guidelines visit the  
