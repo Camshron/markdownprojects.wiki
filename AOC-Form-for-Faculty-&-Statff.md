@@ -16,15 +16,15 @@
      - Check the box to indicate if you have done so.  
      - Do not submit an AOC until you have discussed it with the student.
 4. Add Competency and Comments:
-  - Competency
-  - Additional competencies to address? [Checkbox]
+   - Competency
+   - Additional competencies to address? [Checkbox]
      - Click the checkbox.
      - Add up to two more competencies if needed.
-  - Issuer Comments
+   - Issuer Comments
 5. Upload a Word document with additional comments or other supporting materials. 
-  - If you choose to upload further documentation, use the naming convention below. 
-  - Suggested Naming convention for the file  
+   - If you choose to upload further documentation, use the naming convention below. 
+   - Suggested Naming convention for the file  
      - Ex. ```AOC_JS_1-30-25.docx```
-  - The suggested file name is short for Area of Concern, followed by the student’s initials and the current date.  
+   - The suggested file name is short for Area of Concern, followed by the student’s initials and the current date.  
 6. Click **Submit**
  
