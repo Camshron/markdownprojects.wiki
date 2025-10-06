@@ -1,3 +1,0 @@
-- Nick McLain - Commmunications Specialist
-- Joel Smith - Curriculum Data Coordinator/Comms Backup/Technical Documentation
-- Trace Leapley - Multimedia Specialist
