@@ -100,10 +100,9 @@ See [[printersetup]] for more information
 1. Send the assigned phone number to the employee.
 2. Instruct the employee to complete the 911 Acknowledgement using one of the methods below:
 
-!!! Note 
-    Important: Activation Delayed Until Complete
-    The assigned phone number will **not be activated** until the employee completes the 911 Acknowledgement form.
-
+---    
+> **Important:** Activation Delayed Until Complete. The assigned phone number will **not be activated** until the employee completes the 911 Acknowledgement form.
+---
 **Direct Link:**
 
 - Visit the [911 Acknowledgement Form](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911).
