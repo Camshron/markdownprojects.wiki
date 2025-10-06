@@ -140,5 +140,5 @@ This is useful if you are going to create address labels or name labels that wil
 5. Create an additional Blank column and copy the column that you just created.
 6. Paste the information into the new column using Values Only
 7. Once you have those Values only copied over, it should be safe to delete the column where you entered formulas.
-  - You will no longer need the formula field.
+   - You will no longer need the formula field.
 
