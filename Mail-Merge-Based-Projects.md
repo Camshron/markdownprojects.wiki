@@ -34,36 +34,33 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 
 #### Mail Merge for Labels 
 This is useful if you are going to create address labels or name labels that will go on an object to identify whose items they are.
-1.	Create a list of names in Excel.
-a.	Create columns.
-•	Examples
-•	Name
-•	Title
-•	Department
-2.	Click Save As and close the sheet.
-3.	It is quite possible that you will receive a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.
-4.	Open a Word Document
-5.	Click the Mailing tab.
-6.	Click Start Mail Merge
-7.	Click Labels
-a.	Assuming you are using Avery labels, select Label Vendor Avery US Labels
-b.	Select Self Adhesive name badge.
- Figure 6 – Mail-merge options.
-8.	Click Select Recipients
-a.	Click Use an existing list.
-b.	Click OK on the next screen.
-9.	Click Insert Merge Field
-a.	Add fields that you need and adjust them according to how you want them to look.
- 
-Figure 7 – Mail-merge field options.
-10.	Click Update Labels
-a.	You will notice that the other labels will populate.
-b.	If you need to make other changes, only edit the first field.
-c.	Click Update Labels to see the changes.
-11.	Click Finish & Merge
-12.	Click Print Documents
-13.	Make sure you have added the Avery Labels to the printer before clicking Print.
-C.	Creating Name Badges 
+1. Create a list of names in Excel.
+    - Create columns.
+      - Examples
+      - Name
+      - Title
+      - Department
+2. Click Save As and close the sheet.
+3. It is quite possible that you will receive a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.
+4. Open a Word Document
+5. Click the Mailing tab.
+6. Click Start Mail Merge
+7. Click Labels
+   - Assuming you are using Avery labels, select Label Vendor Avery US Labels
+8. Select Self Adhesive name badge.
+9. Click Select Recipients
+10. Click Use an existing list.
+11. Click OK on the next screen.
+12. Click Insert Merge Field
+    - Add fields that you need and adjust them according to how you want them to look.
+11. Click Update Labels
+    - You will notice that the other labels will populate.
+    - If you need to make other changes, only edit the first field.
+    - Click Update Labels to see the changes.
+11. Click Finish & Merge
+12. Click Print Documents
+13. Make sure you have added the Avery Labels to the printer before clicking Print.
+#### Creating Name Badges 
 1.	Create a list of names in Excel. 
 2.	Create columns.
 •	Name
