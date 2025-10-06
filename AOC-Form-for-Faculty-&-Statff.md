@@ -1,5 +1,5 @@
 ---
-> ⚠️**Note:**There is no **Save for Later** option - you must have all the information that you intend to share ready before submitting. Fields marked with > a red asterisk are required.
+> ⚠️**Note:** There is no **Save for Later** option - you must have all the information that you intend to share ready before submitting. Fields marked with > a red asterisk are required.
 ---
 1. [Go to the form.](https://app.smartsheet.com/b/form/b7badc12ab6142d1b2751ecd2b5a357c) 
 2. Fill out the Student Information:  
