@@ -3,8 +3,6 @@ To share tips on various Microsoft Office-based products.
 ## Responsibilities
 Curriculum Data Coordinator
 
-
-
 ## Definitions
 **Concatenate** – Formula that combines fields in Excel.
 
@@ -88,68 +86,59 @@ This is useful if you are going to create address labels or name labels that wil
 21. Make sure you have added the Avery Labels to the printer before clicking Print.
 
 #### Mail Merge for Sending Emails
-1.	Open a Word document.
-2.	Click the Mailings tab, then click Start Mail Merge
-a.	Select Step-by-Step Mail Merge Wizard. 
-b.	Select E-Mail Messages, then click Next: Starting Document.
-c.	Select Use the current document and type, or copy/paste the body of the email.
-d.	Click Next: Select Recipients, then Use an existing list.
-e.	Browse to find the Excel list of people to whom you want to send the email.
-f.	Select Use an existing list and then browse for the file.
-g.	Click Next: Write your message (assuming you have not added the message already).
-h.	Enter the message, then add your merge fields.
-i.	Click Next: Preview Your Email Message.
-j.	Click Complete the Merge.
-3.	When you complete the mail merge and send the emails, you will have no indication that anything happened nor will you receive a SENT email in your mailbox, so it is in your best interest to add your name and email address to the list. 
+1. Open a Word document.
+2. Click the Mailings tab, then click Start Mail Merge
+3. Select Step-by-Step Mail Merge Wizard. 
+4. Select E-Mail Messages, then click Next: Starting Document.
+5. Select Use the current document and type, or copy/paste the body of the email.
+6. Click Next: Select Recipients, then Use an existing list.
+7. Browse to find the Excel list of people to whom you want to send the email.
+8. Select Use an existing list and then browse for the file.
+9. Click Next: Write your message (assuming you have not added the message already).
+10. Enter the message, then add your merge fields.
+11. Click Next: Preview Your Email Message.
+12. Click Complete the Merge.
+13. When you complete the mail merge and send the emails, you will have no indication that anything happened nor will you receive a SENT email in your mailbox, so it is in your best interest to add your name and email address to the list. 
+
 ---
-> Note: Since you’ve already attained the skills necessary to do this task from the other functions shown in this document, I have removed some of the steps in these processes.
+> ⚠️ Note: Since you’ve already attained the skills necessary to do this task from the other functions shown in this document, I have removed some of the steps in these processes.
 ---
-II.	Useful Formulas
-A.	Important Things to Know About Formulas
-1.	When entering formulas, always enter them in upper case.
-2.	When you have new data from a formula, remember not to delete the source data until you have pasted the latest data to another column as a value.
-3.	Note that the formula column still has a formula in it even though it shows the updated data.
+
+### Useful Formulas
+
+#### Important Things to Know About Formulas
+
+1. When entering formulas, always enter them in upper case.
+2. When you have new data from a formula, remember not to delete the source data until you have pasted the latest data to another column as a value.
+3. Note that the formula column still has a formula in it even though it shows the updated data.
+4. Copy the data from the formula field.
+5. Paste the formula field to a third column as a value.
  
-Figure 10 - New column shows new data, but double clicking shows the formula.
-4.	Copy the data from the formula field.
-5.	Paste the formula field to a third column as a value.
+#### PROPER Formula 
+1. When you receive a list of names sometimes names will be in all capital letters. This formula changes all the lettering to sentence case.
+2. Write the formula in column C.
+3. ```=PROPER(B1)```  
+4. Now the field is in proper sentence case.
  
-Figure  9  - Third row as value.
-B.	PROPER Formula 
-1.	When you receive a list of names sometimes names will be in all capital letters. This formula changes all the lettering to sentence case.
-2.	Write the formula in column C.
-3.	=PROPER(B1)  
-4.	Now the field is in proper sentence case.
+
+#### TRIM Formula
+1. You use the TRIM function in Excel to remove extra spaces from text. It deletes all leading, trailing, and in-between spaces except for a single space character between words. 
+2. You will start writing the Trim formula in column B.
+3. ```=TRIM(A2)```
+4. Drag the bottom right corner of the green box down to use the formula on the other names.
+5. Now you have a new name field where there are no extra spaces.
  
-Figure 12 - PROPER formula
- 
-Figure 13 - New field with the correct case.
-C.	TRIM Formula
-1.	You use the TRIM function in Excel to remove extra spaces from text. It deletes all leading, trailing, and in-between spaces except for a single space character between words. 
-2.	You will start writing the Trim formula in column B.
- 
-Figure 14 - Example of unnecessary blank space.
-3.	=TRIM(A2)
- 
-Figure 15 - TRIM formula
-4.	Drag the bottom right corner of the green box down to use the formula on the other names.
-5.	Now you have a new name field where there are no extra spaces.
- 
-Figure 16 - New name field
-D.	CONCATENATE Formula
-1.	Add a new Empty column to the student list and title it “Full name.”
-2.	In the first open cell type =CONCATENATE (A2, “ “, B2, “ “, C2)
-•	The quotation marks must have a space between them for there to be spaces in the name.
-•	This will combine the names with spaces.
-•	Adjust the cell references accordingly if they are not in the exact order shown above.
- 
-Figure 17 - Excel Concatenate
- 
-Figure 18 - Result of Concatenate
-2.	Go to the bottom right of the cell where you combined the first name, then click and drag it down to the end of the student list.
-3.	Now, the formula has filled in the full name of every student. This is a field that you will use for the mail merge process.
-4.	Create an additional Blank column and copy the column that you just created.
-5.	Paste the information into the new column using Values Only
-6.	Once you have those Values only copied over, it should be safe to delete the column where you entered formulas.
-•	You will no longer need the formula field.
+
+#### CONCATENATE Formula
+1. Add a new Empty column to the student list and title it “Full name.”
+2. In the first open cell type ```=CONCATENATE (A2, “ “, B2, “ “, C2)```
+   - The quotation marks must have a space between them for there to be spaces in the name.
+   - This will combine the names with spaces.
+   - Adjust the cell references accordingly if they are not in the exact order shown above.
+3. Go to the bottom right of the cell where you combined the first name, then click and drag it down to the end of the student list.
+4. Now, the formula has filled in the full name of every student. This is a field that you will use for the mail merge process.
+5. Create an additional Blank column and copy the column that you just created.
+6. Paste the information into the new column using Values Only
+7. Once you have those Values only copied over, it should be safe to delete the column where you entered formulas.
+  - You will no longer need the formula field.
 
