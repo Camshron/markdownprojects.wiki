@@ -96,7 +96,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 13. When you complete the mail merge and send the emails, you will have no indication that anything happened nor will you receive a SENT email in your mailbox, so it is in your best interest to add your name and email address to the list. 
 
 ---
-> ⚠️ Note: Since you’ve already attained the skills necessary to do this task from the other functions shown in this document, I have removed some of the steps in these processes.
+> ⚠️ **Note:** Since you’ve already attained the skills necessary to do this task from the other functions shown in this document, I have removed some of the steps in these processes.
 ---
 
 ### Useful Formulas
