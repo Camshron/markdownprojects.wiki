@@ -4,7 +4,9 @@ Go to:
 - [Applications](https://github.com/Camshron/markdownprojects/wiki/MD-Student-News-Wiki#Applications)
 - [Salesforce Access](https://github.com/Camshron/markdownprojects/wiki/MD-Student-News-Wiki#Salesforce-Access)
 - [Branding Guidelines](https://github.com/Camshron/markdownprojects/wiki/MD-Student-News-Wiki#Branding-Guidelines)
- 
+- [Newsletter Preparation](https://github.com/Camshron/markdownprojects/wiki/MD-Student-News-Wiki#Newsletter-Preparation)
+- [Newsletter Preparation](https://github.com/Camshron/markdownprojects/wiki/MD-Student-News-Wiki#Newsletter-Preparation)
+
 
 # Operations Technology Onboarding
  
