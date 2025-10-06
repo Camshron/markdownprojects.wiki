@@ -1,4 +1,5 @@
 <!---Page 1 Start-->
+
 For most of these applications, access can be requested by emailing the listed contacts. Salesforce, however, requires completion of an online tutorial before access is granted.  
 
 ## Applications 
@@ -99,8 +100,7 @@ Below is just a sample of some of the guidelines:
 - Instead, be explicit:  
   > “Class of 2027: Read more about upcoming Phase 2 scheduling guidelines.”
 
-!!! Note
-    There are helpful lists online with action verbs you can use.
+> ⚠️**Note:** There are helpful lists online with action verbs you can use.
 
 ### 🎓 Titles
 
