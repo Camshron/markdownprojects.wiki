@@ -56,6 +56,7 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 - You may receive a follow-up email from IU’s CRM team with required trainings. Please complete them as instructed.
 
 <!---Page 1 End-->
+
 ---
 
 <!---Page 2 Start-->
@@ -91,9 +92,11 @@ Below is just a sample of some of the guidelines:
 - For MD Student News items, add the phase to the headline:  
   **“Phase 3: Select Transitions 3 track today”**
 
+
 > ---
 > ⚠️**Exception:** Events for the calendar can use **Title Case** since they are proper names.
 > ---
+
 
 ### 👉 Call to Action
 
@@ -102,9 +105,11 @@ Below is just a sample of some of the guidelines:
 - Instead, be explicit:  
   > “Class of 2027: Read more about upcoming Phase 2 scheduling guidelines.”
 
+
 > ---
 > ⚠️**Note:** There are helpful lists online with action verbs you can use.
 > ---
+
 
 ### 🎓 Titles
 
@@ -147,9 +152,11 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 ##### Stakeholders Version (One email)
 
+
 > ---
 > ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June-July due to lack of entries.
 > ---
+
 
 **Faculty & Staff Data Extensions:**
 
@@ -165,9 +172,11 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 ##### Phase-Specific Versions (Four Emails)
 
+
 > ---
 > ⚠️**Important:** We don’t want students to unsubscribe, so these emails should use the transactional template.
 > ---
+
 
 **Phase 1 Year 1 Data Extension:**
 
@@ -226,9 +235,11 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 Send every Tuesday at 3:00 PM ET.
 
+
 > ---
 > ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June and July due to lack of entries.
 > ---
+
 
 Template: **Commercial template**
 
