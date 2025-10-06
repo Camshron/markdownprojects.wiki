@@ -1,7 +1,7 @@
 Go to:
 
 # MD Student News
-
+- [Applications](#Applications)
  
 
 # Operations Technology Onboarding
