@@ -15,6 +15,5 @@ Go to:
 
 # Operations Technology Onboarding
  
-- [Scope & Definitions](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Purpose)
-- [Onboarding Procedure](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding#Onboarding-Procedure)
+
  
