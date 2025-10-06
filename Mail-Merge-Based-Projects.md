@@ -61,37 +61,33 @@ This is useful if you are going to create address labels or name labels that wil
 12. Click Print Documents
 13. Make sure you have added the Avery Labels to the printer before clicking Print.
 #### Creating Name Badges 
-1.	Create a list of names in Excel. 
-2.	Create columns.
-•	Name
-•	Title
-•	Department
-3.	Save As and close the sheet.
-i.	It is quite possible that you send someone a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.
-4.	Open a Word Document
-a.	Click the Mailing tab.
-b.	Click Start Mail Merge
-c.	Click Labels
-•	Assuming you are using Avery labels, select Label Vendor “Avery US Labels.”
-d.	Select Self Adhesive name badge.
- 
-Figure 8 - Label Option
-5.	Click Select Recipients
-a.	Click Use an existing list.
-b.	Click OK on the next screen.
-6.	Click Insert Merge Field
-a.	Add fields that you need and adjust them according to how you want them to look.
-7.	Example: 
- 
-Figure 9 - Merge Fields
-8.	Click Update Labels
-a.	You will notice that the other labels will populate.
-b.	If you need to make other changes, only edit the first field.
-c.	Click Update Labels to see the changes.
-9.	Click Finish & Merge
-10.	Click Print Documents
-11.	Make sure you have added the Avery Labels to the printer before clicking Print.
-D.	Mail Merge for Sending Emails
+1. Create a list of names in Excel. 
+2. Create columns.
+    - Name
+    - Title
+    - Department
+3. Save As and close the sheet.
+    - It is quite possible that you send someone a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.
+4. Open a Word Document
+5. Click the Mailing tab.
+6. Click Start Mail Merge
+7. Click Labels
+8. Assuming you are using Avery labels, select Label Vendor “Avery US Labels.”
+9. Select Self Adhesive name badge.
+10. Click Select Recipients
+11. lick Use an existing list.
+12. Click OK on the next screen.
+13. Click Insert Merge Field
+14. Add fields that you need and adjust them according to how you want them to look.s
+15. Click Update Labels
+16. You will notice that the other labels will populate.
+17. If you need to make other changes, only edit the first field.
+18. Click Update Labels to see the changes.
+19. Click Finish & Merge
+20. Click Print Documents
+21. Make sure you have added the Avery Labels to the printer before clicking Print.
+
+#### Mail Merge for Sending Emails
 1.	Open a Word document.
 2.	Click the Mailings tab, then click Start Mail Merge
 a.	Select Step-by-Step Mail Merge Wizard. 
@@ -105,7 +101,9 @@ h.	Enter the message, then add your merge fields.
 i.	Click Next: Preview Your Email Message.
 j.	Click Complete the Merge.
 3.	When you complete the mail merge and send the emails, you will have no indication that anything happened nor will you receive a SENT email in your mailbox, so it is in your best interest to add your name and email address to the list. 
-4.	Note: Since you’ve already attained the skills necessary to do this task from the other functions shown in this document, I have removed some of the steps in these processes.
+---
+> Note: Since you’ve already attained the skills necessary to do this task from the other functions shown in this document, I have removed some of the steps in these processes.
+---
 II.	Useful Formulas
 A.	Important Things to Know About Formulas
 1.	When entering formulas, always enter them in upper case.
