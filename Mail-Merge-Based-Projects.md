@@ -4,60 +4,55 @@ To share tips on various Microsoft Office-based products.
 Curriculum Data Coordinator
 
 ## Definitions
-**Concatenate** – Formula that combines fields in Excel.
+>**Concatenate** – Formula that combines fields in Excel.
 
 **Delimited** – Uses special characters to tell Excel where to split values into two or more columns.
 
 **Mail Merge** –  the automatic addition of names and addresses from a database to letters and and envelopes to facilitate sending mail, especially advertising, to many addresses.
 
-**Text-to-Columns** – Separates the text in one column to many columns.
+>**Text-to-Columns** – Separates the text in one column to many columns.
 
 ### Tutorials
 This group is a list of projects you may be asked to do. Part 1 (below), while not a project, is an important skill that will help you organize the projects.
 
 #### Moving Data into Separate Cells in Excel (known as Text to Columns) 
-1. Sometimes, when you receive an Excel sheet with a list of names on it, you may need to pull the names apart into First, Middle, and Last names. Read on to learn how to do this.
-2. Insert about 3 or 4 blank rows between the name and the next column over.
-3. Highlight the row that you want to separate.
-4. Click the Data tab.
-5. Click Text to Columns
-6. Select Delimited (Default)
-7. Click Next
-8. Select the appropriate delimiters. In the case shown above, you would just need to select the space.
-9. Click next and then select either General Data format or Text.
-10. Click Finish and now you will have two separate columns.
-11. Be sure to label the new columns.
-12. Delete any empty columns if you have any.
+1. Prepare your sheet
+   - Insert 3–4 blank columns to the right of the name column.
+   - Label them First Name, Middle Name, and Last Name.
+2. Select your data
+   - Highlight the column that contains the full names.
+3. Use Text to Columns
+   - Go to the **Data** tab.
+   - Click **Text to Columns**.
+   - Choose **Delimited** (default) and click **Next**.
+4. Choose your delimiter
+   - Select **Space** (or another delimiter, if applicable).
+   - Click **Next**.
+5. Set the format and finish
+   - Choose **General** or **Text** as the data format.
+   - Click **Finish**.
+6. Clean up
+   - Review and adjust columns as needed.
+   - Delete any extra or empty columns.
  
 
 #### Mail Merge for Labels 
-This is useful if you are going to create address labels or name labels that will go on an object to identify whose items they are.
-1. Create a list of names in Excel.
-    - Create columns.
-      - Examples
-      - Name
-      - Title
-      - Department
-2. Click Save As and close the sheet.
-3. It is quite possible that you will receive a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.
-4. Open a Word Document
-5. Click the Mailing tab.
-6. Click Start Mail Merge
-7. Click Labels
-   - Assuming you are using Avery labels, select Label Vendor Avery US Labels
-8. Select Self Adhesive name badge.
-9. Click Select Recipients
-10. Click Use an existing list.
-11. Click OK on the next screen.
-12. Click Insert Merge Field
-    - Add fields that you need and adjust them according to how you want them to look.
-11. Click Update Labels
-    - You will notice that the other labels will populate.
-    - If you need to make other changes, only edit the first field.
-    - Click Update Labels to see the changes.
-11. Click Finish & Merge
-12. Click Print Documents
-13. Make sure you have added the Avery Labels to the printer before clicking Print.
+1. Prepare your Excel sheet:
+   - List all names and any other details you want on the labels (e.g., Title, Department).
+   - Save and close the sheet.
+2. Open Word and start mail merge:
+   - Go to the **Mailings** tab → **Start Mail Merge → Labels**.
+   - Select A**very US Labels → Self-Adhesive Name Badge**.
+3. Connect to your Excel list:
+   - Click **Select Recipients → Use an Existing List →** choose your Excel file → click OK.
+4. Insert and format fields:
+   - Click **Insert Merge Field** and add the columns you need. 
+   - Adjust formatting on the first label.
+   - Click **Update Labels** to apply to all labels.
+5. Finish and print:
+   - Click **Finish & Merge → Print Documents.**
+   - Ensure labels are loaded in your printer.
+
 #### Creating Name Badges 
 1. Create a list of names in Excel. 
 2. Create columns.
