@@ -325,7 +325,10 @@ Publication List: **Student Events**
    - Review all auto-responses carefully.
    - Look for any updates or revisions that may be hidden within automatic replies.
 
-<!---Page 5 End-->---
+<!---Page 5 End-->
+
+---
+
 <!---Page 6 Start-->
 ## SharePoint
 
@@ -378,7 +381,10 @@ Publication List: **Student Events**
    - Add the page link to the **Editorial Calendar**  
      - This is how we track all published stories and share with stakeholders  
 
-<!---Page 6 End-->---
+<!---Page 6 End-->
+
+---
+
 <!---Page 7 Start-->
 ## Sitecore
 
@@ -423,7 +429,10 @@ Going forward Sitecore will only be used on rare occassions. For most of our sub
 
    - You may need to wait on Strategic Communications approval for items to get published.
 
-<!---Page 7 End-->---
+<!---Page 7 End-->
+
+---
+
 <!---Page 8 Start-->
 ## Smartsheet
 
@@ -489,4 +498,6 @@ Going forward Sitecore will only be used on rare occassions. For most of our sub
 - [Joel Smith](mailto:joelsmit@iu.edu) - Curriculum Data Coordinator/Comms Backup
 - [Trace Leapley](mailto:tleapley@iu.edu) - Multimedia Specialist
 
-<!---Page 9 End-->---
+<!---Page 9 End-->
+
+---
