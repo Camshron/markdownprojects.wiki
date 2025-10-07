@@ -4,11 +4,11 @@
 ## 1. [Go to the form.](https://app.smartsheet.com/b/form/b7badc12ab6142d1b2751ecd2b5a357c) 
 
 ## 2. **Fill out the Student Information:**
-- [ ] Student University ID *(if known)*
-- [ ] Student First and Last Name
-- [ ] Student Email
-- [ ] Course / Clerkship / Elective / Other
-- [ ] Phase
+   - Student University ID *(if known)*
+   - Student First and Last Name
+   - Student Email
+   - Course / Clerkship / Elective / Other
+   - Phase
 
 ## 3. Fill out the Issuer Information: 
    - Who is issuing the AOC? 
