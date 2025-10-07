@@ -1,9 +1,13 @@
 ## Purpose
+
 To share tips on various Microsoft Office-based products.
+
 ## Responsibilities
+
 Curriculum Data Coordinator
 
 ## Definitions
+
 >**Concatenate** – Formula that combines fields in Excel.
 >
 >**Delimited** – Uses special characters to tell Excel where to split values into two or more columns.
@@ -13,72 +17,85 @@ Curriculum Data Coordinator
 >**Text-to-Columns** – Separates the text in one column to many columns.
 >
 ### Tutorials
+
 This group is a list of projects you may be asked to do. Part 1 (below), while not a project, is an important skill that will help you organize the projects.
 
 #### Moving Data into Separate Cells in Excel (known as Text to Columns) 
+
 1. Prepare your sheet
    - Insert 3–4 blank columns to the right of the name column.
    - Label them First Name, Middle Name, and Last Name.
+
 2. Select your data
    - Highlight the column that contains the full names.
+
 3. Use Text to Columns
    - Go to the **Data** tab.
    - Click **Text to Columns**.
    - Choose **Delimited** (default) and click **Next**.
+
 4. Choose your delimiter
    - Select **Space** (or another delimiter, if applicable).
    - Click **Next**.
+
 5. Set the format and finish
    - Choose **General** or **Text** as the data format.
    - Click **Finish**.
+
 6. Clean up
    - Review and adjust columns as needed.
    - Delete any extra or empty columns.
- 
 
 #### Mail Merge for Labels 
+
 1. Prepare your Excel sheet:
    - List all names and any other details you want on the labels (e.g., Title, Department).
    - Save and close the sheet.
+
 2. Open Word and start mail merge:
    - Go to the **Mailings** tab → **Start Mail Merge → Labels**.
    - Select A**very US Labels → Self-Adhesive Name Badge**.
+
 3. Connect to your Excel list:
    - Click **Select Recipients → Use an Existing List →** choose your Excel file → click OK.
+
 4. Insert and format fields:
    - Click **Insert Merge Field** and add the columns you need. 
    - Adjust formatting on the first label.
    - Click **Update Labels** to apply to all labels.
+
 5. Finish and print:
    - Click **Finish & Merge → Print Documents.**
    - Ensure labels are loaded in your printer.
 
-#### Creating Name Badges 
-1. Create a list of names in Excel. 
-2. Create columns.
-    - Name
-    - Title
-    - Department
-3. Save As and close the sheet.
-    - It is quite possible that you send someone a sheet of all the names you need to print so you will just need to create the extra columns as required to be on the name badge.
-4. Open a Word Document
-5. Click the Mailing tab.
-6. Click Start Mail Merge
-7. Click Labels
-8. Assuming you are using Avery labels, select Label Vendor “Avery US Labels.”
-9. Select Self Adhesive name badge.
-10. Click Select Recipients
-11. lick Use an existing list.
-12. Click OK on the next screen.
-13. Click Insert Merge Field
-14. Add fields that you need and adjust them according to how you want them to look.s
-15. Click Update Labels
-16. You will notice that the other labels will populate.
-17. If you need to make other changes, only edit the first field.
-18. Click Update Labels to see the changes.
-19. Click Finish & Merge
-20. Click Print Documents
-21. Make sure you have added the Avery Labels to the printer before clicking Print.
+#### Creating Name Badges
+
+**1. Prepare the Excel List**
+   - Create a new Excel sheet with the following columns:
+   **Name | Title | Department**
+   - Enter your data.
+   - Save and close the file.
+   - If you receive a pre-made list of names, add any missing columns needed for the badges.
+
+**2. Set Up the Mail Merge in Word**
+   - Open a new Word document.
+   - Go to Mailings → Start Mail Merge → Labels.
+   - Under Label Vendor, select Avery US Labels.
+   - Choose Self-Adhesive Name Badge and click OK.
+
+**3. Connect to the Excel List**
+  - Click Select Recipients → Use an Existing List.
+  - Choose your Excel file and click OK on the next screen.
+
+**4. Design the Badge Layout**
+  - Click Insert Merge Field to add fields such as Name, Title, and Department.
+  - Arrange and format them as you want them to appear on the badge.
+  - Click Update Labels to apply your design to all labels.
+
+**5. Preview and Print**
+  - To make edits, adjust only the first badge, then click Update Labels again.
+  - When ready, go to Finish & Merge → Print Documents.
+  - Make sure Avery name badge sheets are loaded into the printer before printing.
 
 #### Mail Merge for Sending Emails
 1. Open a Word document.
