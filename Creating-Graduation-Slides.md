@@ -17,7 +17,7 @@
 7. Convert all text to Benton Sans 
 
 ---
-> **Note:**  Benton Sans is a font that is an approved font for IU Branding 
+> ⚠️**Note:**  Benton Sans is a font that is an approved font for IU Branding 
 ---
 
 8. Save the updated list with a separate name so we have an original document to refer to if you make a mistake. 
@@ -64,7 +64,7 @@ The next step requires a mail merge so you will be moving on to Microsoft Word.
    - Repeat steps b through d. for a second residency (even if they do not have one). 
    - Last Line: Honorary 
 --- 
-> **Note:** the names of the fields may change, depending on who works on the Excel sheet 
+> ⚠️**Note:** the names of the fields may change, depending on who works on the Excel sheet 
 ---
 5. Click on the home tab. 
 
@@ -86,7 +86,7 @@ The next step requires a mail merge so you will be moving on to Microsoft Word.
    - Save the document. 
 
 ---
-> **Note:** See the document titled [Creating Name Badges](https://indiana-my.sharepoint.com/:w:/g/personal/joelsmit_iu_edu/EUCEd-utt1RDlSLBgpJKbeUBPJ2YVJxkyejaYjrcWQu0Ug?e=NNfF4z) for extra help on doing Mail Merges
+> ⚠️**Note:** See the document titled [Creating Name Badges](https://indiana-my.sharepoint.com/:w:/g/personal/joelsmit_iu_edu/EUCEd-utt1RDlSLBgpJKbeUBPJ2YVJxkyejaYjrcWQu0Ug?e=NNfF4z) for extra help on doing Mail Merges
 --
 
 ## Word - Outline Mode
