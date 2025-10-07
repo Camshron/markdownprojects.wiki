@@ -95,6 +95,7 @@ Below is just a sample of some of the guidelines:
 
  ---
 > ⚠️**Exception:** Events for the calendar can use **Title Case** since they are proper names.
+>
  ---
 
 
@@ -108,6 +109,7 @@ Below is just a sample of some of the guidelines:
 
  ---
 > ⚠️**Note:** There are helpful lists online with action verbs you can use.
+>
  ---
 
 
@@ -155,6 +157,7 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
  ---
 > ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June-July due to lack of entries.
+>
  ---
 
 
@@ -175,6 +178,7 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
  ---
 > ⚠️**Important:** We don’t want students to unsubscribe, so these emails should use the transactional template.
+>
  ---
 
 
@@ -238,6 +242,7 @@ Send every Tuesday at 3:00 PM ET.
 
  ---
 > ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June and July due to lack of entries.
+>
  ---
 
 
