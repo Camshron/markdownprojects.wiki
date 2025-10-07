@@ -19,15 +19,15 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 
 ### 1. Navigate to the access portal
 
-- Go to [Salesforce Marketing Cloud User Guide](https://salesforce.ucm.iu.edu)
+    - Go to [Salesforce Marketing Cloud User Guide](https://salesforce.ucm.iu.edu)
 
 ### 2. Locate the access request form
 
-- Scroll down to the **Getting access to Marketing Cloud** section.
+    - Scroll down to the **Getting access to Marketing Cloud** section.
 
 ### 3. Open the request form
 
-- Click on **Submit an access request form**, then select the **User access request form** button.
+    - Click on **Submit an access request form**, then select the **User access request form** button.
 
 **Complete the form as follows:**
 
@@ -42,18 +42,18 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 
 ### 4. Complete compliance requirements
 
-- Click on each of the Agreements and Tutorials and complete them.
+   - Click on each of the Agreements and Tutorials and complete them.
 
 - Once completed, use the dropdown to select:
     >“I have completed all required compliance tutorials and agreements.”
 
 ### 5. Submit your request
 
-- Scroll to the bottom of the page and click **Submit**.
+   - Scroll to the bottom of the page and click **Submit**.
 
 ### 6. Follow-up training
 
-- You may receive a follow-up email from IU’s CRM team with required trainings. Please complete them as instructed.
+   - You may receive a follow-up email from IU’s CRM team with required trainings. Please complete them as instructed.
 
 <!---Page 1 End-->
 
@@ -70,26 +70,26 @@ Below is just a sample of some of the guidelines:
 
 ### 📅 Dates
 
-- It is **Sept. 4** or **September 4**, not *September 4th* or *Sept. 4th*.
-- Preferably abbreviate the month if it's a full date: **Sept. 4, 2024**.
-- Usually spell it out if not a full date: **September 4**.
-- Exception in headlines: abbreviate months to keep them short.
-- If the date is in the current year, you don’t need to list the year.
+   - It is **Sept. 4** or **September 4**, not *September 4th* or *Sept. 4th*.
+   - Preferably abbreviate the month if it's a full date: **Sept. 4, 2024**.
+   - Usually spell it out if not a full date: **September 4**.
+   - Exception in headlines: abbreviate months to keep them short.
+   - If the date is in the current year, you don’t need to list the year.
 
 ### ⏰ Times
 
-- It is not *12 pm*. It is **Noon** or **noon**.
-- Standard style: **9 am ET** (not **9 a.m. ET**).
-- Don’t add zeros: **9 am ET**, (not **9:00 am ET**).
-- Always include time zone (prefer **ET**).
+   - It is not *12 pm*. It is **Noon** or **noon**.
+   - Standard style: **9 am ET** (not **9 a.m. ET**).
+   - Don’t add zeros: **9 am ET**, (not **9:00 am ET**).
+   - Always include time zone (prefer **ET**).
 
 ### 📰 Headlines
 
-- Headlines use **sentence case**:  
+  - Headlines use **sentence case**:  
   > “Nick disagrees with Strat Comm team”  
   _**Not**_  
   > “Nick Disagrees With Strat Comm Team”
-- For MD Student News items, add the phase to the headline:  
+  - For MD Student News items, add the phase to the headline:  
   **“Phase 3: Select Transitions 3 track today”**
 
 
@@ -100,9 +100,9 @@ Below is just a sample of some of the guidelines:
 
 ### 👉 Call to Action
 
-- Avoid headlines with no action:  
+   - Avoid headlines with no action:  
   > “Phase 2 scheduling guidelines.”  
-- Instead, be explicit:  
+   - Instead, be explicit:  
   > “Class of 2027: Read more about upcoming Phase 2 scheduling guidelines.”
 
 
@@ -113,9 +113,9 @@ Below is just a sample of some of the guidelines:
 
 ### 🎓 Titles
 
-- First reference: **Nick McLain, MD, PhD.**
-- Later references: use last name only: **McLain wrote this…**
-- Job titles:  
+   - First reference: **Nick McLain, MD, PhD.**
+   - Later references: use last name only: **McLain wrote this…**
+     - Job titles:  
    **Before the name** → *capitalize*:  
     > *Communications Specialist Nick McLain*  
 
@@ -131,18 +131,18 @@ Below is just a sample of some of the guidelines:
 
 ### 1.  Navigate to Email Studio
 
-- **Click** Email Studio in the main menu.
-- **Select** Content.
-- **Open** the folder labeled with the upcoming newsletter date.
+   - **Click** Email Studio in the main menu.
+   - **Select** Content.
+   - **Open** the folder labeled with the upcoming newsletter date.
 
 ### 2. Edit the Newsletter Draft
 
-- **Open** the newsletter document in the folder.
-  - Begin editing as needed.
+   - **Open** the newsletter document in the folder.
+      - Begin editing as needed.
 
 ### 3. Insert Content
 
-- Add the approved submissions from the editorial calendar into the newsletter draft.
+   - Add the approved submissions from the editorial calendar into the newsletter draft.
 
 ---
 
@@ -298,27 +298,27 @@ Publication List: **Student Events**
 
 ### 3. Organize Email Submissions
 
-- Open the MDS News inbox.
+   - Open the MDS News inbox.
 
-- Create a folder for each week's edition, using a clear naming convention.
+   - Create a folder for each week's edition, using a clear naming convention.
 
 **YYYY-MM-DD Edition:**
 
  > **Example:**
  > _2025-07-22 Edition_
 
-- Drag and drop submissions into the appropriate weekly folder.
+   - Drag and drop submissions into the appropriate weekly folder.
 
 ### 3. Handling Repeat Submissions
 
-- If a submission needs to be repeated in a future edition:
-  - Add the item to the editorial calendar for the desired week.
-  - Move a copy of the submission to that week's folder.
+   - If a submission needs to be repeated in a future edition:
+     - Add the item to the editorial calendar for the desired week.
+     - Move a copy of the submission to that week's folder.
 
 ### 4. Check for Updates
 
-- Review all auto-responses carefully.
-- Look for any updates or revisions that may be hidden within automatic replies.
+   - Review all auto-responses carefully.
+   - Look for any updates or revisions that may be hidden within automatic replies.
 
 <!---Page 5 End-->---
 <!---Page 6 Start-->
@@ -326,52 +326,52 @@ Publication List: **Student Events**
 
 ### 5. Login  
 
-- Go to [MD Student News SharePoint](https://indiana.sharepoint.com/sites/MedNet-MDSN).  
+   - Go to [MD Student News SharePoint](https://indiana.sharepoint.com/sites/MedNet-MDSN).  
 
 ### 6. Create a New News Post  
 
-- Click **+** New
-- Select **News Post**
+   - Click **+** New
+   - Select **News Post**
 
 ### 7. Select a template
 
-- Choose the **Blank template**  
-  - You can add a header image later  
+   - Choose the **Blank template**  
+      - You can add a header image later  
 
 ### 8. Create Post
 
-- Select **Create Post**
+   - Select **Create Post**
   
 ### 9. Add a title
 
-- Enter a title
-- Avoid punctuation such as **;  :**  and **-**  
+   - Enter a title
+   - Avoid punctuation such as **;  :**  and **-**  
 
 ### 10. Set the author  
 
-- Replace your name with **[mdsnews@iu.edu](mailto:mdsnews@iu.edu)**  
-  - Rare exceptions: you may use the actual author’s name  
+   - Replace your name with **[mdsnews@iu.edu](mailto:mdsnews@iu.edu)**  
+      - Rare exceptions: you may use the actual author’s name  
 
 ### 11. Add the article text  
 
-- Copy/paste from Microsoft Word with minimal reformatting  
+   - Copy/paste from Microsoft Word with minimal reformatting  
 
 ### 12. Turn off comments
 
-- Click the slider to **off**.
+   - Click the slider to **off**.
 
 ### 13. Configure Post Settings
 
-- Click **Page details**  
-- Click **Scheduling**  
-  - Set the schedule for **3:00 PM** on the newsletter release day.  
-- Select the relevant class year(s)  
-- Click **Save and Close**  
+   - Click **Page details**  
+   - Click **Scheduling**  
+      - Set the schedule for **3:00 PM** on the newsletter release day.  
+   - Select the relevant class year(s)  
+   - Click **Save and Close**  
 
 ### 14. Final Step  
 
-- Add the page link to the **Editorial Calendar**  
-  - This is how we track all published stories and share with stakeholders  
+   - Add the page link to the **Editorial Calendar**  
+     - This is how we track all published stories and share with stakeholders  
 
 <!---Page 6 End-->---
 <!---Page 7 Start-->
@@ -392,31 +392,31 @@ Going forward Sitecore will only be used on rare occassions. For most of our sub
 
 ### 2. Enter the Article Title
 
-- Avoid using punctuation such as **;** ,  **:**, and **-**
+   - Avoid using punctuation such as **;** ,  **:**, and **-**
 
 ### 3. Write a short teaser
 
-- I try to do no more than a single sentence
+   - I try to do no more than a single sentence
 
 ### 4. Paste in the content
 
-- From a formatting-stripped document like Notepad
+   - From a formatting-stripped document like Notepad
 
 ### 5. Make minor edits as needed
 
-- Major edits should be handled by the Communications Specialist
+   - Major edits should be handled by the Communications Specialist
 
 ### 6. Add the following Metadata
 
-- **Author:** Medical Student Education
-- **Categories:** MD Student News
-- **Tags**: MD Students, All Campuses
+   - **Author:** Medical Student Education
+   - **Categories:** MD Student News
+   - **Tags**: MD Students, All Campuses
 
 ### 7. Save the page
 
 ### 8. Publish the page
 
-- You may need to wait on Strategic Communications approval for items to get published.
+   - You may need to wait on Strategic Communications approval for items to get published.
 
 <!---Page 7 End-->---
 <!---Page 8 Start-->
