@@ -17,15 +17,15 @@ For most of these applications, access can be requested by emailing the listed c
 
 To request access to Salesforce Marketing Cloud, follow the steps below:
 
-### Navigate to the access portal
+### 1. Navigate to the access portal
 
 - Go to [Salesforce Marketing Cloud User Guide](https://salesforce.ucm.iu.edu)
 
-### Locate the access request form
+### 2. Locate the access request form
 
 - Scroll down to the **Getting access to Marketing Cloud** section.
 
-### Open the request form
+### 3. Open the request form
 
 - Click on **Submit an access request form**, then select the **User access request form** button.
 
@@ -40,18 +40,18 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 |**User Type**|Communications User Only|
 |**Requested Data Population**|Leave all boxes unchecked|
 
-### Complete compliance requirements
+### 4. Complete compliance requirements
 
 - Click on each of the Agreements and Tutorials and complete them.
 
 - Once completed, use the dropdown to select:
     >“I have completed all required compliance tutorials and agreements.”
 
-### Submit your request
+### 5. Submit your request
 
 - Scroll to the bottom of the page and click **Submit**.
 
-### Follow-up training
+### 6. Follow-up training
 
 - You may receive a follow-up email from IU’s CRM team with required trainings. Please complete them as instructed.
 
@@ -273,7 +273,7 @@ Publication List: **Student Events**
 
 ## Go to the [Livewhale Events Calendar](https://events.iu.edu/livewhale/)
 
-### Enter event information
+### 1. Enter event information
 
 #### Event Metadata
 
@@ -290,13 +290,13 @@ Publication List: **Student Events**
 
 ---
 
-### Click Save
+### 2. Click Save
 
 <!---Page 4 End-->---
 <!---Page 5 Start-->
 ## Outlook
 
-### Organize Email Submissions
+### 3. Organize Email Submissions
 
 - Open the MDS News inbox.
 
@@ -309,13 +309,13 @@ Publication List: **Student Events**
 
 - Drag and drop submissions into the appropriate weekly folder.
 
-### Handling Repeat Submissions
+### 3. Handling Repeat Submissions
 
 - If a submission needs to be repeated in a future edition:
   - Add the item to the editorial calendar for the desired week.
   - Move a copy of the submission to that week's folder.
 
-### Check for Updates
+### 4. Check for Updates
 
 - Review all auto-responses carefully.
 - Look for any updates or revisions that may be hidden within automatic replies.
@@ -324,43 +324,43 @@ Publication List: **Student Events**
 <!---Page 6 Start-->
 ## SharePoint
 
-### Login  
+### 5. Login  
 
 - Go to [MD Student News SharePoint](https://indiana.sharepoint.com/sites/MedNet-MDSN).  
 
-### Create a New News Post  
+### 6. Create a New News Post  
 
 - Click **+** New
 - Select **News Post**
 
-### Select a template
+### 7. Select a template
 
 - Choose the **Blank template**  
   - You can add a header image later  
 
-### Create Post
+### 8. Create Post
 
 - Select **Create Post**
   
-### Add a title
+### 9. Add a title
 
 - Enter a title
 - Avoid punctuation such as **;  :**  and **-**  
 
-### Set the author  
+### 10. Set the author  
 
 - Replace your name with **[mdsnews@iu.edu](mailto:mdsnews@iu.edu)**  
   - Rare exceptions: you may use the actual author’s name  
 
-### Add the article text  
+### 11. Add the article text  
 
 - Copy/paste from Microsoft Word with minimal reformatting  
 
-### Turn off comments
+### 12. Turn off comments
 
 - Click the slider to **off**.
 
-### Configure Post Settings
+### 13. Configure Post Settings
 
 - Click **Page details**  
 - Click **Scheduling**  
@@ -368,7 +368,7 @@ Publication List: **Student Events**
 - Select the relevant class year(s)  
 - Click **Save and Close**  
 
-### Final Step  
+### 14. Final Step  
 
 - Add the page link to the **Editorial Calendar**  
   - This is how we track all published stories and share with stakeholders  
