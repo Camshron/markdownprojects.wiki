@@ -19,15 +19,15 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 
 ### 1. Navigate to the access portal
 
-    - Go to [Salesforce Marketing Cloud User Guide](https://salesforce.ucm.iu.edu)
+   - Go to [Salesforce Marketing Cloud User Guide](https://salesforce.ucm.iu.edu)
 
 ### 2. Locate the access request form
 
-    - Scroll down to the **Getting access to Marketing Cloud** section.
+   - Scroll down to the **Getting access to Marketing Cloud** section.
 
 ### 3. Open the request form
 
-    - Click on **Submit an access request form**, then select the **User access request form** button.
+   - Click on **Submit an access request form**, then select the **User access request form** button.
 
 **Complete the form as follows:**
 
