@@ -296,7 +296,7 @@ Publication List: **Student Events**
 <!---Page 5 Start-->
 ## Outlook
 
-### 3. Organize Email Submissions
+### 1. Organize Email Submissions
 
    - Open the MDS News inbox.
 
@@ -309,13 +309,13 @@ Publication List: **Student Events**
 
    - Drag and drop submissions into the appropriate weekly folder.
 
-### 3. Handling Repeat Submissions
+### 2. Handling Repeat Submissions
 
    - If a submission needs to be repeated in a future edition:
      - Add the item to the editorial calendar for the desired week.
      - Move a copy of the submission to that week's folder.
 
-### 4. Check for Updates
+### 3. Check for Updates
 
    - Review all auto-responses carefully.
    - Look for any updates or revisions that may be hidden within automatic replies.
@@ -324,43 +324,43 @@ Publication List: **Student Events**
 <!---Page 6 Start-->
 ## SharePoint
 
-### 5. Login  
+### 1. Login  
 
    - Go to [MD Student News SharePoint](https://indiana.sharepoint.com/sites/MedNet-MDSN).  
 
-### 6. Create a New News Post  
+### 2. Create a New News Post  
 
    - Click **+** New
    - Select **News Post**
 
-### 7. Select a template
+### 3. Select a template
 
    - Choose the **Blank template**  
       - You can add a header image later  
 
-### 8. Create Post
+### 4. Create Post
 
    - Select **Create Post**
   
-### 9. Add a title
+### 5. Add a title
 
    - Enter a title
    - Avoid punctuation such as **;  :**  and **-**  
 
-### 10. Set the author  
+### 6. Set the author  
 
    - Replace your name with **[mdsnews@iu.edu](mailto:mdsnews@iu.edu)**  
       - Rare exceptions: you may use the actual author’s name  
 
-### 11. Add the article text  
+### 7. Add the article text  
 
    - Copy/paste from Microsoft Word with minimal reformatting  
 
-### 12. Turn off comments
+### 8. Turn off comments
 
    - Click the slider to **off**.
 
-### 13. Configure Post Settings
+### 9. Configure Post Settings
 
    - Click **Page details**  
    - Click **Scheduling**  
@@ -368,7 +368,7 @@ Publication List: **Student Events**
    - Select the relevant class year(s)  
    - Click **Save and Close**  
 
-### 14. Final Step  
+### 10. Final Step  
 
    - Add the page link to the **Editorial Calendar**  
      - This is how we track all published stories and share with stakeholders  
