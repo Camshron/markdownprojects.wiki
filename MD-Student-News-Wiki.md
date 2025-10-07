@@ -45,7 +45,7 @@ Complete the form as follows:
    - Click on each of the Agreements and Tutorials and complete them.
 
    - Once completed, use the dropdown to select:
-    >“I have completed all required compliance tutorials and agreements.”
+> “I have completed all required compliance tutorials and agreements.”
 
 5. Submit your request
 
@@ -86,9 +86,9 @@ Below is just a sample of some of the guidelines:
 ### 📰 Headlines
 
   - Headlines use **sentence case**:  
-  > “Nick disagrees with Strat Comm team”  
+> “Nick disagrees with Strat Comm team”  
   _**Not**_  
-  > “Nick Disagrees With Strat Comm Team”
+> “Nick Disagrees With Strat Comm Team”
   - For MD Student News items, add the phase to the headline:  
   **“Phase 3: Select Transitions 3 track today”**
 
@@ -119,10 +119,10 @@ Below is just a sample of some of the guidelines:
    - Later references: use last name only: **McLain wrote this…**
      - Job titles:  
    **Before the name** → *capitalize*:  
-    > *Communications Specialist Nick McLain*  
+> *Communications Specialist Nick McLain*  
 
    **After the name** → *lowercase*:  
-    > *Nick McLain, communications specialist, said that…*
+> *Nick McLain, communications specialist, said that…*
   
 <!---Page 2 End-->---
 <!---Page 3 Start-->
