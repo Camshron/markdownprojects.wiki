@@ -1,12 +1,12 @@
-## Purpose
+#### Purpose
 
 To share tips on various Microsoft Office-based products.
 
-## Responsibilities
+#### Responsibilities
 
 Curriculum Data Coordinator
 
-## Definitions
+#### Definitions
 
 >**Concatenate** – Formula that combines fields in Excel.
 >
@@ -16,11 +16,11 @@ Curriculum Data Coordinator
 >
 >**Text-to-Columns** – Separates the text in one column to many columns.
 >
-### Tutorials
+## Tutorials
 
 This group is a list of projects you may be asked to do. Part 1 (below), while not a project, is an important skill that will help you organize the projects.
 
-#### Moving Data into Separate Cells in Excel (known as Text to Columns) 
+### Moving Data into Separate Cells in Excel (known as Text to Columns) 
 
 1. Prepare your sheet
    - Insert 3–4 blank columns to the right of the name column.
@@ -46,7 +46,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
    - Review and adjust columns as needed.
    - Delete any extra or empty columns.
 
-#### Mail Merge for Labels 
+### Mail Merge for Labels 
 
 1. Prepare your Excel sheet:
    - List all names and any other details you want on the labels (e.g., Title, Department).
@@ -68,7 +68,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
    - Click **Finish & Merge → Print Documents.**
    - Ensure labels are loaded in your printer.
 
-#### Creating Name Badges
+### Creating Name Badges
 
 1. Prepare the Excel List
    - Create a new Excel sheet with the following columns:
@@ -97,7 +97,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
    - When ready, go to **Finish & Merge → Print Documents**.
    - Make sure Avery name badge sheets are loaded into the printer before printing.
 
-#### Mail Merge for Sending Emails
+### Mail Merge for Sending Emails
 
 1. Open a new or existing Word document.
 
@@ -124,9 +124,9 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 > ⚠️ **Note:** Since you’ve already attained the skills necessary to do this task from the other functions shown in this document, I have removed some of the steps in these processes.
 ---
 
-### Useful Formulas
+## Useful Formulas
 
-#### Important Things to Know About Formulas
+### Important Things to Know About Formulas
 
 1. When entering formulas, always enter them in upper case.
 
@@ -138,7 +138,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 
 5. Paste the formula field to a third column as a value.
  
-#### PROPER Formula 
+### PROPER Formula 
 
 1. When you receive a list of names sometimes names will be in all capital letters. This formula changes all the lettering to sentence case.
 
@@ -149,7 +149,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 4. Now the field is in proper sentence case.
  
 
-#### TRIM Formula
+### TRIM Formula
 
 1. You use the TRIM function in Excel to remove extra spaces from text. It deletes all leading, trailing, and in-between spaces except for a single space character between words. 
 
@@ -162,7 +162,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 5. Now you have a new name field where there are no extra spaces.
  
 
-#### CONCATENATE Formula
+### CONCATENATE Formula
 
 1. Add a new Empty column to the student list and title it “Full name.”
 
