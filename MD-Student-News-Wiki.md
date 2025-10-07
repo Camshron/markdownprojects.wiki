@@ -32,7 +32,7 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 **Complete the form as follows:**
 
 |Field|Entry/Selection|
-|-----|---------------|
+|------------|------------------|
 |**Username**|Enter your IU username (without @iu.edu)|
 |**Request Type**|Request Access|
 |**Include Comms Module Access (Marketing Cloud)**|Yes|
