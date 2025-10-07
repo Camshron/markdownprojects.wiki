@@ -29,7 +29,7 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 
    - Click on **Submit an access request form**, then select the **User access request form** button.
 
-**Complete the form as follows:**
+Complete the form as follows:
 
 |Field|Entry/Selection|
 |------------|------------------|
