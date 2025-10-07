@@ -84,18 +84,18 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
    - Choose **Self-Adhesive Name Badge** and click **OK**.
 
 3. Connect to the Excel List
-  - Click **Select Recipients → Use an Existing List**.
-  - Choose your Excel file and click **OK** on the next screen.
+   - Click **Select Recipients → Use an Existing List**.
+   - Choose your Excel file and click **OK** on the next screen.
 
 4. Design the Badge Layout
-  - Click **Insert Merge Field** to add fields such as Name, Title, and Department.
-  - Arrange and format them as you want them to appear on the badge.
-  - Click **Update Labels** to apply your design to all labels.
+   - Click **Insert Merge Field** to add fields such as Name, Title, and Department.
+   - Arrange and format them as you want them to appear on the badge.
+   - Click **Update Labels** to apply your design to all labels.
 
 5. Preview and Print
-  - To make edits, adjust only the first badge, then click **Update Labels** again.
-  - When ready, go to **Finish & Merge → Print Documents**.
-  - Make sure Avery name badge sheets are loaded into the printer before printing.
+   - To make edits, adjust only the first badge, then click **Update Labels** again.
+   - When ready, go to **Finish & Merge → Print Documents**.
+   - Make sure Avery name badge sheets are loaded into the printer before printing.
 
 #### Mail Merge for Sending Emails
 
@@ -167,9 +167,9 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 1. Add a new Empty column to the student list and title it “Full name.”
 
 2. In the first open cell type ```=CONCATENATE (A2, “ “, B2, “ “, C2)```
-   - The quotation marks must have a space between them for there to be spaces in the name.
-   - This will combine the names with spaces.
-   - Adjust the cell references accordingly if they are not in the exact order shown above.
+    - The quotation marks must have a space between them for there to be spaces in the name.
+    - This will combine the names with spaces.
+    - Adjust the cell references accordingly if they are not in the exact order shown above.
 
 3. Go to the bottom right of the cell where you combined the first name, then click and drag it down to the end of the student list.
 
