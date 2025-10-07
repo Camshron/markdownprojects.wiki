@@ -44,7 +44,7 @@ To request access to Salesforce Marketing Cloud, follow the steps below:
 
    - Click on each of the Agreements and Tutorials and complete them.
 
-- Once completed, use the dropdown to select:
+   - Once completed, use the dropdown to select:
     >“I have completed all required compliance tutorials and agreements.”
 
 5. Submit your request
