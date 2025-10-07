@@ -144,7 +144,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 
 2. Write the formula in column C.
 
-3. ```=PROPER(B1)```
+```=PROPER(B1)```
   
 4. Now the field is in proper sentence case.
  
@@ -155,7 +155,7 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 
 2. You will start writing the Trim formula in column B.
 
-3. ```=TRIM(A2)```
+```=TRIM(A2)```
 
 4. Drag the bottom right corner of the green box down to use the formula on the other names.
 
@@ -166,7 +166,8 @@ This group is a list of projects you may be asked to do. Part 1 (below), while n
 
 1. Add a new Empty column to the student list and title it “Full name.”
 
-2. In the first open cell type ```=CONCATENATE (A2, “ “, B2, “ “, C2)```
+2. In the first open cell type:
+     ```=CONCATENATE (A2, “ “, B2, “ “, C2)```
     - The quotation marks must have a space between them for there to be spaces in the name.
     - This will combine the names with spaces.
     - Adjust the cell references accordingly if they are not in the exact order shown above.
