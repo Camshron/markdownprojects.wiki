@@ -87,31 +87,31 @@ Below is just a sample of some of the guidelines:
 
   - Headlines use **sentence case**:  
 > “Nick disagrees with Strat Comm team”  
-  _**Not**_  
+
+_**Not**_  
+
 > “Nick Disagrees With Strat Comm Team”
   - For MD Student News items, add the phase to the headline:  
   **“Phase 3: Select Transitions 3 track today”**
 
-
  ---
+>
 > ⚠️**Exception:** Events for the calendar can use **Title Case** since they are proper names.
 >
  ---
 
-
 ### 👉 Call to Action
 
    - Avoid headlines with no action:  
-  > “Phase 2 scheduling guidelines.”  
+> “Phase 2 scheduling guidelines.”  
    - Instead, be explicit:  
-  > “Class of 2027: Read more about upcoming Phase 2 scheduling guidelines.”
-
+> “Class of 2027: Read more about upcoming Phase 2 scheduling guidelines.”
 
  ---
+>
 > ⚠️**Note:** There are helpful lists online with action verbs you can use.
 >
  ---
-
 
 ### 🎓 Titles
 
@@ -154,12 +154,11 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 ##### Stakeholders Version (One email)
 
-
  ---
+>
 > ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June-July due to lack of entries.
 >
  ---
-
 
 **Faculty & Staff Data Extensions:**
 
@@ -177,6 +176,7 @@ Send every Monday at 5:30 PM ET. We send out six separate versions of the email:
 
 
  ---
+>
 > ⚠️**Important:** We don’t want students to unsubscribe, so these emails should use the transactional template.
 >
  ---
@@ -241,6 +241,7 @@ Send every Tuesday at 3:00 PM ET.
 
 
  ---
+>
 > ⚠️**Exception:** Not sent between Christmas and New Year and reduced number of emails between June and July due to lack of entries.
 >
  ---
@@ -282,7 +283,7 @@ Publication List: **Student Events**
 
 #### Event Metadata
 
-|         |       |
+
 |--------|-------|
 |Title|Event Type|
 |Date & Time| Audience|
@@ -309,8 +310,8 @@ Publication List: **Student Events**
 
 **YYYY-MM-DD Edition:**
 
- > **Example:**
- > _2025-07-22 Edition_
+> **Example:**
+> _2025-07-22 Edition_
 
    - Drag and drop submissions into the appropriate weekly folder.
 
