@@ -4,7 +4,8 @@
 ## 1. [Go to the form.](https://app.smartsheet.com/b/form/b7badc12ab6142d1b2751ecd2b5a357c) 
 
 ## 2. **Fill out the Student Information:**
-   - Student University ID *(if known)*
+   - Student University ID 
+     - If Known 
    - Student First and Last Name
    - Student Email
    - Course / Clerkship / Elective / Other
