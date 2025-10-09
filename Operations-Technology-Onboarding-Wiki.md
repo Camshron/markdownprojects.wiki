@@ -47,6 +47,8 @@ To document the the step-by-step process for setting up a new employee's workspa
    - Confirm the Service Tag (ST #) with the new employee.
 2. Update Lifecycle Tracking.
    - Enter and confirm user and laptop information in the Lifecycle Tracking Guide. Access the guide via the designated platform.
+   - We keep an internal tracking guide that lets us know when each employees laptop is due to be life-cycled. 
+     [Computer Life-Cycle Tracking](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1)
 
 ### Assisting New Employees with Initial Log-In
 
