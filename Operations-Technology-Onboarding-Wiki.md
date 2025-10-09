@@ -15,17 +15,22 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ## Definitions
 
-**Onboarding**
-: The action or process of integrating a new employee into an organization.
+**Eduroam**
+: The standard Wi-Fi connection on the Indiana University Campus, IU Indianapolis, Regional Campuses, and many other universities in the United States and worldwide.
 
 **HTS Number**
 : The number HTS generated to identify and track employee laptops.
 
+**Laptop Life-Cycling**
+: Trading in an old laptop that has an expired warranty for a brand new laptop.
+
+**Onboarding**
+: The action or process of integrating a new employee into an organization.
+
 **S/T(Service Tag)**
 : The alphanumeric code determines when a laptop warranty expires.
 
-**Eduroam**
-: The standard Wi-Fi connection on the Indiana University Campus, IU Indianapolis, Regional Campuses, and many other universities in the United States and worldwide.
+
 
 ### Setting Up New Employee Workspace
 
