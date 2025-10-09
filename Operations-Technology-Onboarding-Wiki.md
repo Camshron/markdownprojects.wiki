@@ -42,7 +42,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ### Assign a Computer to a New Employee
 
-> **Note:** Before assigning a laptop to a new employee make sure to wipe the computer down with a microfiber cloth that is slightly damp(wrung   > out so that it does not drip). A Clorox wipe would be ok to use on the keys but not on the screen. 
+> **Note:** Before assigning a laptop to a new employee make sure to wipe the computer down with a microfiber cloth that is slightly damp(wrung    out so that it does not drip). A Clorox wipe would be ok to use on the keys but not on the screen. 
 >
 
 1. Confirm Equipment Information.
