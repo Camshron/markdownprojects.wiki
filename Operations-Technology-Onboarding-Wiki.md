@@ -23,8 +23,6 @@ To document the the step-by-step process for setting up a new employee's workspa
 |**Onboarding**| The action or process of integrating a new employee into an organization.|
 |**S/T(Service Tag)**| The alphanumeric code determines when a laptop warranty expires.|
 
-
-
 ### Setting Up New Employee Workspace
 
 1. Prepare Office Space
@@ -40,8 +38,9 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ### Assign a Computer to a New Employee
 
-> **Note:** Before assigning a laptop to a new employee make sure to wipe the computer down with a microfiber cloth that is slightly damp(wrung    out so that it does not drip). A Clorox wipe would be ok to use on the keys but not on the screen. 
->
+---
+> ⚠️**Note:** Before assigning a laptop to a new employee make sure to wipe the computer down with a microfiber cloth that is slightly damp(wrung    out so that it does not drip). A Clorox wipe would be ok to use on the keys but not on the screen. 
+---
 
 1. Confirm Equipment Information.
    - Verify the HTS number with the new employee (indicated by the red label).
@@ -68,9 +67,10 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 See [[printersetup]] for more information
 
-!!! note
-    If the employee still does not have access, after setup, contact [htshelp@iu.edu](htshelp@iu.edu) for assistance.
-  
+---
+> ⚠️**Note**: If the employee still does not have access, after setup, contact [htshelp@iu.edu](htshelp@iu.edu) for assistance.
+---  
+
 ### Assigning a Phone Number to a New Employee
 
 1. Access Telecom Services Request
