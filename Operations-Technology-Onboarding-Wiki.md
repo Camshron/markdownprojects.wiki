@@ -42,13 +42,16 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ### Assign a Computer to a New Employee
 
+< **Note:** Before assigning a laptop to a new employee make sure to wipe the computer down with a microfiber cloth that is slightly damp(wrung   < out so that it does not drip). A clorox wipe would be ok to use on the keys but not on the screen. 
+<
 1. Confirm Equipment Information.
    - Verify the HTS number with the new employee (indicated by the red label).
    - Confirm the Service Tag (ST #) with the new employee.
 2. Update Lifecycle Tracking.
    - Enter and confirm user and laptop information in the Lifecycle Tracking Guide. Access the guide via the designated platform.
    - We keep an internal tracking guide that lets us know when each employees laptop is due to be life-cycled. 
-     [Computer Life-Cycle Tracking](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1)
+     - [Computer Life-Cycle Tracking](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1)
+     - [HTS Life-Cycle Tracking](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth)
 
 ### Assisting New Employees with Initial Log-In
 
