@@ -65,7 +65,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ### Granting Printer Access to New Employees
 
-See [[printersetup]] for more information
+See printersetup for more information
 
 ---
 > ⚠️**Note**: If the employee still does not have access, after setup, contact [htshelp@iu.edu](htshelp@iu.edu) for assistance.
