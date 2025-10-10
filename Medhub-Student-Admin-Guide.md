@@ -221,3 +221,30 @@ To limit Regional Course Coordinators:
 ---
 > **Note:** See below for **Regional Course Coordinator Settings**.
 ---
+
+### Access for Students and Faculty
+
+1. Faculty and Student access is automatic(predetermined set up by MedHub). You will not need to give them any additional access
+2. The exception to this is when a faculty member is also the Clerkship/Course Director.
+    - To add an individual as a Course Clerkship director you will need to go to the course list, select the course and then add them on the Course information screen.
+
+---
+
+### Access for Registrar
+1. The Registrar team must be set up as a Student Admin
+2. Student Admin Setting
+3. Course Admin Setting
+4. Select all of the courses/clerkships that they will be in charge of scheduling
+---
+
+### Access for PAE Staff
+
+1. PAE staff access is very different based on the user and their needs
+2. ONLY Dan Trujillo and Anthony Masseria need Student Admin and Course Admin Access all other PAE people should have Course Admin access only
+    - Student Admin Access
+    - Course Admin Access
+3. PAE staff will require access to all courses listed in MedHub.
+
+
+
+
