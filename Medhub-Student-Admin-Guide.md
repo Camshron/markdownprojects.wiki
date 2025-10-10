@@ -66,7 +66,7 @@ Figure 4-Faculty Information pt.2
 
 #### Course/Clerkship Specific Setup
 
-**Phase 1 courses:**
+#####Phase 1 courses:
 1. Contact Statewide/Regional Clerkship Coordinator to communicate the need for the faculty to have an active appointment with the IUSM; or confirm that they are truly an outside faculty member.   ** Please check with Sarah Lang to see who this should be**
 2. Check FORMS for an appointment if no appointment Check OFAPD to see if eDoc is in process
 3. If the edoc for the faculty appointment is in process, it is OK to set them up as a Faculty Educator
@@ -77,7 +77,7 @@ Figure 4-Faculty Information pt.2
     - If they have accessed MedHub via IU credentials do not change their email address to reflect the other email address that the Course Coordinator has given you.
     - Course Coordinators should be checking to ensure they give you the correct email address.
 
-#### Clerkships:
+##### Clerkships:
 1. Check FORMS database for **Active** faculty appointments.  Can check OFAPD to see if eDoc is in the process of getting approved then add the user.
 2. If no appointment found or **Inactive** Contact Clerkship Coordinator with the need to complete the edoc to get faculty set up with an appointment with the IUSM.
 
