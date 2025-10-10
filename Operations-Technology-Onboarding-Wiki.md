@@ -23,6 +23,8 @@ To document the the step-by-step process for setting up a new employee's workspa
 |**Onboarding**| The action or process of integrating a new employee into an organization.|
 |**S/T(Service Tag)**| The alphanumeric code determines when a laptop warranty expires.|
 
+--- 
+
 ### Setting Up New Employee Workspace
 
 1. Prepare Office Space
