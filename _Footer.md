@@ -1,1 +1,1 @@
-(C) 2025 Joel R. Smith 
+© 2025 Joel R. Smith 
