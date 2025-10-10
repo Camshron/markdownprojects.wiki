@@ -1,5 +1,3 @@
-# Operations Technology Onboarding
-
 ## Purpose
 
 To document the the step-by-step process for setting up a new employee's workspace.
