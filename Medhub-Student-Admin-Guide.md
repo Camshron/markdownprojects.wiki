@@ -1,6 +1,7 @@
 ## Basic Setup
 
 ### Add a new Faculty Member to MedHub
+
 1. Verify request is from Course Director
 2. Verify that Faculty Member is in **FORMS** 
 
@@ -66,7 +67,8 @@ Figure 4-Faculty Information pt.2
 
 #### Course/Clerkship Specific Setup
 
-#####Phase 1 courses:
+##### Phase 1 courses
+
 1. Contact Statewide/Regional Clerkship Coordinator to communicate the need for the faculty to have an active appointment with the IUSM; or confirm that they are truly an outside faculty member.   ** Please check with Sarah Lang to see who this should be**
 2. Check FORMS for an appointment if no appointment Check OFAPD to see if eDoc is in process
 3. If the edoc for the faculty appointment is in process, it is OK to set them up as a Faculty Educator
@@ -77,7 +79,8 @@ Figure 4-Faculty Information pt.2
     - If they have accessed MedHub via IU credentials do not change their email address to reflect the other email address that the Course Coordinator has given you.
     - Course Coordinators should be checking to ensure they give you the correct email address.
 
-##### Clerkships:
+##### Clerkships
+
 1. Check FORMS database for **Active** faculty appointments.  Can check OFAPD to see if eDoc is in the process of getting approved then add the user.
 2. If no appointment found or **Inactive** Contact Clerkship Coordinator with the need to complete the edoc to get faculty set up with an appointment with the IUSM.
 
@@ -96,26 +99,125 @@ Figure 4-Faculty Information pt.2
 ---
 
 ### Adding Admin User-Student Administrator
+
 1. Request verification of Addition from MSE leadership
 2. Set up **School Coordinator** role.
 
     - Click **Student Coordinators** under Security heading.
     - Scroll down and click **+ Add Coordinator**. 
  
-3. Enter **first/last/username/email address**
+3. Enter 
+    - first
+    - last
+    - username
+    - email address
+
 4. User Type: **School Coordinator**
 5. Select all of the following settings:
-|||
-|-|-|
+
+|        |    |
+|--------|----|
 |Security| Evaluations-Reports|
 |Student Demographics| Settings/Lists|
 |Evaluations-Viewing| Schedules-Definition|
 |Evaluations-Form| Reports|
-|Evaluations-Delivery
+|Evaluations-Delivery||
+
 Figure 5-School Admin Access
-6.	Do not give a Student Admin user the “Security” setting by default.  This setting should only be given to a user that has the designated responsibility of making changes/adding users to the MedHub system.  Refer to the MedHub Manager to determine whom should have Security level access. IUSM MedHub Tech Support may also be able to assist in identifying users that should have security level access.
-7.	In the near future it may be determined that the number of users with Settings/Lists access may also need to be limited to a few users.
+
+6. Do not give a Student Admin user the **Security** setting by default.  This setting should only be given to a user that has the designated responsibility of making changes/adding users to the MedHub system.  Refer to the MedHub Manager to determine whom should have Security level access. IUSM MedHub Tech Support may also be able to assist in identifying users that should have security level access.
+7. In the near future it may be determined that the number of users with Settings/Lists access may also need to be limited to a few users.
 The following users are the only ones that should have the SECURITY setting currently.
-1.	Mary Beth Sayre
-2.	Andy Foster
-3.	Joel Smith
+
+    - Mary Beth Sayre
+    - Andy Foster
+    - Joel Smith
+---
+
+### Adding Course Coordinator Role
+
+1. Follow the steps starting in part II B through B.3.  
+2. Make the users username **username** plus the word Admin (usernameadmin).
+---
+> **Note:** This step is only necessary when giving a Deans Office Level user access.  Otherwise skip to step 4.
+---
+3. Select **Course Coordinator** as the user type this time.
+4. Click **select all** or individual courses.
+5. For Course Coordinator access **select all** except for **Evaluation Forms**
+
+---
+> **Note:** Only PAE is responsible for evaluation forms.
+---
+|||
+|-|-|
+|Student Demographics| Schedules-Definition|
+|Evaluations Viewing| Conferences|
+|Evaluations-Delivery| Procedures|
+|Evaluations-Reports| Reports|
+
+6. Phase 1 Course Admin Access(PAE)
+
+|||
+|-|-|
+|Student Demographics| Evaluations-Reports|
+|Evaluations-Forms| Schedules-Definition|
+|Evaluations-Delivery| Reports|
+
+---
+
+### Join the Roles - Student/Course Admins
+
+---
+>**Note:** This step is only for a Dean's Office Admin who needs to be a Course Admin as well. 
+---
+
+1. As a Student admin click the option **User Links** under the Security Heading
+2. If creating a new user link scroll all the way to the bottom and click **+ Add User Link**
+3. Select the two roles that you want to link then do a name search from either the pull down menu or name search tool
+4. Click **Submit**
+5. Select the name of the individual for each role then click **add user link.**
+6. Now the user will be able to switch back and forth between roles.
+
+### Statewide Coordinator vs. Regional Coordinator Setup
+
+The Statewide Clerkship Coordinator is responsible for setting up all services for the clerkship within MedHub.
+Course Coordinators will not have access to add services to the clerkship.
+
+Follow the procedures below to configure access in MedHub:
+
+#### Statewide Course Coordinator
+
+Responsibilities: Set up MedHub services for all campuses/courses.
+
+Configuration Steps:
+
+1. Specify the **Statewide Coordinator** as the **Primary Coordinator** for each of the nine courses (campuses).
+
+2. Assign the **Course Admin Role:**
+
+    - Within each of the nine courses, ensure that **Schedules-Definition** is checked.
+
+Figure 8 – Statewide Course Coordinator Access
+
+#### Regional Course Coordinator
+
+Access Restrictions:
+To limit Regional Course Coordinators:
+
+1. Evaluations:
+
+    - Remove **Evaluations – Viewing and Evaluations – Reports** to prevent access to Individual Faculty Evaluations.
+
+    - Remove **Evaluations – Forms** so they cannot create evaluation forms (handled by PAE).
+
+2. Schedules:
+    
+    - Remove **Schedules-Definitions** to prevent schedule management (service and session management will be handled by the Statewide Clerkship Coordinator).
+
+3. Settings/Curriculum:
+    
+    - Remove **Settings/List** to prevent changes to Course Settings and Curriculum.
+
+---
+> **Note:** See below for **Regional Course Coordinator Settings**.
+---
