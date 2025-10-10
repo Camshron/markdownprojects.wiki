@@ -288,6 +288,37 @@ Have: access to evaluation data on the database side. Once data is received, use
 6. The MedHub Administrator will put a completed copy in BOX https://iu.box.com/s/exgkis09ajv05ed14jloh7oo7him090c
 7. For the time being it is also requested that you print/send a paper copy to Joel Smith who will hold hard copies of these completed forms until such time that we are comfortable going paperless with this MedHub Access Request Process
 
+### Adding Sites
 
+1. To add a new site, login to MedHub using your Student Admin(IUSM) Profile
+2. Under the Site Management menu, select **Site List.**
 
+Figure 16-Student Admin Settings-School Settings
 
+3. Review the current list of sites to make sure this site is not already in the system.
+Figure 17-Site List
+4. If the site needs to be added, verification is needed that an existing and current affiliation agreement is on file. Affiliation Agreements are maintained by the Medical Student Services Coordinator (currently John Keller) and housed in the Box folder: [IUSM-UME Affiliation Agreements](https://iu.box.com/s/2fwzkgn4i9ooult2qhejymxis5wdnd0j)
+5. If the affiliation agreement is on file, the expiration is listed in the document file description appearing under the title in Box. Use the document to verify the address before adding to MedHub. If an agreement is not on file, let the requester know one must be in place before adding to the system.
+6. Select the +Add New Site button at the bottom of the page (or Top).
+
+Figure 18-Site functionality
+7. Enter the Site Name, Short Name (that will appear on reports) and an Abbreviation (something that is recognizable as this will appear on the service key). All names will need to be unique to the system.
+
+Figure 19-Site Creation
+8. Most site types will be selected as Offsite – Affiliated. Internal – IUSM is for downtown hospitals on the IU campus only. Offsite – Non-Affiliated is used for locations without an affiliation agreement (only being used for Service Learning sites).
+9. Course access can be limited to a specific course if no other course will be using the site.
+
+Figure 20-Site List
+The Site Address is required and any notes can be added at the bottom of the form. 
+10.Select Submit at the bottom to add the site.
+	
+
+Figure 21-Site Profile Setup
+11. After the site has been added, click on the link for the site’s name. On the right side of the page, there is a menu for Contracts/Affiliation Agreements. Select the +Add Contract/Agreement button to add the contract title (name of site) and affiliation agreement expiration date to allow for future monitoring of affiliation agreements.
+
+Figure 22-Adding Affiliation Agreements-Sites
+
+---
+---
+
+## Default Course Settings
