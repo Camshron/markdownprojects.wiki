@@ -245,6 +245,49 @@ To limit Regional Course Coordinators:
     - Course Admin Access
 3. PAE staff will require access to all courses listed in MedHub.
 
+---
+
+### Access for CAITS staff
+1. CAITS personnel with Course Admin access to all courses (no student admin access):
+2. Provide:  Student demographics, Eval-Viewing, Eval-Reports, Conference, Procedures, and Reports.
+3. Do NOT Provide:  **Settings/List, Eval - Forms, Eval - Delivery, Schedules-Definitions.**       
+
+Figure 14-CAITS Access-Course Admin access only
+
+---
+
+### Access for BI staff   
+1. Course Admin all programs (May need to be revised- 11/9/17)
+
+Figure 15-Student Admin and Course Admin access for BI Staff.
+
+2. BI staff may need the additional settings of Evaluation Viewing and Evaluation reports but, should be limited to only a couple users. So, students working in BI probably shouldn’t have this access.
+
+**Reason:**
+Need: access to this functionality to validate to and reconcile data that I gather from the database.
+
+Have: access to evaluation data on the database side. Once data is received, used front end reports to validate the results and the various data fields.
+
+---
+
+### Access for Curriculum Coordinator
+1. Student Admin Setting
+2. Course Admin Setting.
+
+---
+
+### Access for Non-Standard MedHub Users
+
+1. If an individual requests access to Medhub and they are not faculty, a student, or clerkship coordinator they will be subject to the: 
+[IU School of Medicine Policy on Access to MedHub](https://iu.box.com/s/qaya9ncfnbxilmglskdx1qw7z3wxqkeo)
+2. They must fill out the:
+[MedHub Request for Access Form](https://iu.box.com/s/31wqb5afyqffmol3lnvl3s1ulb29ui57) and complete form and the requested tutorials, linked therein including reading and completing the MedHub Access Policy form.
+3. Once the requestor fills out the form they need to attach it to a [MedHub Help Request](https://iu.edu/~iusom/medhub/) Ticket
+4. Once the form is received (via MedHub Help Ticket) a MedHub Administrator (UME ADMIN) will verify that the requestor has completed the requested tutorials by entering the requestor’s IU username at: https://iu.edu/~usssapps/tools/compliance-lookup which will show that the individual has completed the Acceptable Use and FERPA agreements.
+5. The MedHub Administrator will open the completed form and enter the date that the request was completed and the date that an email was sent to the requestor confirming their MedHub access.
+6. The MedHub Administrator will put a completed copy in BOX https://iu.box.com/s/exgkis09ajv05ed14jloh7oo7him090c
+7. For the time being it is also requested that you print/send a paper copy to Joel Smith who will hold hard copies of these completed forms until such time that we are comfortable going paperless with this MedHub Access Request Process
+
 
 
 
