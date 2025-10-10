@@ -92,3 +92,30 @@ Figure 4-Faculty Information pt.2
 
 >IUSM Policy: If a faculty member has not been active in MedHub for 365 days, their account will be inactivated.
 ---
+
+---
+
+### Adding Admin User-Student Administrator
+1. Request verification of Addition from MSE leadership
+2. Set up **School Coordinator** role.
+
+    - Click **Student Coordinators** under Security heading.
+    - Scroll down and click **+ Add Coordinator**. 
+ 
+3. Enter **first/last/username/email address**
+4. User Type: **School Coordinator**
+5. Select all of the following settings:
+|||
+|-|-|
+|Security| Evaluations-Reports|
+|Student Demographics| Settings/Lists|
+|Evaluations-Viewing| Schedules-Definition|
+|Evaluations-Form| Reports|
+|Evaluations-Delivery
+Figure 5-School Admin Access
+6.	Do not give a Student Admin user the “Security” setting by default.  This setting should only be given to a user that has the designated responsibility of making changes/adding users to the MedHub system.  Refer to the MedHub Manager to determine whom should have Security level access. IUSM MedHub Tech Support may also be able to assist in identifying users that should have security level access.
+7.	In the near future it may be determined that the number of users with Settings/Lists access may also need to be limited to a few users.
+The following users are the only ones that should have the SECURITY setting currently.
+1.	Mary Beth Sayre
+2.	Andy Foster
+3.	Joel Smith
