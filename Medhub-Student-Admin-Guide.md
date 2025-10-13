@@ -350,3 +350,47 @@ Figure 22-Adding Affiliation Agreements-Sites
 > **Note:** For Indy Courses, we may want this to be the GME Residency Coordinator.  If GME and UME set each other up as backup coordinators, that would allow the Statewide Clerkship Coordinators (on the UME side) to run Residency Compliance reporting themselves, and provide the Residency Coordinators with access to the UME side of MedHub.
 --- 
 
+#### Course Directors/Associate Course Directors
+##### Approved Access in MedHub.
+
+The following roles will have access to the following:
+1. Course Director: Always set to the Statewide Course and/or Clerkship Director.
+2. Associate Course Directors: Should be set as follows:
+    - Assistant Statewide Course Directors
+    - Vice Chair of Education
+    - Department Chair
+    - Regional Campus Director(as applicable)
+    - Phase Dean
+    - Phase 1
+    - Phase 2
+    - Phase 3
+    - Brad Allen
+
+---
+> **Note:** Site Leaders cannot be set up as an associate course director in MedHub because this would provide them with access to the Faculty/Course evaluations.  The seven access points above are all or nothing in MedHub – an individual gets access to all seven or none of the seven items.
+---
+
+---
+> **Note:** Phase 3 Mandatory Clerkships should follow Phase 2 model.
+EM, Rady, Sub-I
+---
+
+| Clinical Science                  | Name                | Course/Clerkship                    |
+|-----------------------------------|---------------------|-------------------------------------|
+| Anatomy & Cell Biology            | Andrew Deane        | Human Structure                     |
+| Anesthesia                        | Sally Ann Mitchell  | Anesthesia                          |
+| Biochemistry/Molecular Biology    | Maureen Harrington  | MCT                                 |
+| Emergency Medicine                | Megan Palmer        | N/A (not in MedHub)                 |
+| Family Medicine                   | Scott Renshaw       | Family Medicine Clerkship / Family Medicine Sub-I Clerkship |
+| General Surgery                   | Dimitrios Stefanidis | Surgery                            |
+| Health Policy & Management        | Colleen O'Brien     | —                                   |
+| Hematology/Oncology               | Jennifer Schwartz   | All Phase 3 clerkships              |
+| Infectious Diseases               | Brad Allen          | ????? All courses/clerkships        |
+| Microbiology & Immunology         | Margaret Bauer      | Host Defense                        |
+| Pediatric Endocrinology/Diabetology | Emily Walvoord    | —                                   |
+| Pediatric Hematology/Oncology     | Jamie Renbarger     | —                                   |
+| Pediatric Pulmonology             | Michelle Howenstine | —                                   |
+| Pediatrics                        | Bobbi Byrne         | Pediatrics                          |
+| Pharmacology & Toxicology         | Jennelle Richardson | —                                   |
+| Medicine                          | John Buckley        | Medicine Clerkship / Medicine Sub-I Clerkship |
+| Radiology & Imaging Sciences      | Richard Gunderman   | Radiology Clerkship                 |
