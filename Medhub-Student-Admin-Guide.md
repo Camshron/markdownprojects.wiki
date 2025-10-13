@@ -2,12 +2,12 @@
 
 ### Add a new Faculty Member to MedHub
 
-1. Verify request is from Course Director
+1. Verify that the request is from a Course Director.
 2. Verify that Faculty Member is in **FORMS** 
 
-    - Even if the user is being pulled from GME it is not safe to assume they have a faculty appointment.  ALWAYS CHECK FORMS
+    - Always check **FORMS**, it is never same to assume that a faculty member in GME has a MSE Faculty Appointment. 
 
-3. If they are not available in the FORMS database they may be available in the FAPPD database.
+3. If faculty is not in the FORMS database they may be available in the FAPPD database.
 4. If they are not available in either database but have been assigned an HRMS ID. You can look them up on HRMS on One.IU.
 
     - Click on **ALL HRMS eDocs**
@@ -15,21 +15,25 @@
     - Click **Search**
     - At the bottom look at the document that says **Hire Employee**
     - To the right of the HIRE EMPLOYEE document click **Route Log*.
-    -  If the route log looks similar to the image below that it is essentially approved but waiting to be processed before showing up in the DBs
+    - If the route log looks similar to the image below that it is essentially approved but waiting to be processed before showing up in the DBs
 
 5. Is the User already in the system but not visible?
 
-    - If faculty is already in the system but not visible, they maybe in GME
+    - If faculty is already in the system but not visible, they maybe in GME.
     - Request that GME link user back to MedHub UME.
 
 6. Click **New Faculty Member**
 
 Figure 1-User Management
 
-7. Enter **first, last name, start date, Username and full email address**.
-
-    - If a faculty member is using non-IU credentials the username should be the following: portion before the @ sign + domain name.
-    - This will prevent potential conflicts with the username for faculty using IU credentials where the username will always be the portion before the @ sign.
+7. Enter 
+    - first 
+    - last name
+    - start date
+    - Username
+    - full email address
+        - If a faculty member is using non-IU credentials the username should be the following: portion before the @ sign + domain name.
+        - This will prevent potential conflicts with the username for faculty using IU credentials where the username will always be the portion before the @ sign.
 
 ---
 >**Example:** Email is [mrose@mhhcc.org](mailto:mrose@mhhcc.org) 
@@ -45,9 +49,18 @@ Figure 2-Adding New Faculty
 8. Click Save
 The following information for the following fields can be found in FORMS
     
-    - **Title, Specialty, Employee ID, Work Phone, Mail code(IUSM-Indianapolis, etc.), Work Address**
+    - Title
+    - Specialty
+    - Employee ID
+    - Work Phone,
+    - Mail code(IUSM-Indianapolis, etc.)
+    - Work Address
 
-9. Staff Type field: **Faculty, Adjunct Faculty, Volunteer Faculty, etc.**
+9. Staff Type field: 
+    - Faculty
+    - Adjunct Faculty
+    - Volunteer Faculty
+
 10. Click **Save**
 11. Click **Program Services Tab**
     
@@ -63,7 +76,7 @@ Figure 4-Faculty Information pt.2
 
 15. Once you add the new faculty member be sure to notify the clerkship/course coordinator that the faculty member has been added.
 16. The steps above may become obsolete in the future as we integrate more systems with MedHub.
-17. Faculty must have an appointment with Indiana University School of Medicine.  The process for determining if a user has a faculty appointment.
+17. Faculty must have an appointment with Indiana University School of Medicine.  T
 
 #### Course/Clerkship Specific Setup
 
@@ -322,3 +335,18 @@ Figure 22-Adding Affiliation Agreements-Sites
 ---
 
 ## Default Course Settings
+
+### General
+#### Administrators
+1. Primary Coordinator - Statewide Coordinator
+2. Backup Coordinator - As of 8/16/18, this setting should not be used for regional coordinators.
+    - These people receive notices from MedHub(ex. Insufficient contact).
+
+---
+> **Note:** Specific access is granted in the individual's Course Admin role.
+---
+
+---
+> **Note:** For Indy Courses, we may want this to be the GME Residency Coordinator.  If GME and UME set each other up as backup coordinators, that would allow the Statewide Clerkship Coordinators (on the UME side) to run Residency Compliance reporting themselves, and provide the Residency Coordinators with access to the UME side of MedHub.
+--- 
+
