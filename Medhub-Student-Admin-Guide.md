@@ -438,4 +438,171 @@ EM, Rady, Sub-I
 | **D. Evaluations and Verification** | Students Initiate Procedure Evaluations | 🚫 No | Students can’t initiate evaluations. If evaluations of procedure performance are required, a default form must be set. Currently not used (Neelum, 5/30/17). |
 |  | Enable Procedure Verifications | ✅ Yes | — |
 
+### Conferences
+1. Will we use Conferences or Sessions?  Most schools use sessions, but we cannot track attendance with sessions.  Undecided at this time.
+
+### Grading
+1. If we are going to do final grade evaluation in MedHub, we can define the components of the final grade here. [Ex. Test Scores 60%, Lecture Attendance 25%, Education time 5%, etc.]   
+2. MedHub does NOT do the grading calculations, but at least the criteria appears on the final evaluation to the Course Director.  
+
+### Sessions
+1. Are we using Sessions or Conferences?  Most schools use sessions, but sessions do not allow us to track attendance.  Undecided at this time.
+
+|||
+|-|-|
+|**Send Email Alert to Instructors:**|	(do not send alert)|
+
+---
+> **Note:**  If we set this parameter, a notification will go out to the instructor that they are scheduled for a session xx days prior to the session; can be set to 1-14 days prior to the session.
+---
+
+###  Custom Alerts
+1. Evaluations: New Evaluation Request (Standard)		
+2. Evaluations: New Evaluation Request (Outside Evaluator)		
+3. Evaluations: request to Identify Supervisors
+
+---
+> **Note:** PAE will do this if required for IUSM; if we want to add to the standard messages from MedHub, we can do so here; click the Preview and this will show you the standard form – anything we add here will be appended to the standard form(s).
+---
+
+### MedHub Admin Roles and Permissions
+
+| **Role and Permission** | **MedHub Support Team** | **PAE** | **Curriculum and Registrar** | **Course Director / Associate Course Director** | **Statewide Clerkship Coordinator** | **Regional Coordinator** | **CAITS** | **BI** |
+|--------------------------|-------------------------|----------|------------------------------|------------------------------------------------|------------------------------------|--------------------------|----------|------|
+| **STUDENT ADMIN** | | | | | | | | |
+| Security | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Student Demographics | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Evaluations–Viewing | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Evaluations–Forms | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Evaluations–Delivery | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Evaluations–Reports | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Settings/Lists | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Schedules–Definition | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Reports | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **COURSE ADMIN** | | | | | | | | |
+| Settings/Lists | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☐ | ☐ |
+| Student Demographics | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☐ | ☐ |
+| Evaluations–Viewing | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☑️ | ☑️ |
+| Evaluations–Forms | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☐ | ☐ |
+| Evaluations–Delivery | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☐ | ☐ |
+| Evaluations–Reports | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☑️ | ☑️ |
+| Schedules–Definition | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☑️ | ☑️ |
+| Conferences | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☑️ | ☑️ |
+| Procedures | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☑️ | ☑️ |
+| Reports | ☑️ | ☑️ | ☑️ | ☐ | ☐ | ☑️ | ☑️ | ☑️ |
+
+What do those MedHub Roles and Permissions Mean?
+
+**Student Administrator**
+    - Student Administrators (i.e. Dean's office ) have school-level access. Users of this type can view demographic information for any 
+    - Student within the school (if that access is granted at the user level) and view/modify evaluations delivered by other Student Administrators (not 
+delivered at the course level – if that access is granted at the user level). These users can also run reports for any course or 
+    - Student across the entire school. 
+
+Settings for Student Administrators can only be found from within the Student Administrator login. 
+
+From the Home page, click on the 'Student Administrators' link within the 'Security' channel of the center column. 
+
+The available access points are: 
+1. **Security** – This grants Student Administrators the ability to create or inactivate other School/Course Coordinator across 
+the institution. This also allows this user to grant and rescind different accesses for new and existing users.
+2. **Settings/Lists** – This grants the Student Administrators the ability to modify or set school settings found in the “School 
+Settings” link. This also allows the Student Administrator to modify any list in the “List Management” section. 
+3. **Student Demographics** – This grants the Student Administrators the ability to view demographics for all Students (current 
+or historic) within the 'Student Management' section. They will also have access to modify any fields that are writable to the 
+Student Administrator type. 
+4. **Schedules** (write access) – This grants the Student Administrators the ability to modify the rotation schedule for any 
+course within the school. Please note, read access is automatically given to any user with Student Administrator access. 
+5. **Evaluations** – This grants the Student Administrators the ability to create, deliver and view evaluations delivered by other 
+Student Administrators. Evaluations delivered at the course level are not available to Student Administrators. 
+6. **Reports** – This grants the Student Administrators the ability to run reports across any course and for any Student in the 
+entire school. There may be additional reports available to the Student Administrator that are not available to the Course 
+Coordinator. 
+
+**Coordinator**
+
+Course coordinators have course-level access. Users of this type can only view demographic information for Students currently 
+enrolled in a course/clerkship that this Coordinator has access to view (if that access is granted at the user level). 
+
+Settings for Course Coordinators can only be found from within the Student Administrator login. 
+
+From the Home page, click on the 'Student Coordinators' link within the 'Security' channel of the center column. 
+
+The available accesses are: 
+
+1. **Settings/Lists** – This grants the Course Coordinators the ability to modify or set course settings found in the “Clerkship 
+Settings” link on the Home page. From this page, the primary Course Coordinator and the primary and Associate Course 
+Directors may be set, along with a host of other settings. 
+
+2. **Student Demographics** – This grants the Course Coordinator the ability to view demographics for Students who are 
+enrolled in their course within the 'Student Management' section. Students who have recently completed the course will be 
+available to the Course Coordinator up to 180 days after the course end date (these inactive Students' names will be grayed-out 
+on the pull- 
+down menu). They will also have access to modify any fields that are writable to the Course Coordinator type for the Students 
+that are viewable to them. 
+3. **Evaluations** – This grants the Course Coordinators the ability to create, deliver and view evaluations delivered by other 
+Course Coordinators. Evaluations delivered at the course level are not available to Student Administrators. 
+4. **Schedules** – This grants the Course Coordinators the ability to modify the rotation schedule for their course. 
+5. **Conferences** – This grants the Course Coordinators the ability to modify the conference schedule for their course. It also 
+allows the Course Coordinator to take attendance for all conferences (current and historic – not future) in their course. 
+6. **Procedures** – This grants the Course Coordinators the ability to view logged procedures for all Students/Residents 
+(current and historic) ever enrolled in the course. 
+7. **Reports** – This grants the Course Coordinators the ability to run reports across any course they have access to. They can 
+also run reports for any Students (current and historic) in their course only. 
+
+### Setting up a Course
+
+#### Go to **Site Management** (Student Admin)
+
+2. Click on **add new course** at the bottom of the screen.
+3. Enter the **Course Name**
+4. Enter the abbreviation (Course Code, 93ZE…., etc.)
+5. Add a course parent if applicable
+5. Select appropriate campus
+6. Select the appropriate class years under group
+
+#### Linking Evaluations to a Course
+
+1. Go to Evaluations Tab (Student Admin)
+2. Select Manage Evaluation Forms
+3. Assuming it has already been created by the PAE team  select the appropriate form by clicking on it.
+4. On the modify form screen click Update Course List.
+5. Select the appropriate course from the list of courses then then click submit at the bottom of the screen.
+6. When you update the course access it should be set to Read-Only.
+
+#### Setting up RCEs(Procedures) in a Course
+1. Click **Course Settings** under Site Management (Course Admin).
+2. Select the **Procedures** tab.
+3. Select **Only Faculty** in Course on Supervisor menu option.
+4. Click **Include Residents** in Supervisor list
+5. Click **Require Supervisor* when logging procedures.
+6. Set Maximum procedure types per form to 1
+7. Check Force at least One Procedure type
+8. Check verify and enable for the various roles.  What you check depends on requirements of the course.
+9. Select Enable Procedure Verification.
+
+#### Adding RCEs to a course (Course Admin)
+
+**Option 1**- Modify Procedure Type List-Copy from another course.  This should only be used if you are using the exact same procedures for a new course that are in another course.
+    - Select the course
+ 
+**Option 2** - Modify Procedure Type List-Add Procedure Type
+    - Enter the procedure name
+    - Click or unclick verify procedure depending on whether it needs to be verified or not.
+    - Click submit and/or select/deselect Add another procedure type.
+ 
+**Option 3** - Modify Procedure Type List-Import Procedure Types List
+    - Click download Import Template
+    - Add Procedure names to template
+    - Save template
+    - Upload Populated Template
+
+
+
+
+
+
+
+
+
 
