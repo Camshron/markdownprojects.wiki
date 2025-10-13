@@ -394,3 +394,48 @@ EM, Rady, Sub-I
 | Pharmacology & Toxicology         | Jennelle Richardson | —                                   |
 | Medicine                          | John Buckley        | Medicine Clerkship / Medicine Sub-I Clerkship |
 | Radiology & Imaging Sciences      | Richard Gunderman   | Radiology Clerkship                 |
+
+---
+> **Note:** If there is a Vice Chair for Education, we do not need a Chair slot. 
+---
+
+#### Adding Directors and Coordinators
+1. Grading
+    - Enable gradebook - not used
+
+### Schedules
+1. General Schedules Settings
+    - Email Students Curriculum Objectives (do not email objectives)
+
+---
+> **Note:** This should only be used if we do not need attestations. This is great for tracking if the link or document was accessed, but there is not confirmation that the information was read. The benefit of this method is that you can actually email the documents(s) to the student.  To use this, we must upload or link to the Curriculum Objectives/Goals for each course.
+---
+
+2. Rotation Schedules
+|||
+|-|-|
+|**Default Schedule View:**| By Service|
+|**Rotation Periods:**| Hide Unused Blocks|
+|**Student Ordering:**| By Last Name|
+
+### Procedures
+1. Procedure Form Setting
+
+| Section | Setting | Option/Value | Notes |
+|----------|----------|--------------|--------|
+| **A. Procedure Form Setting** | Supervisor Menu | Only Faculty in Course | — |
+|  | Include Residents in Supervisor List | ✅ Yes | — |
+|  | Track “Visit Types” | 🚫 Do not track | Family Medicine may want to use this option (Well/Sick Visit or Preventative/Problem Visit). |
+|  | Enable “Case Summary” field | 🚫 No | Not needed; there is a comment field. If turned on, students can type a case summary/narrative with a limit. |
+|  | Include Clinics in Location List | 🚫 No | If a course has defined clinics, check this box (may be used by Internal Medicine and/or Family Medicine). |
+|  | Include “Patient ID” in Log | 🚫 No | — |
+|  | Include “Patient Information” in Log | 🚫 No | Includes Age/Gender; does not include patient name. |
+| **B. Procedure Types** | Maximum Procedure Types per Form | 1 | — |
+|  | Force at least One (1) Procedure Type | ✅ Yes | Students must enter one and only one procedure per form. |
+|  | Students can log “Other” Procedure Types | ✅ Yes | Students can log extra things they see/participate in; not required but allowed (Neelum, 5/30/17). |
+|  | Procedure Roles | Performed ✅ / Assisted ✅ / Observed ✅ | Supports LCME requirement. OBGYN has a different workaround since MedHub doesn’t define roles by procedure. |
+| **C. Diagnosis Types** | Diagnosis Requirement | Not using | Students are not required to enter a diagnosis (Neelum, 5/30/17). |
+| **D. Evaluations and Verification** | Students Initiate Procedure Evaluations | 🚫 No | Students can’t initiate evaluations. If evaluations of procedure performance are required, a default form must be set. Currently not used (Neelum, 5/30/17). |
+|  | Enable Procedure Verifications | ✅ Yes | — |
+
+
