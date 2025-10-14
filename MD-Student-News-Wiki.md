@@ -445,33 +445,27 @@ Going forward Sitecore will only be used on rare occassions. For most of our sub
 2. Add the date of publication.
    - This will match the purple bar above.
 
-3. Select the appropriate submission type.
-   - Announcements
-   - Blog
-   - Career Mentoring Corner
-   - Events
-   - Events-Main Newsletter
-   - Match on My Mind
-   - Wellness
+3. Select the appropriate **Submission Type**.
 
-4. Phase
-   - All Phases
-   - Phase 1 Year 1
-   - Phase 1 Year 2
-   - Phase 2
-   - Phase 3
+| Announcements| Career Mentoring Corner| Events| Events - Main Newsletter| Match on My Mind| Wellness|
+|--|--|--|--|--|--|
 
+4. Select the appropriate **Phase**
+
+| All Phases| Phase 1 Year 1| Phase 1 Year 2| Phase 2| Phase 3|
+|--|--|--|--|--|
+   
 5. Title/Link
    - Enter submission title.
    - Right-click cell.
      - Scroll down to hyperlink.
      - Click hyperlink and enter the URL.
      - Click **Ok**.
-6. Campus
-   - Indianapolis
-   - Statewide
-   - Statewide(Virtual)
-   - All other campuses are write-ins since they don't submit very much for the newsletter.
+6. Select the **Campus**
+   
+|Indianapolis| Statewide| Statewide-Virtual| Write-In (Campus)|
+|--|--|--|--|
+  
 
 7. Contact or Primary Source
     - Typically the individual who submitted the story.
