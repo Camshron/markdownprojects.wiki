@@ -502,3 +502,36 @@ Going forward Sitecore will only be used on rare occassions. For most of our sub
 <!---Page 9 End-->
 
 ---
+
+## Sharing the Editorial Calendar with Shareholders
+
+### Purpose:
+
+To show the MD student news team how to release the weekly editorial calendar(a.k.a. budget) to Stakeholders.
+
+### Responsibilities
+
+- Joel Smith
+- Nick McLain
+
+
+### Procedure:
+
+#### In Smartsheet
+
+1. Open the Smartsheet report file for the current month.
+2. Click **Publish**
+   - It is a paper symbol that has an arrow in it, on the far right side of the screen.
+3. Click the switch to **On**
+4. Change Access control to **Available to anyone with the link.**
+5. Copy the Publish link for **Anyone.**
+
+#### In Teams
+
+1. Click **Start a Post.**
+2. Add a similar message to the following but change the dates.
+   - _Here is the budget for November 25, 2024. Please send all edits/suggestions to us by 10 am on Monday, November 25, 2024._
+3. Paste the Publish link to 0365-IU-MSE-MD Student News Team 
+   - General Channel
+4.  Click **Post**
+ 
