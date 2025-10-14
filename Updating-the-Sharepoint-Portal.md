@@ -39,20 +39,13 @@ In edit mode, click the Staffing Updates text box.
 Add or update names under Departures, Transitions, and Arrivals.
 Adjust text size as needed.
 
-Open MSE Positions
+## Open MSE Positions
 
-Exit edit mode to view the published list.
-
-Click See All.
-
-To add a position:
-
-Click +New, fill out fields (ignore URL), then Save.
-
-To delete a position:
-
-Click Edit in Grid View.
-
-Select the item’s circle.
-
-Click Delete from the top menu.
+1. Exit edit mode to view the published list.
+2. Click See All.
+3. To add a position:
+    - Click +New, fill out fields (ignore URL), then Save.
+5.To delete a position:
+    - Click Edit in Grid View.
+    - Select the item’s circle.
+    - Click Delete from the top menu.
