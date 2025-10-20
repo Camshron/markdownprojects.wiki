@@ -40,7 +40,9 @@
 2. Arrange and format them as you wish for the badge layout.
 3. When finished, click Update Labels — all labels will now match the layout of the first one.
 
+---
 >💡 **Tip:** If you need to make changes, edit only the first label, then click Update Labels again.
+---
 
 ### Step 5: Print Your Labels
 
