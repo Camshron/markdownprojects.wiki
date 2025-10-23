@@ -14,7 +14,7 @@
     - Scroll down to the entry that says **University ID**, then enter the individuals University ID.
     - Click **Search**
     - At the bottom look at the document that says **Hire Employee**
-    - To the right of the HIRE EMPLOYEE document click **Route Log*.
+    - To the right of the HIRE EMPLOYEE document click **Route Log**.
     - If the route log looks similar to the image below that it is essentially approved but waiting to be processed before showing up in the DBs
 
 5. Is the User already in the system but not visible?
