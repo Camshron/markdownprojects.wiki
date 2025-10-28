@@ -504,17 +504,24 @@ Settings for Student Administrators can only be found from within the Student Ad
 From the Home page, click on the 'Student Administrators' link within the 'Security' channel of the center column. 
 
 The available access points are: 
-1. **Security** – This grants Student Administrators the ability to create or inactivate other School/Course Coordinator across 
+**Security**
+: This grants Student Administrators the ability to create or inactivate other School/Course Coordinator across 
 the institution. This also allows this user to grant and rescind different accesses for new and existing users.
-2. **Settings/Lists** – This grants the Student Administrators the ability to modify or set school settings found in the “School 
+
+**Settings/Lists**
+: This grants the Student Administrators the ability to modify or set school settings found in the “School 
 Settings” link. This also allows the Student Administrator to modify any list in the “List Management” section. 
+
 3. **Student Demographics** – This grants the Student Administrators the ability to view demographics for all Students (current 
 or historic) within the 'Student Management' section. They will also have access to modify any fields that are writable to the 
 Student Administrator type. 
+
 4. **Schedules** (write access) – This grants the Student Administrators the ability to modify the rotation schedule for any 
 course within the school. Please note, read access is automatically given to any user with Student Administrator access. 
+
 5. **Evaluations** – This grants the Student Administrators the ability to create, deliver and view evaluations delivered by other 
 Student Administrators. Evaluations delivered at the course level are not available to Student Administrators. 
+
 6. **Reports** – This grants the Student Administrators the ability to run reports across any course and for any Student in the 
 entire school. There may be additional reports available to the Student Administrator that are not available to the Course 
 Coordinator. 
