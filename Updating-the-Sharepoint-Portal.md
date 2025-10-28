@@ -9,17 +9,35 @@ To begin, click Edit in the top-right corner of the page.
 
 ## MSE Top 5
 
-1. Copy the latest Top 5 email content.
-2. Open the [Top 5 page](https://indiana.sharepoint.com/sites/msteams_c81e5b/SitePages/TOP-5.aspx).
-3. Click Edit (pencil icon).
-4. Paste the newsletter text into the content box.
-5. Click Republish.
-6. Return to the main portal page.
-7. Edit the Top 5 button:
-8. Click the button labeled with a date.
-9. Click the pencil icon to edit.
-10. Update the date label.
-11. Click Update News (top-right).
+1. Copy the new content
+
+- Open the latest Top 5 email.
+
+- Copy the entire email content.
+
+2. Update the Top 5 page
+
+- Open the Top 5 page in the CMS.
+
+- Click Edit (🖉).
+
+- Paste the copied newsletter text into the content box.
+
+- Click Republish.
+
+3.  Update the Top 5 button on the main portal
+
+- Return to the main portal page.
+
+- Locate the Top 5 button (labeled with the previous date).
+
+- Click the button labeled with a date.
+
+- Click Edit (🖉).
+
+- Update the date label to match the new issue.
+
+- Click Update News (top-right).
 
 ## Newsletters and Blogs
 
