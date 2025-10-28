@@ -493,7 +493,8 @@ EM, Rady, Sub-I
 
 What do those MedHub Roles and Permissions Mean?
 
-**Student Administrator**
+#### **Student Administrator**
+
     - Student Administrators (i.e. Dean's office ) have school-level access. Users of this type can view demographic information for any 
     - Student within the school (if that access is granted at the user level) and view/modify evaluations delivered by other Student Administrators (not 
 delivered at the course level – if that access is granted at the user level). These users can also run reports for any course or 
@@ -504,29 +505,28 @@ Settings for Student Administrators can only be found from within the Student Ad
 From the Home page, click on the 'Student Administrators' link within the 'Security' channel of the center column. 
 
 The available access points are: 
-**Security**
-: This grants Student Administrators the ability to create or inactivate other School/Course Coordinator across 
+
+**Security:** This grants Student Administrators the ability to create or inactivate other School/Course Coordinator across 
 the institution. This also allows this user to grant and rescind different accesses for new and existing users.
 
-**Settings/Lists**
-: This grants the Student Administrators the ability to modify or set school settings found in the “School 
+**Settings/Lists:** This grants the Student Administrators the ability to modify or set school settings found in the “School 
 Settings” link. This also allows the Student Administrator to modify any list in the “List Management” section. 
 
-3. **Student Demographics** – This grants the Student Administrators the ability to view demographics for all Students (current 
+**Student Demographics:** – This grants the Student Administrators the ability to view demographics for all Students (current 
 or historic) within the 'Student Management' section. They will also have access to modify any fields that are writable to the 
 Student Administrator type. 
 
-4. **Schedules** (write access) – This grants the Student Administrators the ability to modify the rotation schedule for any 
+**Schedules (write access):** This grants the Student Administrators the ability to modify the rotation schedule for any 
 course within the school. Please note, read access is automatically given to any user with Student Administrator access. 
 
-5. **Evaluations** – This grants the Student Administrators the ability to create, deliver and view evaluations delivered by other 
+**Evaluations:** This grants the Student Administrators the ability to create, deliver and view evaluations delivered by other 
 Student Administrators. Evaluations delivered at the course level are not available to Student Administrators. 
 
-6. **Reports** – This grants the Student Administrators the ability to run reports across any course and for any Student in the 
+**Reports:** This grants the Student Administrators the ability to run reports across any course and for any Student in the 
 entire school. There may be additional reports available to the Student Administrator that are not available to the Course 
 Coordinator. 
 
-**Coordinator**
+#### **Coordinator**
 
 Course coordinators have course-level access. Users of this type can only view demographic information for Students currently 
 enrolled in a course/clerkship that this Coordinator has access to view (if that access is granted at the user level). 
@@ -537,34 +537,37 @@ From the Home page, click on the 'Student Coordinators' link within the 'Securit
 
 The available accesses are: 
 
-1. **Settings/Lists** – This grants the Course Coordinators the ability to modify or set course settings found in the “Clerkship 
+**Settings/Lists:** This grants the Course Coordinators the ability to modify or set course settings found in the “Clerkship 
 Settings” link on the Home page. From this page, the primary Course Coordinator and the primary and Associate Course 
 Directors may be set, along with a host of other settings. 
 
-2. **Student Demographics** – This grants the Course Coordinator the ability to view demographics for Students who are 
+**Student Demographics:** This grants the Course Coordinator the ability to view demographics for Students who are 
 enrolled in their course within the 'Student Management' section. Students who have recently completed the course will be 
 available to the Course Coordinator up to 180 days after the course end date (these inactive Students' names will be grayed-out 
-on the pull- 
-down menu). They will also have access to modify any fields that are writable to the Course Coordinator type for the Students 
+on the pull-down menu). They will also have access to modify any fields that are writable to the Course Coordinator type for the Students 
 that are viewable to them. 
-3. **Evaluations** – This grants the Course Coordinators the ability to create, deliver and view evaluations delivered by other 
+
+**Evaluations:** This grants the Course Coordinators the ability to create, deliver and view evaluations delivered by other 
 Course Coordinators. Evaluations delivered at the course level are not available to Student Administrators. 
-4. **Schedules** – This grants the Course Coordinators the ability to modify the rotation schedule for their course. 
-5. **Conferences** – This grants the Course Coordinators the ability to modify the conference schedule for their course. It also 
+
+**Schedules:** This grants the Course Coordinators the ability to modify the rotation schedule for their course. 
+
+**Conferences:** This grants the Course Coordinators the ability to modify the conference schedule for their course. It also 
 allows the Course Coordinator to take attendance for all conferences (current and historic – not future) in their course. 
-6. **Procedures** – This grants the Course Coordinators the ability to view logged procedures for all Students/Residents 
+
+**Procedures:** This grants the Course Coordinators the ability to view logged procedures for all Students/Residents 
 (current and historic) ever enrolled in the course. 
-7. **Reports** – This grants the Course Coordinators the ability to run reports across any course they have access to. They can 
+
+**Reports:** This grants the Course Coordinators the ability to run reports across any course they have access to. They can 
 also run reports for any Students (current and historic) in their course only. 
 
 ### Setting up a Course
 
 #### Go to **Site Management** (Student Admin)
-
-2. Click on **add new course** at the bottom of the screen.
-3. Enter the **Course Name**
-4. Enter the abbreviation (Course Code, 93ZE…., etc.)
-5. Add a course parent if applicable
+1. Click on **add new course** at the bottom of the screen.
+2. Enter the **Course Name**
+3. Enter the abbreviation (Course Code, 93ZE…., etc.)
+4. Add a course parent if applicable
 5. Select appropriate campus
 6. Select the appropriate class years under group
 
