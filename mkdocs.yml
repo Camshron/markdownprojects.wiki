@@ -1,0 +1,74 @@
+# mkdocs.yml
+site_name: markdownprojects
+site_url: https://github.com/Camshron/markdownprojects/wiki/ # Remember to replace 'your-username'
+
+theme:
+  name: rtd-dropdown
+  font:
+    text: Benton Sans
+    code: Fira Code
+  palette:
+    - scheme: default
+      primary: blue
+      accent: amber
+  features:
+    - navigation.tabs
+    - navigation.instant
+    - navigation.indexes
+    - content.code.copy
+    - content.tabs.link
+    - content.action.edit
+    - navigation.sections
+    - toc.integrate
+    - content.tooltips
+    - content.footnotes
+    - content.action.view # Allows users to view the raw Markdown source
+  
+
+extra:
+  version:
+    provider: mike
+
+
+# Added Features #
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - footnotes
+  - attr_list
+  - def_list
+  - pymdownx.highlight # Necessary for code highlighting features
+  - pymdownx.superfences # For advanced code blocks (like diagrams)
+  - pymdownx.snippets # Useful for reusing content
+  - pymdownx.details # For expandable sections
+  - pymdownx.tabbed: # For content tabs
+      alternate_style: true
+
+plugins:
+  - search
+  - mike
+  - awesome-nav     
+ # - minify: # Optional: Minify HTML, CSS, JS for faster loading
+ #     minify_html: true
+  - git-revision-date:
+      enabled: true
+  - git-authors:
+      enabled: true
+  - section-index:
+      enabled: true
+  - redirects
+  - exclude:
+      glob:
+        - "Home.md"
+        - "AOC-Form-for-Faculty-Staff.md" # Exclude the README from the navigation
+        - "Creating-Graduation-Slides.md"
+        - "Creating-Name-Badges.md"
+        - "Creating-Program-Booklets.md"
+        - "Mail-Merge-Based-Projects.md"
+        - "MD-Student-News-Wiki.md"
+        - "Medhub-Student-Admin-Guide.md"
+        - "Operations-Technology-Onboarding-Wiki.md"
+        - "Updating-the-Sharepoint-Portal.md"
+
+  
