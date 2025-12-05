@@ -10,10 +10,10 @@ This Wiki contains all of the tutorial documents that I have created.
 ![LiveWhale](https://img.shields.io/badge/LiveWhale-3498db)
 
 <!-- Tools / Environment (Light Gray) -->
-![Markdown](https://img.shields.io/badge/Format-Markdown-A3A3A3)
-![VS Code](https://img.shields.io/badge/Editor-VS_Code-A3A3A3)
-![GitHub](https://img.shields.io/badge/Version_Control-GitHub-A3A3A3)
-![Python](https://img.shields.io/badge/Mkdocs-Python-A3A3A3)
+![Markdown](https://img.shields.io/badge/Tools-Markdown-A3A3A3)
+![VS Code](https://img.shields.io/badge/Tools-Editor-VS_Code-A3A3A3)
+![GitHub](https://img.shields.io/badge/Tools-Version_Control-GitHub-A3A3A3)
+![Python](https://img.shields.io/badge/Tools-Mkdocs_Python-A3A3A3)
 
 <!-- Skills (Purple) -->
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-8e44ad)
