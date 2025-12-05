@@ -1,5 +1,3 @@
-# 2. Branding and Communications Standards
-
 ## 2.1 Overview
 
 MD Student News follows IU branding and plain-language standards.
