@@ -16,8 +16,8 @@ This Wiki contains all of the tutorial documents that I have created.
 ![Python](https://img.shields.io/badge/Mkdocs-Python-A3A3A3)
 
 <!-- Skills (Purple) -->
-![Technical Writing](https://img.shields.io/badge/Technical_Writing-8e44ad)
-![Process Documentation](https://img.shields.io/badge/Process_Documentation-8e44ad)
-![Knowledge Management](https://img.shields.io/badge/Knowledge_Management-8e44ad)
-![HTML & CSS](https://img.shields.io/badge/Web_Development-8e44ad)
+![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-8e44ad)
+![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-8e44ad)
+![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-8e44ad)
+![HTML & CSS](https://img.shields.io/badge/Skill-Web_Development-8e44ad)
 
