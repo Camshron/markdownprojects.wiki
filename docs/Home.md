@@ -4,24 +4,25 @@ This Wiki contains all of the tutorial documents that I have created.
 
 # MD Student News Operational Guide
 
-<!-- Status -->
-![Documentation Status](https://img.shields.io/badge/Documentation-Complete-brightgreen)
-![Last Updated](https://img.shields.io/badge/Updated-2025-2ea44f)
-![Maintained](https://img.shields.io/badge/Maintained-Active-0e8a16)
+<!-- Documentation Status (Green) -->
+![Documentation Status](https://img.shields.io/badge/Documentation-Complete-2ecc71)
+![Last Updated](https://img.shields.io/badge/Updated-2025-2ecc71)
+![Maintained](https://img.shields.io/badge/Maintained-Active-2ecc71)
 
-<!-- Platforms -->
-![Salesforce Marketing Cloud](https://img.shields.io/badge/Salesforce_Marketing_Cloud-Blue-0A74DA)
-![SharePoint](https://img.shields.io/badge/SharePoint-Teal-0078A3)
-![Smartsheet](https://img.shields.io/badge/Smartsheet-Indigo-4B5D67)
-![Sitecore](https://img.shields.io/badge/Sitecore-Crimson-CC0000)
-![LiveWhale](https://img.shields.io/badge/LiveWhale-Purple-6A0DAD)
+<!-- Platforms / Systems (Blue) -->
+![Salesforce Marketing Cloud](https://img.shields.io/badge/Salesforce_Marketing_Cloud-3498db)
+![SharePoint](https://img.shields.io/badge/SharePoint-3498db)
+![Smartsheet](https://img.shields.io/badge/Smartsheet-3498db)
+![Sitecore](https://img.shields.io/badge/Sitecore-3498db)
+![LiveWhale](https://img.shields.io/badge/LiveWhale-3498db)
 
-<!-- Environment -->
-![Markdown](https://img.shields.io/badge/Format-Markdown-444444)
-![VS Code](https://img.shields.io/badge/Editor-VS_Code-007ACC)
-![GitHub](https://img.shields.io/badge/Version_Control-GitHub-171515)
+<!-- Tools / Environment (Dark Gray) -->
+![Markdown](https://img.shields.io/badge/Format-Markdown-555555)
+![VS Code](https://img.shields.io/badge/Editor-VS_Code-555555)
+![GitHub](https://img.shields.io/badge/Version_Control-GitHub-555555)
 
-<!-- Skills -->
-![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-F9A825)
-![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-FF7043)
-![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-AB47BC)
+<!-- Skills (Purple) -->
+![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-8e44ad)
+![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-8e44ad)
+![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-8e44ad)
+
