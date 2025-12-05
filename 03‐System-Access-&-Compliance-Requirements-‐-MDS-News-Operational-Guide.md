@@ -15,10 +15,10 @@ Staff require access to multiple platforms:
 
 | Platform | Contact |
 |---------|---------|
-| LiveWhale | Lynn Boak |
-| Salesforce | Online access request only |
-| SharePoint/Smartsheet | Joel Smith |
-| Sitecore | Alyssa Geisler |
+|**LiveWhale**| Lynn Boak |
+|**Salesforce** | Online access request only |
+|**SharePoint/Smartsheet** | Joel Smith |
+|**Sitecore** | Alyssa Geisler |
 
 ## 3.3 Salesforce Access Procedure
 
@@ -26,12 +26,12 @@ Staff require access to multiple platforms:
 2. Scroll to "Getting access to Marketing Cloud".
 3. Open the request form.
 4. Complete fields:  
-   - Username: IU username  
-   - Request Type: Request Access  
-   - Include Comms Module: Yes  
-   - Unit: 7325516  
-   - User Type: Communications User Only  
-   - Leave Data Population unchecked  
+   - **Username:** IU username  
+   - **Request Type:** Request Access  
+   - **Include Comms Module:** Yes  
+   - **Unit:** 7325516  
+   - **User Type:** Communications User Only  
+   - **Data Population:** leave unchecked  
 5. Complete compliance tutorials.
 6. Submit request.
 
