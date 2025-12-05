@@ -13,10 +13,11 @@ This Wiki contains all of the tutorial documents that I have created.
 ![Markdown](https://img.shields.io/badge/Format-Markdown-A3A3A3)
 ![VS Code](https://img.shields.io/badge/Editor-VS_Code-A3A3A3)
 ![GitHub](https://img.shields.io/badge/Version_Control-GitHub-A3A3A3)
-![Python](https://img.shields.io/badge/Mkdocs-Phython-A3A3A3)
+![Python](https://img.shields.io/badge/Mkdocs-Python-A3A3A3)
 
 <!-- Skills (Purple) -->
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-8e44ad)
 ![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-8e44ad)
 ![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-8e44ad)
+![HTML & CSS](https://img.shields.io/badge/Web Development-8e44ad)
 
