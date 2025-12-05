@@ -1,5 +1,3 @@
-# 00-Readme - MD Student News Operational Guide 
-
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-orange)
 ![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-yellow)
 ![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-blueviolet)
