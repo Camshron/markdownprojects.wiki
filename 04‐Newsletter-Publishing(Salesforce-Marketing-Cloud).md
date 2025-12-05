@@ -1,5 +1,3 @@
-# 4. Newsletter Publishing (Salesforce Marketing Cloud)
-
 ## 4.1 Purpose
 
 Defines procedures for preparing and sending MD Student News newsletters.
