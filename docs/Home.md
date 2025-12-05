@@ -2,8 +2,6 @@ Welcome to my Markdown Projects Wiki!
 
 This Wiki contains all of the tutorial documents that I have created.
 
-# MD Student News Operational Guide
-
 <!-- Documentation Status (Green) -->
 ![Documentation Status](https://img.shields.io/badge/Documentation-Complete-2ecc71)
 
@@ -15,9 +13,9 @@ This Wiki contains all of the tutorial documents that I have created.
 ![LiveWhale](https://img.shields.io/badge/LiveWhale-3498db)
 
 <!-- Tools / Environment (Dark Gray) -->
-![Markdown](https://img.shields.io/badge/Format-Markdown-555555)
-![VS Code](https://img.shields.io/badge/Editor-VS_Code-555555)
-![GitHub](https://img.shields.io/badge/Version_Control-GitHub-555555)
+![Markdown](https://img.shields.io/badge/Format-Markdown-A3A3A3)
+![VS Code](https://img.shields.io/badge/Editor-VS_Code-A3A3A3)
+![GitHub](https://img.shields.io/badge/Version_Control-GitHub-A3A3A3)
 
 <!-- Skills (Purple) -->
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-8e44ad)
