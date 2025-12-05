@@ -1,5 +1,3 @@
-# 3. System Access and Compliance Requirements
-
 ## 3.1 Overview
 
 Staff require access to multiple platforms:
