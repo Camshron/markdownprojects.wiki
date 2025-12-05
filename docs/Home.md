@@ -19,5 +19,5 @@ This Wiki contains all of the tutorial documents that I have created.
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-8e44ad)
 ![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-8e44ad)
 ![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-8e44ad)
-![HTML & CSS](https://img.shields.io/badge/Web Development-8e44ad)
+![HTML & CSS](https://img.shields.io/badge/Web_Development-8e44ad)
 
