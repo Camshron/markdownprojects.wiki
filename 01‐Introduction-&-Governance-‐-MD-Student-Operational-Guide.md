@@ -1,5 +1,3 @@
-# 1. Introduction and Governance
-
 ## 1.1 Purpose
 
 The MD Student News Operational Guide provides procedural instructions, standards, and reference materials for staff supporting MD Student News communications at IUSM Medical Student Education.
