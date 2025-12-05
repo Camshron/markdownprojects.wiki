@@ -1,6 +1,7 @@
 Welcome to my Markdown Projects Wiki!
 
 This Wiki contains all of the tutorial documents that I have created.
+
 **Skills**
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-orange)
 ![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-yellow)
