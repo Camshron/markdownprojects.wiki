@@ -12,6 +12,7 @@ This Wiki contains all of the tutorial documents that I have created.
 ![LiveWhale](https://img.shields.io/badge/Platform-LiveWhale-purple)
 
 ![Sitecore](https://img.shields.io/badge/CMS-Sitecore-red)
+![Sharepoint]https://img.shields.io/badge/ECMS-Sharepoint-0078D4)
 
 ![Multi-Page Documentation](https://img.shields.io/badge/Structure-Multi--Page-success)
 
