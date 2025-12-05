@@ -6,8 +6,6 @@ This Wiki contains all of the tutorial documents that I have created.
 
 <!-- Documentation Status (Green) -->
 ![Documentation Status](https://img.shields.io/badge/Documentation-Complete-2ecc71)
-![Last Updated](https://img.shields.io/badge/Updated-2025-2ecc71)
-![Maintained](https://img.shields.io/badge/Maintained-Active-2ecc71)
 
 <!-- Platforms / Systems (Blue) -->
 ![Salesforce Marketing Cloud](https://img.shields.io/badge/Salesforce_Marketing_Cloud-3498db)
