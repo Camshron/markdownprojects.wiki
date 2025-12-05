@@ -11,8 +11,8 @@ This Wiki contains all of the tutorial documents that I have created.
 
 <!-- Tools / Environment (Light Gray) -->
 ![Markdown](https://img.shields.io/badge/Tools-Markdown-A3A3A3)
-![VS Code](https://img.shields.io/badge/Tools-Editor-VS_Code-A3A3A3)
-![GitHub](https://img.shields.io/badge/Tools-Version_Control-GitHub-A3A3A3)
+![VS Code](https://img.shields.io/badge/Tools-Editor_VS_Code-A3A3A3)
+![GitHub](https://img.shields.io/badge/Tools-Version_Control_GitHub-A3A3A3)
 ![Python](https://img.shields.io/badge/Tools-Mkdocs_Python-A3A3A3)
 
 <!-- Skills (Purple) -->
