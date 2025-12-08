@@ -49,7 +49,9 @@ Request from Alyssa Geisler; approval required for publishing.
 
 > [!Important]
 > Never share credentials.  
+
 > [!Important]
 > Confirm correct data extensions before sending newsletters.  
+
 > [!Important]
 > Complete Salesforce compliance training before access is granted.
