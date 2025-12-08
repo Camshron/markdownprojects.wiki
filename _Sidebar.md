@@ -13,4 +13,5 @@
 - [11 - Appendices](https://github.com/Camshron/markdownprojects/wiki/11%E2%80%90Appendices)
 
 ## Area of Concern Cards
+- [Faculty & Staff](https://github.com/Camshron/markdownprojects/wiki/AOC-Form-for-Faculty-&-Staff)
 
