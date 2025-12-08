@@ -16,5 +16,6 @@
 - [Faculty & Staff](https://github.com/Camshron/markdownprojects/wiki/AOC-Form-for-Faculty-&-Staff)
 
 ## Medhub Student Admin Guide
+- [Backend Setup](https://github.com/Camshron/markdownprojects/wiki/Medhub-Student-Admin-Guide)
 
 
