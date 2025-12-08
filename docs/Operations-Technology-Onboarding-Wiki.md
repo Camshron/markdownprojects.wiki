@@ -69,7 +69,14 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ### Granting Printer Access to New Employees
 
-See [Printer Setup](https://indiana.sharepoint.com/:u:/r/sites/msteams_c81e5b/SitePages/I.aspx?csf=1&web=1&e=12HpdX) for more information
+1. Connect to the IU Network via Eduroam or Wired Network.  
+2. Restart or Log Off/On, verify if it showed up.  
+
+3. Copy/Paste this link into the address bar of file explorer and hit Enter. [\\universal.print.iu.edu\Universal_IU_Print](file://universal.print.iu.edu/Universal_IU_Print)  
+
+4. If nothing shows up, please open the Software Center, by typing “Software Center” in the search bar.
+5. Search for and download **IU Universal Print Queue**. 
+6. Repeat step 3. 
 
 > [!Note]
 > If the employee still does not have access, after setup, contact [htshelp@iu.edu](htshelp@iu.edu) for assistance.
