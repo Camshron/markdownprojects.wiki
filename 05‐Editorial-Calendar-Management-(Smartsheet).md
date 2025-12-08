@@ -57,7 +57,7 @@ Use Date and Event Date fields appropriately.
 1. Open the Smartsheet report that corresponds to the current month.
 
 > [!Note] 
-> ** Example:** December 2025 Report
+> **Example:** December 2025 Report
 
 2. Click the paper symbol on the right that shows an arrow pointing up.
 3. Switch Read Only-Full to: ON
