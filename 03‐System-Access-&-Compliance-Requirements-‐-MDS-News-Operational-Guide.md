@@ -47,6 +47,9 @@ Request from Alyssa Geisler; approval required for publishing.
 
 ## 3.7 Compliance Notes
 
-- Never share credentials.  
-- Confirm correct data extensions before sending newsletters.  
-- Complete Salesforce compliance training before access is granted.
+> [!Important]
+> Never share credentials.  
+> [!Important]
+> Confirm correct data extensions before sending newsletters.  
+> [!Important]
+> Complete Salesforce compliance training before access is granted.
