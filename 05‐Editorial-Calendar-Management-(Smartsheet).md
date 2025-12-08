@@ -52,9 +52,17 @@ Use Date and Event Date fields appropriately.
 
 ## 5.9 Sharing Editorial Budget
 
-1. Publish Smartsheet report.  
-2. Set access to “Anyone with link”.  
-3. Post in Teams with dates and link.
+1. Open the Smartsheet report that corresponds to the current month.
+
+> [!Note] 
+> ** Example:** December 2025 Report
+
+2. Click the paper symbol on the right that shows an arrow pointing up.
+3. Switch Read Only-Full to: ON
+4. Set access to “Anyone with link”.  
+5. Copy the "Anyone can view this report online at:" link.
+6. Post in Teams with dates and link.
+
 
 ## 5.10 Outcome
 
