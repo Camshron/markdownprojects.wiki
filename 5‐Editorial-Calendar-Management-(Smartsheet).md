@@ -54,7 +54,7 @@ Use Date and Event Date fields appropriately.
 
 ## 5.9 Sharing Editorial Budget
 
-1. Open the Smartsheet report that corresponds to the current month.
+See [Releasing the Editorial Calendar](ReleasingtheBubo.md) for details
 
 > [!Note] 
 > **Example:** December 2025 Report
