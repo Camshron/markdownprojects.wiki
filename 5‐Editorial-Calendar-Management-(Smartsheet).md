@@ -54,7 +54,7 @@ Use Date and Event Date fields appropriately.
 
 ## 5.9 Sharing Editorial Budget
 
-See [Releasing the Editorial Calendar](ReleasingtheBubo.md) for details
+See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownprojects/wiki/Sharing-the-Editorial-Calendar) for details
 
 > [!Note] 
 > **Example:** December 2025 Report
