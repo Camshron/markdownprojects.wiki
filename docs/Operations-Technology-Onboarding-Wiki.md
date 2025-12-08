@@ -1,4 +1,6 @@
-## Purpose
+## Introduction
+
+### Purpose
 
 To document the the step-by-step process for setting up a new employee's workspace.
 
@@ -6,13 +8,13 @@ To document the the step-by-step process for setting up a new employee's workspa
 - Assisting with initial log-in.  
 - Providing printer access, and assigning a phone number.
 
-## Responsibilities
+#### Responsibilities
 
 **Role:** Curriculum Data Coordinator
 
 **Primary Responsibility:** Oversee and complete all onboarding workspace setup tasks.
 
-## Definitions
+### Definitions
 
 |Term|Definition|
 |----|----------|
@@ -23,6 +25,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 |**S/T(Service Tag)**| The alphanumeric code determines when a laptop warranty expires.|
 
 --- 
+## Procedure
 
 ### Setting Up New Employee Workspace
 
@@ -37,7 +40,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 2. Device Connectivity
    - Verify that all devices connect and are operational.
 
-### Assign a Computer to a New Employee
+#### Assign a Computer to a New Employee
 
 ---
 > ⚠️**Note:** Before assigning a laptop to a new employee make sure to wipe the computer down with a microfiber cloth that is slightly damp(wrung    out so that it does not drip). A Clorox wipe would be ok to use on the keys but not on the screen. 
