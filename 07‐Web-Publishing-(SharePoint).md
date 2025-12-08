@@ -22,7 +22,7 @@ Applies to all staff preparing SharePoint news posts.
 ## 7.5 Entering Content
 
 - Add a clear title; no punctuation like : ; –  
-- Set author to `mdsnews@iu.edu`  
+- Set author to mdsnews@iu.edu  
 - Paste content (format-minimized)  
 - Disable comments  
 
@@ -35,13 +35,13 @@ Applies to all staff preparing SharePoint news posts.
 
 ## 7.7 Final Review
 
-Check:
-
-- Correct title, author  
-- Content accuracy  
-- Links working  
-- Comments off  
-- Scheduling correct  
+> [!important]
+> Check:
+> - Correct title, author  
+> - Content accuracy  
+> - Links working  
+> - Comments off  
+> - Scheduling correct  
 
 ## 7.8 Linking to Smartsheet
 
