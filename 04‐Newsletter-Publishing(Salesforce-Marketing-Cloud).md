@@ -14,7 +14,11 @@ Covers weekly editions, phase-specific versions, stakeholder versions, and LOA v
 
 ## 4.4 Folder Structure
 
-Email Studio → Content → Folder named by date (`YYYY-MM-DD`)
+```
+Email Studio
+└── Content
+    └── Folder named by date (YYYY-MM-DD)
+```
 
 ## 4.5 Editing Newsletter Draft
 
