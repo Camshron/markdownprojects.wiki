@@ -14,6 +14,8 @@ This Wiki contains all of the tutorial documents that I have created.
 ![VS Code](https://img.shields.io/badge/Tools-Editor_VS_Code-A3A3A3)
 ![GitHub](https://img.shields.io/badge/Tools-Version_Control_GitHub-A3A3A3)
 ![Python](https://img.shields.io/badge/Tools-Mkdocs_Python-A3A3A3)
+![Microsoft](https://img.shields.io/badge/Tools-Word-A3A3A3)
+![Microsoft](https://img.shields.io/badge/Tools-Excel-A3A3A3)
 
 <!-- Skills (Purple) -->
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-8e44ad)
