@@ -30,13 +30,15 @@ Smartsheet is the authoritative planning tool for MD Student News.
 
 ## 5.5 Linking SharePoint Articles
 
-Right-click → Hyperlink → Paste URL.
+1. Right-click cell.
+2. Select Hyperlink.
+3. Paste URL.
 
 ## 5.6 Repeat Submissions
 
-- Add repeat date  
-- Copy submission into future Outlook folder  
-- Create future calendar entry  
+1. Add repeat date  
+2. Copy submission into future Outlook folder  
+3. Create future calendar entry  
 
 ## 5.7 Event Tracking
 
