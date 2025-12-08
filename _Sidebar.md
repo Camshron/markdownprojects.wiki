@@ -1,2 +1,2 @@
 # MD Student News Operational Guide
--[[Readme]]
+-[[Readme]](readme.md)
