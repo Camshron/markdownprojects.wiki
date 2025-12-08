@@ -16,7 +16,8 @@ Applies to all staff handling the MDS News inbox and submission folders.
 
 Create a folder for each edition:
 
-Example: 2025-07-22 Edition
+>[!Note]
+> **Example:** 2025-07-22 Edition
 
 ## 6.5 Organizing Submissions
 
