@@ -40,7 +40,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 2. Device Connectivity
    - Verify that all devices connect and are operational.
 
-#### Assign a Computer to a New Employee
+### Assign a Computer to a New Employee
 
 
 > [!Note] 
