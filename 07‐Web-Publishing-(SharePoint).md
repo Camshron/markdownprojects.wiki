@@ -45,7 +45,10 @@ Applies to all staff preparing SharePoint news posts.
 
 ## 7.8 Linking to Smartsheet
 
-Copy article URL → right-click the Title/Link cell → Hyperlink → Paste URL.
+1. Copy article URL. 
+2. Right-click the Title/Link cell. 
+3. Hyperlink 
+4. Paste URL.
 
 ## 7.9 Outcome
 
