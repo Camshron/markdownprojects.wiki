@@ -33,7 +33,8 @@ Email Studio
 2. Phase-specific versions (P1Y1, P1Y2, Phase 2, Phase 3)  
 3. LOA version  
 
-Transactional template required for student communications.
+> [!Important]
+> Transactional template required for student communications.
 
 ## 4.7 Stakeholders Version
 
