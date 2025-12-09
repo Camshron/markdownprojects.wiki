@@ -1,4 +1,5 @@
-1. You will receive an email stating:</br>
+1. You will receive an email stating:
+
 **“You have been issued an area of concern in Test Competency. The individual who issued this AOC should have discussed it with you before this AOC was issued.”
 “If you would like to appeal this Area of Concern, please click Open Request, and enter your reasoning. If you have not appealed in 7 days, the AOC will move forward.”**
 
