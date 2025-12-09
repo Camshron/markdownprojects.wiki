@@ -32,7 +32,7 @@
      - Add up to two more competencies if needed.
    - Issuer Comments
 
-<img width="408" height="484" alt="image" src="https://github.com/user-attachments/assets/87c88cc0-cd68-4de4-b6ae-81fb368343dd" />
+<img width="350" height="454" alt="image" src="https://github.com/user-attachments/assets/87c88cc0-cd68-4de4-b6ae-81fb368343dd" />
 
 
 
