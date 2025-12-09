@@ -62,6 +62,8 @@ MD Student News Stakeholders
           |P1Y2_Class of 2028
           |P2_Class of 2027
           |P3_Class of 2026
+          |LOAs_0825  
+
 ```
 
 
@@ -72,13 +74,6 @@ MD Student News Stakeholders
 - Apply Transactional template  
 - Select correct Data Extension  
 - Schedule at 5:30 PM ET  
-
-## 4.9 LOA Version
-
-- Includes all phase content  
-- Uses Transactional template  
-- Data Extension: `LOAs_0825`  
-- Publication List: MD Student News Students  
 
 ## 4.10 Weekly Events Newsletter
 
@@ -94,6 +89,8 @@ Checklist includes:
 - Correct publication list  
 - Working links  
 - No missing content  
+- Listed dates are correct
+- Correct spelling & grammar
 
 ## 4.12 Outcome
 
