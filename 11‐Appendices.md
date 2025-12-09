@@ -42,10 +42,15 @@
 
 
 **Stakeholders:** IN-MED → MD Student News Events → Stakeholders
+
 **P1Y1:** AY 2025-2026 → P1Y1_Class of 2029
+
 **P1Y2:** AY 2025-2026 → P1Y2_Class of 2028
+
 **Phase 2:** P2_Class of 2027
+
 **Phase 3:** P3_Class of 2026
+
 **LOA:** → LOAs_0825
 
 ## Appendix C: Templates
