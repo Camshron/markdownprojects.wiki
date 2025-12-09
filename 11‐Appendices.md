@@ -71,7 +71,7 @@
 ### C.3 Teams Budget Message
 
 Here is the budget for [Month Day, Year].
-Please send edits by 10 am on Monday, [Month Day, Year].
+"Please send edits by 10 am on Monday, [Month Day, Year]."
 
 ## Appendix D: Screenshot Placeholders
 
@@ -82,3 +82,4 @@ Please send edits by 10 am on Monday, [Month Day, Year].
 | Version | Date | Description | Author |
 |---------|------|-------------|--------|
 | 1.0 | 12/05/25| Initial release | Joel R. Smith |
+| 1.6 | 12/09/25| Formatting Updates| Joel R. Smith|
