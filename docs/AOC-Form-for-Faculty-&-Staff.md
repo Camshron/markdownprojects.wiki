@@ -4,6 +4,9 @@
 
 ## 1. [Go to the form](https://app.smartsheet.com/b/form/b7badc12ab6142d1b2751ecd2b5a357c) 
 
+<img width="250" height="325" alt="image" src="https://github.com/user-attachments/assets/1ce1f069-35d6-48a8-a53b-ad9fb9dd2427" />
+
+
 ## 2. **Fill out the Student Information:**
    - Student University ID 
      - If Known 
@@ -18,6 +21,11 @@
    - Has the issuer discussed AOC with the student? 
      - Check the box to indicate if you have done so.  
      - Do not submit an AOC until you have discussed it with the student.
+
+<img width="374" height="115" alt="image" src="https://github.com/user-attachments/assets/2be9070b-895b-4145-bbc3-0bd3ab2c6926" />
+
+
+
 
 ## 4. Add Competency and Comments:
    - Competency
