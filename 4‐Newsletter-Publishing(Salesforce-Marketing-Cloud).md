@@ -55,14 +55,13 @@ MD Student News Stakeholders
 ### Data Extension Paths
 
 ```
-| └─>IN-MED
-|    └─>MD Student News Events
-|       └─>AY 2025-2026  
-|          |P1Y1_Class of 2029_0725
-|          |P1Y2_Class of 2028
-|          |P2_Class of 2027
-|          |P3_Class of 2026
-|
+└─>IN-MED
+    └─>MD Student News Events
+       └─>AY 2025-2026  
+          |P1Y1_Class of 2029_0725
+          |P1Y2_Class of 2028
+          |P2_Class of 2027
+          |P3_Class of 2026
 ```
 
 
