@@ -14,6 +14,7 @@
 
 ## Area of Concern Cards
 - [Faculty & Staff](https://github.com/Camshron/markdownprojects/wiki/AOC-Form-for-Faculty-&-Staff)
+- [[Students]]
 
 ## Medhub Student Admin Guide
 - [Backend Setup](https://github.com/Camshron/markdownprojects/wiki/Medhub-Student-Admin-Guide)
