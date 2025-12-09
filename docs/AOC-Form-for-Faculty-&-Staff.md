@@ -5,6 +5,9 @@ This document provides standardized instructions for submitting an Area of Conce
 ## Scope
 
 This procedure applies to all faculty, staff, or authorized individuals responsible for issuing an AOC for a medical student.
+
+## Procedure
+
 > [!Caution]
 > There is no **Save for Later** option - you must have all the information that you intend to share ready before submitting. Fields marked with a red asterisk required.
 
@@ -13,20 +16,25 @@ This procedure applies to all faculty, staff, or authorized individuals responsi
 <img width="250" height="325" alt="image" src="https://github.com/user-attachments/assets/1ce1f069-35d6-48a8-a53b-ad9fb9dd2427" />
 
 
-### 2. **Fill out the Student Information:**
-   - Student University ID 
-     - If Known 
-   - Student First and Last Name
-   - Student Email
-   - Course / Clerkship / Elective / Other
-   - Phase
+### 2. Complete the Student Information Section
+
+Enter the required student details in the corresponding fields:
+
+- **University ID** (if known)
+- **Student First and Last Name**
+- **Student Email Address**
+- **Course / Clerkship / Elective / Other**
+- **Phase of curriculum**
+
+Ensure all required fields are completed before proceeding.
 
 ### 3. Fill out the Issuer Information: 
-   - Who is issuing the AOC? 
-   - Issuer email address 
-   - Has the issuer discussed AOC with the student? 
-     - Check the box to indicate if you have done so.  
-     - Do not submit an AOC until you have discussed it with the student.
+- **Who is issuing the AOC?** 
+- **Issuer email address** 
+- **Has the issuer discussed AOC with the student?** 
+    - Check the box to indicate if you have done so.  
+      > [!note]Do not submit an AOC until you have discussed it with the student.
+      >
 
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/2be9070b-895b-4145-bbc3-0bd3ab2c6926" />
 
