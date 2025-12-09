@@ -25,14 +25,16 @@
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/2be9070b-895b-4145-bbc3-0bd3ab2c6926" />
 
 
-
-
 ## 4. Add Competency and Comments:
    - Competency
    - Additional competencies to address? [Checkbox]
      - Click the checkbox.
      - Add up to two more competencies if needed.
    - Issuer Comments
+
+<img width="408" height="484" alt="image" src="https://github.com/user-attachments/assets/87c88cc0-cd68-4de4-b6ae-81fb368343dd" />
+
+
 
 ## 5. Upload a Word document with additional comments or other supporting materials. 
    - If you choose to upload further documentation, use the naming convention below. 
