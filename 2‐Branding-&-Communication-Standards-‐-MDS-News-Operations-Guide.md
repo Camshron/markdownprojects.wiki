@@ -1,6 +1,6 @@
 ## 2.1 Overview
 
-MD Student News follows IU branding and plain-language standards.
+MD Student News follows [IU branding](https://www.iu.edu/brand/index.html) and plain-language standards.
 
 ## 2.2 General Style
 
