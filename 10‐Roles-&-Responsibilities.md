@@ -8,15 +8,16 @@ Applies to Communications Specialists, Curriculum Data Coordinators, Multimedia 
 
 ## 10.3 Communications Specialist
 
-- Owns documentation  
+- Co-owns documentation  
 - Reviews/approves content  
 - Manages editorial decisions  
 - Ensures branding compliance  
 - Coordinates with Strategic Communications  
 - Oversees schedule and staff training  
 
-## 10.4 Curriculum Data Coordinator / Backup
+## 10.4 Curriculum Data Coordinator / Communications Backup
 
+- Co-owns documentation
 - Maintains Editorial Calendar  
 - Logs submissions  
 - Adds SharePoint/Sitecore links  
