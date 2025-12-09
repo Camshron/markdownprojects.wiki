@@ -50,12 +50,15 @@ Ensure all required fields are completed before proceeding.
 <img width="350" height="454" alt="image" src="https://github.com/user-attachments/assets/87c88cc0-cd68-4de4-b6ae-81fb368343dd" />
 
 
-
 ### 5. Upload a Word document with additional comments or other supporting materials. 
    - If you choose to upload further documentation, use the naming convention below. 
    - Suggested Naming convention for the file  
      - Ex. ```AOC_JS_1-30-25.docx```
    - The suggested file name is short for Area of Concern, followed by the student’s initials and the current date.  
 
+> [!note]
+> Ensure the file accurately reflects the student’s initials and the date of the AOC submission.
+
 ### 6. Click **Submit**
+
  
