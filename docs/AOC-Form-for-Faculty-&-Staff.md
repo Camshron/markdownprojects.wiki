@@ -1,13 +1,19 @@
+## Purpose
 
+This document provides standardized instructions for submitting an Area of Concern (AOC) through the designated Smartsheet form. It ensures issuers enter required information accurately and completely prior to submission.
+
+##Scope
+
+This procedure applies to all faculty, staff, or authorized individuals responsible for issuing an AOC for a medical student.
 > [!Caution]
 > There is no **Save for Later** option - you must have all the information that you intend to share ready before submitting. Fields marked with a red asterisk required.
 
-## 1. [Go to the form](https://app.smartsheet.com/b/form/b7badc12ab6142d1b2751ecd2b5a357c) 
+### 1. [Go to the form](https://app.smartsheet.com/b/form/b7badc12ab6142d1b2751ecd2b5a357c) 
 
 <img width="250" height="325" alt="image" src="https://github.com/user-attachments/assets/1ce1f069-35d6-48a8-a53b-ad9fb9dd2427" />
 
 
-## 2. **Fill out the Student Information:**
+### 2. **Fill out the Student Information:**
    - Student University ID 
      - If Known 
    - Student First and Last Name
@@ -15,7 +21,7 @@
    - Course / Clerkship / Elective / Other
    - Phase
 
-## 3. Fill out the Issuer Information: 
+### 3. Fill out the Issuer Information: 
    - Who is issuing the AOC? 
    - Issuer email address 
    - Has the issuer discussed AOC with the student? 
@@ -25,7 +31,7 @@
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/2be9070b-895b-4145-bbc3-0bd3ab2c6926" />
 
 
-## 4. Add Competency and Comments:
+### 4. Add Competency and Comments:
    - Competency
    - Additional competencies to address? [Checkbox]
      - Click the checkbox.
@@ -36,11 +42,11 @@
 
 
 
-## 5. Upload a Word document with additional comments or other supporting materials. 
+### 5. Upload a Word document with additional comments or other supporting materials. 
    - If you choose to upload further documentation, use the naming convention below. 
    - Suggested Naming convention for the file  
      - Ex. ```AOC_JS_1-30-25.docx```
    - The suggested file name is short for Area of Concern, followed by the student’s initials and the current date.  
 
-## 6. Click **Submit**
+### 6. Click **Submit**
  
