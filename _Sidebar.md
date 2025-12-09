@@ -23,3 +23,4 @@
 
 ## Other Projects
 - [Grad Slides](https://github.com/Camshron/markdownprojects/wiki/Creating-Graduation-Slides)
+- [Name Badges](https://github.com/Camshron/markdownprojects/wiki/Creating-Name-Badges)
