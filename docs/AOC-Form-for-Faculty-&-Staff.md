@@ -33,8 +33,9 @@ Ensure all required fields are completed before proceeding.
 - **Issuer email address** 
 - **Has the issuer discussed AOC with the student?** 
     - Check the box to indicate if you have done so.  
-      > [!note]Do not submit an AOC until you have discussed it with the student.
-      >
+      > [!note] 
+      > Do not submit an AOC until you have discussed it with the student.
+      
 
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/2be9070b-895b-4145-bbc3-0bd3ab2c6926" />
 
