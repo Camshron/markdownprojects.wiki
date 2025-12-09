@@ -2,7 +2,7 @@
 
 This document provides standardized instructions for submitting an Area of Concern (AOC) through the designated Smartsheet form. It ensures issuers enter required information accurately and completely prior to submission.
 
-##Scope
+## Scope
 
 This procedure applies to all faculty, staff, or authorized individuals responsible for issuing an AOC for a medical student.
 > [!Caution]
