@@ -127,7 +127,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ```mermaid
 
-flowchart LR
+flowchart TD
   %% Top-level
   Start([Start]) --> Purpose[/"Purpose:\nDocument step-by-step process\nfor setting up a new employee workspace."/]
   Purpose --> AssignTech[/Assigning Technology:\ninitial log-in, printer, phone/]
