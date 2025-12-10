@@ -14,7 +14,7 @@
    - If yes, enter your reason for the appeal, then click Submit.
    - If No, click Submit. 
 
-<img width="350" height="150" alt="image" src="https://github.com/user-attachments/assets/7857a48e-68f0-43b4-886d-1999961de96e" />
+<img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/7857a48e-68f0-43b4-886d-1999961de96e" />
 
 
 5. If you do not submit an appeal within 7 days or click No, a Competency Director will review the AOC and create the intervention plan.
