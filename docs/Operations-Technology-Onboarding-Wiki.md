@@ -134,10 +134,16 @@ flowchart TD
   AssignComputer --> ConfirmEquip["Confirm equipment info: • Verify HTS (red label) • Confirm Service Tag (ST #)"]
   ConfirmEquip --> UpdateLifecycle["Update Lifecycle Tracking Guide (enter user & laptop info)"]
 
+  %% --- LOGIN SECTION WITH SEPARATE STEPS ---
   UpdateLifecycle --> Login["Initial Log-in (Eduroam)"]
-  Login --> LoginSteps["1. Click Wi-Fi icon 2. Log into eduroam with full email 3. Enter password 4. Return to main login 5. Sign in with username & password"]
-  LoginSteps --> LoginVerify["Verify employee successfully logged in"]
+  Login --> Step1["Click Wi-Fi icon (bottom-right)"]
+  Step1 --> Step2["Select eduroam and log in using full email address"]
+  Step2 --> Step3["Enter password"]
+  Step3 --> Step4["Return to main login screen"]
+  Step4 --> Step5["Log in using username and password"]
+  Step5 --> LoginVerify["Verify employee successfully logged in"]
 
+  %% --- PRINTER SECTION ---
   LoginVerify --> Printer["Printer Access Setup"]
   Printer --> NetConnect["Connect to IU network (Eduroam or Wired)"]
   NetConnect --> RestartCheck["Restart or log off/on; check for printer"]
@@ -153,6 +159,7 @@ flowchart TD
   CheckAgain -- No --> HTSHelp["Contact htshelp@iu.edu"]
   HTSHelp --> PrinterDone
 
+  %% --- PHONE NUMBER SECTION ---
   PrinterDone --> Phone["Phone Number Assignment"]
   Phone --> Telecom["Open Telecom Services Request"]
   Telecom --> InternalService["Internal Services Requests → 'Internal to IU'"]
@@ -173,5 +180,6 @@ flowchart TD
   classDef note fill:#fff3b0,stroke:#f2c94c;
   class CleanNote,HTSHelp,BlockActivation note;
 ```
+
 
 
