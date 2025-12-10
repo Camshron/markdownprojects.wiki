@@ -13,8 +13,9 @@
 - [11 - Appendices](https://github.com/Camshron/markdownprojects/wiki/11%E2%80%90Appendices)
 
 ## Area of Concern Cards
-- [[Competency Directors]]
+- [Competency Directors](https://github.com/Camshron/markdownprojects/wiki/AOC-%E2%80%90-Competency-Directors)
 - [Faculty & Staff](https://github.com/Camshron/markdownprojects/wiki/AOC-Form-for-Faculty-&-Staff)
+- [[Lead Advisors]]
 - [Students](https://github.com/Camshron/markdownprojects/wiki/AOC-%E2%80%90-Students)
 
 ## Medhub Student Admin Guide
