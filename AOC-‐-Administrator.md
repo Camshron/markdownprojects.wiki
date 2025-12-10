@@ -6,5 +6,7 @@
 
 3. Select Intervention Request → Competency Director → Send.
 
+4. Competencies are generally tied to specific competency directors but,  there is a competency director override field if the CD needs to change.
+
 > [!NOTE]
 > These are the main tasks an AOC Administrator will perform regularly. The overall role includes additional responsibilities, and since the AOC process is still new, there may be bugs or workflow issues that the admin will need to troubleshoot.
