@@ -1,11 +1,13 @@
 ## CD Update Notifications
 
 1. You will receive an email stating:
-{{Student Name}} has been issued an AOC in Test Competency. The student has been given 7 days to appeal. You will receive another email based on that outcome.
+
+>{{Student Name}} has been issued an AOC in Test Competency. The student has been given 7 days to appeal. You will receive another email based on >that outcome.
 
 2. No further action is required until you receive another email.
 3. After seven days (and no appeal from the student), you will receive an email stating: 
-{{Student Name}} has not appealed. Please add the intervention plan within 7 days, Otherwise, you will continue to get notifications about this AOC regularly.
+
+>{{Student Name}} has not appealed. Please add the intervention plan within 7 days, Otherwise, you will continue to get notifications about this >AOC regularly.
 
 4. Click Open Request.
 5. Read the issuer's comments to determine the best intervention plan.
