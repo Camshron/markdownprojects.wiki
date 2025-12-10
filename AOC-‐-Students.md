@@ -10,7 +10,9 @@
 
 
 2. Click Open Request.
+
 3. Review the information provided.
+
 4. Decide if you are appealing the AOC:
    - If yes, enter your reason for the appeal, then click Submit.
    - If No, click Submit. 
@@ -19,4 +21,5 @@
 
 
 5. If you do not submit an appeal within 7 days or click No, a Competency Director will review the AOC and create the intervention plan.
+
 6. You will receive a copy of the AOC with the intervention plan.
