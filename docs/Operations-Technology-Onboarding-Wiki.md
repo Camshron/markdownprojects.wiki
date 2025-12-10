@@ -124,7 +124,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 ---
 ```mermaid
-flowchart LR
+flowchart TD
   Start([Start]) --> Purpose["Purpose: Document step-by-step process for setting up a new employee workspace."]
   Purpose --> AssignTech["Assigning Technology: initial log-in, printer, phone"]
   AssignTech --> Responsibilities["Role: Curriculum Data Coordinator — Primary: complete onboarding workspace setup"]
