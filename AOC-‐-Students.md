@@ -6,7 +6,7 @@
 
 “If you would like to appeal this Area of Concern, please click Open Request, and enter your reasoning. If you have not appealed in 7 days, the AOC will move forward.”
 
-<img width="3250" height="150" alt="image" src="https://github.com/user-attachments/assets/db302bcb-0758-4d4f-b7d1-e7b2413f1309" />
+<img width="325" height="150" alt="image" src="https://github.com/user-attachments/assets/db302bcb-0758-4d4f-b7d1-e7b2413f1309" />
 
 2. Click Open Request.
 3. Review the information provided.
