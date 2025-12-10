@@ -129,9 +129,9 @@ To document the the step-by-step process for setting up a new employee's workspa
 
 flowchart TD
   %% Top-level
-  Start([Start]) --> Purpose[/"Purpose:\nDocument step-by-step process\nfor setting up a new employee workspace."/]
-  Purpose --> AssignTech[/Assigning Technology:\ninitial log-in, printer, phone/]
-  AssignTech --> Responsibilities["Role: Curriculum Data Coordinator\nPrimary: complete onboarding workspace setup"]
+  Start([Start]) --> Purpose[/"Purpose:\Document step-by-step process for setting up a new employee workspace."/]
+  Purpose --> AssignTech[/Assigning Technology:initial log-in, printer, phone]
+  AssignTech --> Responsibilities["Role: Curriculum Data Coordinator Primary: complete onboarding workspace setup"]
   Responsibilities --> DefinitionsSub
 
   subgraph DefinitionsSub["Definitions"]
@@ -143,10 +143,10 @@ flowchart TD
     D5["S/T (Service Tag): warranty identifier"]
   end
 
-  DefinitionsSub --> Procedure[[Procedure:\nSet up new employee workspace]]
+  DefinitionsSub --> Procedure[[Procedure:Set up new employee workspace]]
 
   %% Hardware & device steps
-  Procedure --> Prep["Prepare Office Space:\n• 2 monitors\n• Docking station\n• Mouse & keyboard\n• Webcam\n• Speaker"]
+  Procedure --> Prep["Prepare Office Space:• 2 monitors • Docking station • Mouse & keyboard • Webcam • Speaker"]
   Prep --> DeviceConn["Verify device connectivity & operation"]
 
   DeviceConn --> AssignComputer["Assign computer to employee"]
