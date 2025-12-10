@@ -126,12 +126,20 @@ To document the the step-by-step process for setting up a new employee's workspa
 ```mermaid
 flowchart TD
 
-  Start([Start Workspace Setup]) --> Prep["Prepare Office Space: • 2 monitors • Docking station • Mouse & keyboard • Webcam • Speaker"]
+  Start([Start Workspace Setup]) --> Prep["Prepare Office Space: 
+• 2 monitors 
+• Docking station 
+• Mouse & keyboard 
+• Webcam 
+• Speaker"] 
+  
   Prep --> DeviceConn["Verify device connectivity & operation"]
-
   DeviceConn --> AssignComputer["Assign computer to employee"]
   AssignComputer --> CleanNote["NOTE: Wipe laptop with slightly damp microfiber cloth. Clorox OK for keys, NOT on screen."]
-  AssignComputer --> ConfirmEquip["Confirm equipment info: • Verify HTS (red label) • Confirm Service Tag (ST #)"]
+  AssignComputer --> ConfirmEquip
+["Confirm equipment info: 
+• Verify HTS (red label) 
+• Confirm Service Tag (ST #)"]
   ConfirmEquip --> UpdateLifecycle["Update Lifecycle Tracking Guide (enter user & laptop info)"]
 
   %% --- LOGIN SECTION WITH SEPARATE STEPS ---
