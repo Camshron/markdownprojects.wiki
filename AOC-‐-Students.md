@@ -8,6 +8,7 @@
 
 <img width="325" height="150" alt="image" src="https://github.com/user-attachments/assets/db302bcb-0758-4d4f-b7d1-e7b2413f1309" />
 
+
 2. Click Open Request.
 3. Review the information provided.
 4. Decide if you are appealing the AOC:
