@@ -125,35 +125,20 @@ To document the the step-by-step process for setting up a new employee's workspa
 ---
 ```mermaid
 flowchart TD
-  Start([Start]) --> Purpose["Purpose: Document step-by-step process for setting up a new employee workspace."]
-  Purpose --> AssignTech["Assigning Technology: initial log-in, printer, phone"]
-  AssignTech --> Responsibilities["Role: Curriculum Data Coordinator — Primary: complete onboarding workspace setup"]
-  Responsibilities --> DefinitionsSub
 
-  subgraph DefinitionsSub["Definitions"]
-    direction LR
-    D1["Eduroam: campus Wi-Fi standard"]
-    D2["HTS Number: laptop inventory ID"]
-    D3["Laptop Life-Cycling: trade in expired-warranty laptops"]
-    D4["Onboarding: integrate new employee"]
-    D5["S/T (Service Tag): warranty identifier"]
-  end
-
-  DefinitionsSub --> Procedure["Procedure: Set up new employee workspace"]
-
-  Procedure --> Prep["Prepare Office Space: • 2 monitors • Docking station • Mouse & keyboard • Webcam • Speaker"]
+  Start([Start Workspace Setup]) --> Prep["Prepare Office Space: • 2 monitors • Docking station • Mouse & keyboard • Webcam • Speaker"]
   Prep --> DeviceConn["Verify device connectivity & operation"]
 
   DeviceConn --> AssignComputer["Assign computer to employee"]
-  AssignComputer --> CleanNote["NOTE: Wipe with slightly damp microfiber cloth. Clorox OK for keys, NOT on screen."]
+  AssignComputer --> CleanNote["NOTE: Wipe laptop with slightly damp microfiber cloth. Clorox OK for keys, NOT on screen."]
   AssignComputer --> ConfirmEquip["Confirm equipment info: • Verify HTS (red label) • Confirm Service Tag (ST #)"]
   ConfirmEquip --> UpdateLifecycle["Update Lifecycle Tracking Guide (enter user & laptop info)"]
 
   UpdateLifecycle --> Login["Initial Log-in (Eduroam)"]
-  Login --> LoginSteps["1. Click Wi-Fi icon (bottom-right) 2. Log into eduroam with full email 3. Enter password 4. Return to main login 5. Sign in with username & password"]
+  Login --> LoginSteps["1. Click Wi-Fi icon 2. Log into eduroam with full email 3. Enter password 4. Return to main login 5. Sign in with username & password"]
   LoginSteps --> LoginVerify["Verify employee successfully logged in"]
 
-  LoginVerify --> Printer["Printer Access"]
+  LoginVerify --> Printer["Printer Access Setup"]
   Printer --> NetConnect["Connect to IU network (Eduroam or Wired)"]
   NetConnect --> RestartCheck["Restart or log off/on; check for printer"]
   RestartCheck --> MapQueue["Map print queue: \\\\universal.print.iu.edu\\Universal_IU_Print"]
@@ -168,24 +153,25 @@ flowchart TD
   CheckAgain -- No --> HTSHelp["Contact htshelp@iu.edu"]
   HTSHelp --> PrinterDone
 
-  PrinterDone --> Phone["Phone assignment"]
+  PrinterDone --> Phone["Phone Number Assignment"]
   Phone --> Telecom["Open Telecom Services Request"]
   Telecom --> InternalService["Internal Services Requests → 'Internal to IU'"]
-  InternalService --> TeamsRequest["Teams Calls Service Request"]
-  TeamsRequest --> FillFields["Fill fields: Submitted For = Another User; Account # = 1280098; Campus = IN-Indianapolis; New phone needed? = Yes; Equipment = No (headsets); Details = building & cubicle #"]
-  FillFields --> SubmitPhone["Click Submit"]
-  SubmitPhone --> CAITS["CAITS assigns phone number (you will be notified)"]
+  InternalService --> TeamsRequest["Select 'Teams Calls Service Request'"]
+  TeamsRequest --> FillFields["Fill fields: Submitted For = Another User; Account # = 1280098; Campus = IN-Indianapolis; New phone? = Yes; Equipment = No; Details = building & cubicle #"]
+  FillFields --> SubmitPhone["Submit request"]
+  SubmitPhone --> CAITS["CAITS assigns phone number (notification sent)"]
   CAITS --> NotifyEmp["Send phone number to employee"]
 
-  NotifyEmp --> Ack911{"Employee completes 911 Acknowledgement?"}
-  Ack911 -- No --> BlockActivation["Activation delayed until 911 acknowledgement is completed"]
+  NotifyEmp --> Ack911{"Employee completed 911 Acknowledgement?"}
+  Ack911 -- No --> BlockActivation["Activation delayed until 911 is completed"]
   Ack911 -- Yes --> Activate["Phone activated"]
-  BlockActivation --> FollowUp["Follow up with employee to complete 911 acknowledgement"]
+  BlockActivation --> FollowUp["Follow up with employee to complete 911 form"]
   FollowUp --> Activate
 
-  Activate --> End([End — Workspace setup complete])
+  Activate --> End([Workspace Setup Complete])
 
   classDef note fill:#fff3b0,stroke:#f2c94c;
-  class CleanNote,HTSHelp,BlockActivation note
+  class CleanNote,HTSHelp,BlockActivation note;
 ```
+
 
