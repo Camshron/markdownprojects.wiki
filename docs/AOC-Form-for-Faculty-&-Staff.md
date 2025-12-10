@@ -16,9 +16,9 @@ This procedure applies to all faculty, staff, or authorized individuals responsi
 <img width="250" height="325" alt="image" src="https://github.com/user-attachments/assets/1ce1f069-35d6-48a8-a53b-ad9fb9dd2427" />
 
 
-### 2. Complete the Student Information Section
+### 2. **Complete** the Student Information Section
 
-Enter the required student details in the corresponding fields:
+**Enter** the required student details in the corresponding fields:
 
 - **University ID** (if known)
 - **Student First and Last Name**
@@ -26,13 +26,14 @@ Enter the required student details in the corresponding fields:
 - **Course / Clerkship / Elective / Other**
 - **Phase of curriculum**
 
-Ensure all required fields are completed before proceeding.
+**Ensure** all required fields are completed before proceeding.
 
-### 3. Fill out the Issuer Information: 
+### 3. **Fill** out the Issuer Information: 
 - **Who is issuing the AOC?** 
 - **Issuer email address** 
 - **Has the issuer discussed AOC with the student?** 
     - Check the box to indicate if you have done so.  
+
 > [!note] 
 > Do not submit an AOC until you have discussed it with the student.
       
@@ -40,17 +41,17 @@ Ensure all required fields are completed before proceeding.
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/2be9070b-895b-4145-bbc3-0bd3ab2c6926" />
 
 
-### 4. Add Competency and Comments:
-   - Competency
-   - Additional competencies to address? [Checkbox]
+### 4. **Add** Competency and Comments:
+   - **Competency**
+   - **Additional competencies to address?** [Checkbox]
      - Click the checkbox.
      - Add up to two more competencies if needed.
-   - Issuer Comments
+   - **Issuer Comments**
 
 <img width="350" height="454" alt="image" src="https://github.com/user-attachments/assets/87c88cc0-cd68-4de4-b6ae-81fb368343dd" />
 
 
-### 5. Upload a Word document with additional comments or other supporting materials. 
+### 5. **Upload** a Word document with additional comments or other supporting materials. 
    - If you choose to upload further documentation, use the naming convention below. 
    - Suggested Naming convention for the file  
      - Ex. ```AOC_JS_1-30-25.docx```
@@ -59,6 +60,6 @@ Ensure all required fields are completed before proceeding.
 > [!note]
 > Ensure the file accurately reflects the student’s initials and the date of the AOC submission.
 
-### 6. Click **Submit**
+### 6. **Click** Submit
 
  
