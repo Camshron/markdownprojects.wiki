@@ -125,7 +125,7 @@ To document the the step-by-step process for setting up a new employee's workspa
 ---
 ## Workflow
 
-```
+```mermaid
 
 flowchart LR
   %% Top-level
