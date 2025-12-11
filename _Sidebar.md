@@ -24,6 +24,7 @@
 
 ## Operations Technology Onboarding
 - [Onboarding](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki)
+- [[Onboarding Chart]]
 
 ## Other Projects
 - [Grad Slides](https://github.com/Camshron/markdownprojects/wiki/Creating-Graduation-Slides)
