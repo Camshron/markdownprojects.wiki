@@ -57,75 +57,82 @@ Ex. ```CIP_JS_1-30-25.docx```
 
 ### Workflow
 ```mermaid
-   flowchart TD
-  %% Header styling (GitHub-compatible)
-  classDef header fill=#eee,stroke=#666,stroke-width=1px;
+  flowchart TD
 
-  Start((Start))
-  End((End))
+Start((Start))
+End((End))
 
-  %% Header row
-  H_NOTIF[== CD Update Notifications ==]
-  H_FINAL[== CD AOC Final Approval ==]
-  class H_NOTIF,H_FINAL header
+%% Header nodes
+H_NOTIF[== CD Update Notifications ==]
+H_FINAL[== CD AOC Final Approval ==]
 
-  %% Place headers above subgraphs (layout aid)
-  H_NOTIF --> NOTIF
-  H_FINAL --> FINAL
+%% Attach headers to their subgraphs
+H_NOTIF --> NOTIF
+H_FINAL --> FINAL
 
-  %% Subgraph: Notifications / Intervention creation
-  subgraph NOTIF[" "]
-    direction TB
-    N_E1[You receive email: "{{Student Name}} has been issued an AOC in Test Competency. Student has 7 days to appeal. You will receive another email based on that outcome."]
-    N_WAIT{Has the student appealed within 7 days?}
-    N_E2[After 7 days (no appeal) you receive email: "{{Student Name}} has not appealed. Please add the intervention plan within 7 days or you'll continue to get notifications." ]
+%% ==========================
+%% CD UPDATE NOTIFICATIONS
+%% ==========================
+subgraph NOTIF
+  direction TB
 
-    N_E1 --> N_WAIT
-    N_WAIT -->|Yes (appeal)| N_APPEAL[Wait for appeal outcome — follow separate appeal process]
-    N_WAIT -->|No (no appeal)| N_E2
+  N_E1[Email: "{{Student Name}} has been issued an AOC in Test Competency. Student has 7 days to appeal."]
+  N_E1B[No action required until next email.]
 
-    %% Intervention creation steps
-    N_E2 --> N_OPEN[Click "Open Request"]
-    N_OPEN --> N_READ[Read issuer's comments to determine best intervention plan]
-    N_READ --> N_WRITE[Write intervention in "Competency Director One Intervention Plan"]
-    N_WRITE --> N_OPTIONS{How to add intervention?}
-    N_OPTIONS -->|Copy/paste into field| N_COPY[Paste intervention into comments field]
-    N_OPTIONS -->|Attach file instead| N_ATTACH[Upload attachment using upload link]
+  N_WAIT{Has the student appealed within 7 days?}
 
-    %% Character limit note
-    N_NOTE[Note: Intervention field max 4000 chars — if longer, save to Word doc and upload. File name format: CIP_(student initials)_(Date) e.g. CIP_JS_1-30-25.docx]
-    N_COPY --> N_DATE
-    N_ATTACH --> N_DATE
-    N_COPY --> N_NOTE
-    N_ATTACH --> N_NOTE
+  N_E2[Email: "{{Student Name}} has not appealed. Please add the intervention plan within 7 days."]
 
-    N_DATE[Enter Expected Completion Date (default 30 days)]
-    N_COMPLETE_DATE[Enter date you completed the assignment]
-    N_SUBMIT[Click "Submit Update"]
+  N_OPEN[Click "Open Request"]
+  N_READ[Read issuer's comments to determine the best intervention plan]
+  N_WRITE[Write the intervention plan in "Competency Director One Intervention Plan"]
 
-    N_DATE --> N_COMPLETE_DATE --> N_SUBMIT --> N_END[No further action until next email]
-    N_END --> End
-  end
+  N_OPT{How will you add the intervention?}
+  N_COPY[Copy/paste the intervention directly into the field]
+  N_ATTACH[Upload a file instead]
 
-  %% Subgraph: Final approval flow (student completed remediation)
-  subgraph FINAL[" "]
-    direction TB
-    F_EMAIL[You receive email: "{{Student Name}} has completed their intervention — please review the attachment."]
-    F_OPEN_REQ[Click "Open Request"]
-    F_OPEN_ATTACH[Click the "Attachment" item (number + arrow) to open student attachment]
-    F_REVIEW[Review student's remediation (attachment)]
-    F_COMMENT[Leave a comment in the comment field]
-    F_DECIDE{Approve or Decline?}
-    F_APPROVE[Choose "Approve" → record approval]
-    F_DECLINE[Choose "Decline" → leave reason / required next steps]
+  N_NOTE[Note:
+- Field limit is 4000 chars  
+- If longer, upload a Word file  
+- Filename format: CIP_(initials)_(date)  
+  Example: CIP_JS_1-30-25.docx]
 
-    F_EMAIL --> F_OPEN_REQ --> F_OPEN_ATTACH --> F_REVIEW --> F_COMMENT --> F_DECIDE
-    F_DECIDE -->|Approve| F_APPROVE --> F_DONE[Finish — notify as appropriate] --> End
-    F_DECIDE -->|Decline| F_DECLINE --> F_DONE2[Provide comment/next steps — may trigger more remediation] --> End
-  end
+  N_DATE[Enter Expected Completion Date (default 30 days)]
+  N_DONE_DATE[Enter the date you completed the assignment]
+  N_SUBMIT[Click "Submit Update"]
+end
 
-  %% Optional connection: after Submit Update, system may later send Final Approval ema
+%% NOTIF Flow
+Start --> H_NOTIF
+H_NOTIF --> N_E1 --> N_E1B --> N_WAIT
+N_WAIT -->|Appealed| N_APPEAL[Await appeal outcome] --> End
+N_WAIT -->|No Appeal| N_E2 --> N_OPEN --> N_READ --> N_WRITE --> N_OPT
+N_OPT --> N_COPY --> N_NOTE
+N_OPT --> N_ATTACH --> N_NOTE
+N_NOTE --> N_DATE --> N_DONE_DATE --> N_SUBMIT
 
+
+%% ==========================
+%% CD AOC FINAL APPROVAL
+%% ==========================
+subgraph FINAL
+  direction TB
+
+  F_EMAIL[Email: "{{Student Name}} has completed intervention — please review the attachment."]
+  F_OPEN[Click "Open Request"]
+  F_ATTACH[Click the “Attachment” item (number + arrow)]
+  F_REVIEW[Review student remediation]
+  F_COMMENT[Leave a comment]
+  F_DECIDE{Approve or Decline?}
+  F_APPROVE[Choose "Approve"]
+  F_DECLINE[Choose "Decline"]
+end
+
+%% FINAL Flow
+N_SUBMIT --> H_FINAL
+H_FINAL --> F_EMAIL --> F_OPEN --> F_ATTACH --> F_REVIEW --> F_COMMENT --> F_DECIDE
+F_DECIDE -->|Approve| F_APPROVE --> End
+F_DECIDE -->|Decline| F_DECLINE --> End
 
 
 ```
