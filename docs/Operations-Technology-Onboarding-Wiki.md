@@ -1,4 +1,3 @@
-# Standard Operating Procedure (SOP)
 ## New Employee Workspace Setup
 
 ---
