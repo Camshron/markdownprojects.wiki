@@ -1,14 +1,11 @@
 ## Introduction
-
+### New Employee Workspace Setup
 ### Purpose
 
-To document the the step-by-step process for setting up a new employee's workspace.
 
-- Assigning technology
-- Assisting with initial log-in.  
-- Providing printer access, and assigning a phone number.
+To document the step-by-step process for setting up a new employee’s workspace, including technology assignment, initial login, printer access, and phone number assignment.
 
-#### Responsibilities
+### Responsibilities
 
 **Role:** Curriculum Data Coordinator
 
@@ -27,61 +24,74 @@ To document the the step-by-step process for setting up a new employee's workspa
 --- 
 ## Procedure
 
-### Setting Up New Employee Workspace
+### 1. Setting Up New Employee Workspace
 
-1. Prepare Office Space
-   - Ensure the following equipment is available in the new employee's office:
-      - Two monitors
-      - Docking station
-      - Mouse and keyboard
-      - Web camera
-      - Speaker
+#### Prepare Office Space
 
-2. Device Connectivity
+Ensure the following equipment is available in the new employee's office:
+    - Two monitors
+    - Docking station
+    - Mouse and keyboard
+    - Web camera
+    - Speaker
+
+#### Device Connectivity
    - Verify that all devices connect and are operational.
+   - Test monitors, docking station, webcam, keyboard & mouse, and audio output.
 
-### Assign a Computer to a New Employee
+### 2.  Assign a Computer to a New Employee
+
+#### Cleaning the device
+
+Before assigning a laptop:
+
+    - Wipe the laptop with a microfiber cloth that is slightly damp (wrung out thoroughly).
+    - A Clorox wipe may be used on the keyboard only, not on the screen.
+
+#### Confirm Equipment Information
+
+1. Verify the **HTS number** with the employee (red label).
+2. Confirm the **Service Tag (S/T)**.
+
+#### Update Lifecycle Tracking
+
+    - Enter and confirm the employee and laptop information in the internal [Computer Life-Cycle Tracking](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1).
+    - This guide tracks when each employee’s laptop is due for life-cycling.
+    - HTS has a [Lifecycle Dashboard]((https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth) as well but it does not send updates when a lifecycle is due.
 
 
-> [!Note] 
-> Before assigning a laptop to a new employee make sure to wipe the computer down with a microfiber cloth that is slightly damp(wrung out so that it does not drip). A Clorox wipe would be ok to use on the keys but not on the screen. 
 
-1. Confirm Equipment Information.
-   - Verify the HTS number with the new employee (indicated by the red label).
-   - Confirm the Service Tag (ST #) with the new employee.
-2. Update Lifecycle Tracking.
-   - Enter and confirm user and laptop information in the Lifecycle Tracking Guide. Access the guide via the designated platform.
-   - We keep an internal tracking guide that lets us know when each employees laptop is due to be life-cycled. 
-     - [Computer Life-Cycle Tracking](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1)
-     - [HTS Life-Cycle Tracking](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth)
+### 3. Assisting New Employees with Initial Log-In
 
-### Assisting New Employees with Initial Log-In
+#### Connect Laptop to Eduroam:
 
-**Connect Laptop to Eduroam:**
+1. Select the Wi-Fi icon (bottom right of screen).
+2. Choose **Eduroam**.
+3. Log in using:
+    - **Username**: full IU email address
+    - **Password**: employee’s IU passphrase
+4. Return to the Windows login screen.
+5. Log in using the employee’s **IU username (without domain)** and password.
 
-1. Initial Log-In Steps
-   - Instruct the employee to:
-     - Select the Wi-Fi icon positioned at the bottom right corner of the screen. Log into the eduroam server using their full email address as the username.
-     - Enter the password.
-     - Return to the main login screen and log in using only their username and password.
-2. Verification
+#### Verification
+
    - Ensure that the employee has successfully logged into their laptop.
 
-### Granting Printer Access to New Employees
+### 4. Granting Printer Access
 
-1. Connect to the IU Network via Eduroam or Wired Network.  
-2. Restart or Log Off/On, verify if it showed up.  
+1. Confirm the employee is connected to Eduroam or a wired IU network. 
+2. Restart or log off/on and check if the printer appears. 
+3. In File Explorer, paste the following UNC path and press Enter:
+```\\universal.print.iu.edu\Universal_IU_Print](file://universal.print.iu.edu/Universal_IU_Print```  
+4. If nothing appears:
+  - Open Software Center (search “Software Center”).
+  - Search for and install IU Universal Print Queue.
+  - Repeat Step 3.
 
-3. Copy/Paste this link into the address bar of file explorer and hit Enter. [\\universal.print.iu.edu\Universal_IU_Print](file://universal.print.iu.edu/Universal_IU_Print)  
-
-4. If nothing shows up, please open the Software Center, by typing “Software Center” in the search bar.
-5. Search for and download **IU Universal Print Queue**. 
-6. Repeat step 3. 
-
-> [!Note]
-> If the employee still does not have access, after setup, contact [htshelp@iu.edu](htshelp@iu.edu) for assistance.
+#### If Access Still Fails
+Email [htshelp@iu.edu](htshelp@iu.edu) for assistance.
  
-### Assigning a Phone Number to a New Employee
+### 5. Assigning a Phone Number to a New Employee
 
 1. Access Telecom Services Request
      - [Navigate to Telecom Services Request](https://uits.iu.edu/services/wifi-and-networks/telecommunications/index.html).
