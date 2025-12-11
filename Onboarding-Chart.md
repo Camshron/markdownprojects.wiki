@@ -1,35 +1,51 @@
 ```mermaid
-  flowchart TD
+ flowchart TD
   Start((Start))
+  End((End))
 
+  %% subgraphs (independent branches)
   subgraph PREP["Setting Up New Employee Workspace"]
+    direction TB
     P1[Prepare office: monitors dock keyboard mouse webcam speaker]
     P2[Verify device connectivity]
+    P1 --> P2
   end
 
   subgraph ASSIGN["Assign a Computer"]
+    direction TB
     A1[Wipe laptop with damp microfiber cloth]
     A2[Assign laptop to employee]
     A3[Confirm HTS and Service Tag]
     A4[Update lifecycle tracking guide]
+    A1 --> A2 --> A3 --> A4
   end
 
   subgraph LOGIN["Initial Log-In Assistance"]
+    direction TB
     L1[Connect to eduroam or wired network]
     L2[Log into eduroam with full email and password]
     L3[Return to login screen and sign in with username and password]
     Vlogin{Login successful?}
+    L1 --> L2 --> L3 --> Vlogin
+    Vlogin -->|Yes| L_done[Log-in completed]
+    Vlogin -->|No| L1
   end
 
   subgraph PRINT["Granting Printer Access"]
+    direction TB
     PR1[Connect to IU network]
     PR2[Open Universal Print path in File Explorer]
     PR3[Install IU Universal Print Queue from Software Center if needed]
     PR4[Contact htshelp@iu.edu if still failing]
     Vprinter{Printer available?}
+    PR1 --> PR2 --> Vprinter
+    Vprinter -->|Yes| PR_done[Printer available]
+    Vprinter -->|No| PR3 --> PR2
+    Vprinter -->|Still No| PR4
   end
 
   subgraph PHONE["Assigning a Phone Number"]
+    direction TB
     PH1[Open Telecom Services Request]
     PH2[Select Internal Services Requests then Internal to IU]
     PH3[Open Teams Calls Service Request]
@@ -38,25 +54,26 @@
     PH6[CAITS assigns phone number]
     PH7[Notify employee and instruct 911 acknowledgement]
     PH8[Phone activates after acknowledgement]
+    PH1 --> PH2 --> PH3 --> PH4 --> PH5 --> PH6 --> PH7 --> PH8
   end
 
-  End((End))
+  %% Start branches to each subgraph entry (independent)
+  Start --> P1
+  Start --> A1
+  Start --> L1
+  Start --> PR1
+  Start --> PH1
 
-  %% main flow
-  Start --> P1 --> P2 --> A1 --> A2 --> A3 --> A4 --> L1
-  L1 --> L2 --> L3 --> Vlogin
-  Vlogin -->|Yes| PR1
-  Vlogin -->|No| L1
+  %% converge each branch to End (use final/completion nodes where appropriate)
+  P2 --> End
+  A4 --> End
+  L_done --> End
+  PR_done --> End
+  PH8 --> End
 
-  PR1 --> PR2 --> Vprinter
-  Vprinter -->|Yes| PH1
-  Vprinter -->|No| PR3 --> PR2
-  Vprinter -->|Still No| PR4
-
-  PH1 --> PH2 --> PH3 --> PH4 --> PH5 --> PH6 --> PH7 --> PH8 --> End
-
-  %% fallback
+  %% Optional fallback path preserved (login repeated failures -> printer help)
   Vlogin -- Repeated failures --> PR4
+
 
 
 ```
