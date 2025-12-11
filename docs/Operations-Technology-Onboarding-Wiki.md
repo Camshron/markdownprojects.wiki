@@ -92,16 +92,17 @@ To document the the step-by-step process for setting up a new employee's workspa
    - **Click** on Teams Calls Service Request.
    - **Fill out** the Teams Calls Service Request with the following values.
 
+
     | Field| Entry|
     |------|------|
-    |Submitted For| Another User|
-    |Account Number| 1280098|
-    |Campus| IN-Indianapolis|
-    |New phone number needed?|Yes|
-    |Equipment| No - We just use headsets|
-    |USB Type| Only required if requesting a phone|
-    |Equipment Delivery| Only required if requesting a phone|
-    |Details| Include building and office/cubicle number|
+    |**Submitted For**| Another User|
+    |**Account Number**| 1280098|
+    |**Campus**| IN-Indianapolis|
+    |**New phone number needed?**|Yes|
+    |**Equipment**| No - We just use headsets|
+    |**USB Type**| Only required if requesting a phone|
+    |**Equipment Delivery**| Only required if requesting a phone|
+    |**Details**| Include building and office/cubicle number|
 
 4. **Click** Submit.
 
