@@ -56,6 +56,8 @@ Ex. ```CIP_JS_1-30-25.docx```
 
 
 ### Workflow
+```mermaid
+
 flowchart TD
   Start((Start))
   Start -->|Email received: STUDENT NAME issued an AOC, student has 7 days to appeal| WaitForEmail[Await next email]
