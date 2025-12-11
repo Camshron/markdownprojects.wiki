@@ -56,30 +56,52 @@ Ex. ```CIP_JS_1-30-25.docx```
 
 
 ### Workflow
+
 ```mermaid
 
 flowchart TD
   Start((Start))
-  Start -->|Email received: STUDENT NAME issued an AOC, student has 7 days to appeal| WaitForEmail[Await next email]
+
+  Start -->|Email received: student issued an AOC with 7 day appeal window| WaitForEmail[Await next email]
+
   WaitForEmail --> DecisionAppeal{Did the student appeal within 7 days?}
-  DecisionAppeal -- Yes -->|Receive email with appeal outcome| AppealOutcome[Review appeal outcome]
+
+  DecisionAppeal -- Yes -->|Receive appeal outcome email| AppealOutcome[Review appeal outcome]
   AppealOutcome --> End
-  DecisionAppeal -- No -->|After seven days no appeal, add intervention plan within 7 days or notifications continue| OpenRequest1[Open Request]
-  OpenRequest1 --> ReadComments[Read issuer comments to determine best intervention plan]
-  ReadComments --> EnterPlan[Enter intervention plan in Competency Director field]
-  EnterPlan -->|You may copy and paste into the field or add an attachment| UploadOption[Choose paste or upload]
-  UploadOption -->|If intervention is more than 4000 characters, save to a Word document and upload| EnterExpectedDate[Enter Expected Completion Date]
-  EnterExpectedDate -->|Default end date is 30 days unless changed| EnterCompletedDate[Enter date assignment completed]
-  EnterCompletedDate --> Submit[Click Submit Update]
-  Submit --> AfterSubmit[System records update and notifications continue as required]
-  AfterSubmit -->|You will receive email if student completes intervention| WaitForComplete[Await completion email]
-  WaitForComplete -->|Email received: STUDENT NAME completed intervention, please review attachment| OpenRequest2[Open Request]
-  OpenRequest2 -->|Open the attachment item listed with its number and arrow| OpenAttachment[Open student attachment]
-  OpenAttachment --> ReviewRemediation[Review student's remediation submission]
-  ReviewRemediation --> LeaveComment[Leave a comment in the comment field]
-  LeaveComment --> ApproveDecline{Choose Approve or Decline}
+
+  DecisionAppeal -- No -->|No appeal after 7 days, intervention plan required| OpenRequest1[Open Request]
+
+  OpenRequest1 --> ReadComments[Review issuer comments]
+
+  ReadComments --> EnterPlan[Enter intervention plan]
+
+  EnterPlan -->|Copy and paste allowed or add an attachment| UploadOption[Choose input method]
+
+  UploadOption -->|If intervention is long, upload Word document| FileNameNote[File name example: CIP-JS-1-30-25.docx]
+
+  FileNameNote --> EnterExpectedDate[Enter Expected Completion Date]
+
+  EnterExpectedDate -->|Default is 30 days| EnterCompletedDate[Enter date assignment completed]
+
+  EnterCompletedDate --> Submit[Submit update]
+
+  Submit --> AfterSubmit[System saves update]
+
+  AfterSubmit -->|Later you will receive completion email| WaitForComplete[Await completion]
+
+  WaitForComplete -->|Email received: student completed intervention| OpenRequest2[Open Request]
+
+  OpenRequest2 -->|Open attachment listed with number and arrow| OpenAttachment[Open student file]
+
+  OpenAttachment --> ReviewRemediation[Review remediation]
+
+  ReviewRemediation --> LeaveComment[Leave a comment]
+
+  LeaveComment --> ApproveDecline{Approve or decline}
+
   ApproveDecline -- Approve --> End
   ApproveDecline -- Decline --> End
+
 
 
 ```
