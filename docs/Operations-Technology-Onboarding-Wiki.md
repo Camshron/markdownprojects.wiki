@@ -83,6 +83,44 @@ Before assigning a laptop:
 
 1. Confirm the employee is connected to Eduroam or a wired IU network.  
 2. Restart or log off/on and check if the printer appears.  
-3. In File Explorer, paste the following UNC path and press Enter:
+3. In File Explorer, paste the following UNC path and press Enter: 
+> \\universal.print.iu.edu\Universal_IU_Print
+4. If nothing appears:
+    - Open **Software Center** (search “Software Center”).
+    - Search for and install **IU Universal Print Queue**.
+    - Repeat Step 3.
 
+### If Access Still Fails
+If the employee still does not have access after setup, contact: [htshelp@iu.edu](htselp@iu.edu)
+
+## **5. Assigning a Phone Number
+
+### Access Telecom Services Request
+1. **Navigate** to the Telecom Services Request portal.
+2. **Click** Internal Services Requests.
+3. **Select** Internal to IU.
+
+### Initiate a Teams Call Service Request
+Fill out the service request with the following values:
+| **Field** | **Entry** |
+|-------|-------|
+| **Submitted For:** | Another User |
+| **Account Number** | 1280098 |
+| **Campus** | IN-Indianapolis |
+| **New number needed?** | Yes |
+| **Equipment** | No-we just use headsets|
+| **USB Type** | Only needed if requesting phone |
+| **Equipment Deliver** | Only needed if requesting phone |
+| **Details** | Include building and office/cubicle number|
+
+**Click** Submit.
+
+### Phone Number Assignment & 911 Acknowledgement
+    - CAITS will notify you once the new phone number has been assigned.
+    - Send the assigned phone number to the employee.
+    - Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
+
+> [!Important]
+> Phone activation is **delayed until the 911 Acknowledgement form is completed**.
+ 
 
