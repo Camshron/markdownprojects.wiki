@@ -72,12 +72,12 @@ H_FINAL[== CD AOC Final Approval ==]
 subgraph NOTIF
   direction TB
 
-  N_E1[Email: "{{Student Name}} has been issued an AOC in Test Competency. Student has 7 days to appeal."]
+  N_E1[Email: "&#123;&#123;Student Name&#125;&#125; has been issued an AOC in Test Competency. Student has 7 days to appeal."]
   N_E1B[No further action is required until you receive another email.]
 
   N_WAIT{Has the student appealed within 7 days?}
 
-  N_E2[Email: "{{Student Name}} has not appealed. Please add the intervention plan within 7 days."]
+  N_E2[Email: "&#123;&#123;Student Name&#125;&#125; has not appealed. Please add the intervention plan within 7 days."]
 
   N_OPEN[Click "Open Request"]
   N_READ[Read issuer's comments to determine the best intervention plan]
@@ -110,9 +110,22 @@ N_NOTE --> N_DATE --> N_DONE_DATE --> N_SUBMIT
 subgraph FINAL
   direction TB
 
-  F_EMAIL[Email: "{{Student Name}} has completed intervention — please review the attachment."]
+  F_EMAIL[Email: "&#123;&#123;Student Name&#125;&#125; has completed intervention — please review the attachment."]
   F_OPEN[Click "Open Request"]
-  F_ATTACH[Click the "Attachment" item (number + arrow)]()_
+  F_ATTACH[Click the "Attachment" item (number + arrow) to open the appropriate attachment]
+  F_REVIEW[Review the student's remediation (attachment)]
+  F_COMMENT[Leave a comment in the comment field]
+  F_DECIDE{Approve or Decline?}
+  F_APPROVE[Choose "Approve"]
+  F_DECLINE[Choose "Decline"]
+end
+
+%% FINAL Flow
+N_SUBMIT --> H_FINAL
+H_FINAL --> F_EMAIL --> F_OPEN --> F_ATTACH --> F_REVIEW --> F_COMMENT --> F_DECIDE
+F_DECIDE -->|Approve| F_APPROVE --> End
+F_DECIDE -->|Decline| F_DECLINE --> End
+
 
 ```
 
