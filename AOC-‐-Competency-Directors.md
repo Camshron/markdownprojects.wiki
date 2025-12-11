@@ -73,7 +73,7 @@ subgraph NOTIF
   direction TB
 
   N_E1[Email: "{{Student Name}} has been issued an AOC in Test Competency. Student has 7 days to appeal."]
-  N_E1B[No action required until next email.]
+  N_E1B[No further action is required until you receive another email.]
 
   N_WAIT{Has the student appealed within 7 days?}
 
@@ -87,7 +87,7 @@ subgraph NOTIF
   N_COPY[Copy/paste the intervention directly into the field]
   N_ATTACH[Upload a file instead]
 
-  N_NOTE[Note:\n- Field limit is 4000 chars\n- If longer, upload a Word file\n- Filename format: CIP_(initials)_(date)\nExample: CIP_JS_1-30-25.docx]
+  N_NOTE[Note: <br>- Field limit is 4000 chars<br>- If longer, upload a Word file<br>- Filename format: CIP_(initials)_(date)  Example: CIP_JS_1-30-25.docx]
 
   N_DATE[Enter Expected Completion Date (default 30 days)]
   N_DONE_DATE[Enter the date you completed the assignment]
@@ -112,20 +112,7 @@ subgraph FINAL
 
   F_EMAIL[Email: "{{Student Name}} has completed intervention — please review the attachment."]
   F_OPEN[Click "Open Request"]
-  F_ATTACH[Click the "Attachment" item (number + arrow)]
-  F_REVIEW[Review student remediation]
-  F_COMMENT[Leave a comment]
-  F_DECIDE{Approve or Decline?}
-  F_APPROVE[Choose "Approve"]
-  F_DECLINE[Choose "Decline"]
-end
-
-%% FINAL Flow
-N_SUBMIT --> H_FINAL
-H_FINAL --> F_EMAIL --> F_OPEN --> F_ATTACH --> F_REVIEW --> F_COMMENT --> F_DECIDE
-F_DECIDE -->|Approve| F_APPROVE --> End
-F_DECIDE -->|Decline| F_DECLINE --> End
-
+  F_ATTACH[Click the "Attachment" item (number + arrow)]()_
 
 ```
 
