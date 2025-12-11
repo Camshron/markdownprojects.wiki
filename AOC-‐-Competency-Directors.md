@@ -59,24 +59,24 @@ Ex. ```CIP_JS_1-30-25.docx```
 ```mermaid
 flowchart TD
   Start((Start))
-  Email1[Email received: _STUDENT_NAME: has been issued an AOC in Test Competency. Student has 7 days to appeal. You will receive another email based on that outcome.]
+  Email1[Email received: STUDENT NAME has been issued an AOC in Test Competency. Student has 7 days to appeal. You will receive another email with the outcome.]
   Wait1[No action required until another email is received]
   DecisionAppeal{Did the student appeal within 7 days?}
-  EmailNoAppeal[Email after 7 days: _STUDENT_NAME: has not appealed. Please add the intervention plan within 7 days or you will continue receiving notifications about this AOC.]
+  EmailNoAppeal[Email after 7 days: STUDENT NAME has not appealed. Please add the intervention plan within 7 days or you will continue receiving notifications about this AOC.]
   ClickOpen1[Click Open Request]
-  ReadComments[Read issuer's comments to determine best intervention plan]
+  ReadComments[Read issuer comments to determine best intervention plan]
   EnterPlan[Write intervention in Competency Director One Intervention Plan field or the corresponding Competency Director Two or Three field]
-  NoteCopyPaste[Note: You can copy and paste into this field or add an attachment instead]
+  NoteCopyPaste[Note: You can copy and paste into this field or add an attachment]
   NoteCharLimit[Note: Interventions over 4000 characters will be cut off. If longer, add to a Word document and upload using the upload link]
-  FileNaming[File name format recommendation: CIP - student initials - Date. Example CIP_JS_1-30-25.docx]
+  FileNaming[File name example: CIP-JS-1-30-25.docx]
   EnterExpectedDate[Enter Expected Completion Date. Default end date is 30 days]
   EnterCompletedDate[Enter date you completed the assignment]
   Submit[Click Submit Update]
   AfterSubmit[System records update and notifications continue as required]
-  EmailComplete[Email received: _STUDENT_NAME: has completed their intervention. Please review the attachment.]
+  EmailComplete[Email received: STUDENT NAME has completed the intervention. Please review the attachment]
   ClickOpen2[Click Open Request]
-  OpenAttachment[Open the Attachment item (number and arrow) to view student's file]
-  ReviewRemediation[Review student's remediation submission]
+  OpenAttachment[Open attachment item number and arrow to view student file]
+  ReviewRemediation[Review student remediation submission]
   LeaveComment[Leave a comment in the comment field]
   ApproveDecline{Choose Approve or Decline}
   End((End))
@@ -84,7 +84,7 @@ flowchart TD
   Start --> Email1
   Email1 --> Wait1
   Wait1 --> DecisionAppeal
-  DecisionAppeal -- Yes, appealed --> Email1Outcome[You will receive another email describing the appeal outcome]
+  DecisionAppeal -- Yes appealed --> Email1Outcome[You will receive another email describing the appeal outcome]
   Email1Outcome --> End
   DecisionAppeal -- No appeal --> EmailNoAppeal
   EmailNoAppeal --> ClickOpen1
@@ -105,6 +105,7 @@ flowchart TD
   LeaveComment --> ApproveDecline
   ApproveDecline -- Approve --> End
   ApproveDecline -- Decline --> End
+
 
 ```
 
