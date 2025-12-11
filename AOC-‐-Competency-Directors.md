@@ -58,77 +58,53 @@ Ex. ```CIP_JS_1-30-25.docx```
 ### Workflow
 ```mermaid
 flowchart TD
+  Start((Start))
+  Email1[Email received: _STUDENT_NAME: has been issued an AOC in Test Competency. Student has 7 days to appeal. You will receive another email based on that outcome.]
+  Wait1[No action required until another email is received]
+  DecisionAppeal{Did the student appeal within 7 days?}
+  EmailNoAppeal[Email after 7 days: _STUDENT_NAME: has not appealed. Please add the intervention plan within 7 days or you will continue receiving notifications about this AOC.]
+  ClickOpen1[Click Open Request]
+  ReadComments[Read issuer's comments to determine best intervention plan]
+  EnterPlan[Write intervention in Competency Director One Intervention Plan field or the corresponding Competency Director Two or Three field]
+  NoteCopyPaste[Note: You can copy and paste into this field or add an attachment instead]
+  NoteCharLimit[Note: Interventions over 4000 characters will be cut off. If longer, add to a Word document and upload using the upload link]
+  FileNaming[File name format recommendation: CIP - student initials - Date. Example CIP_JS_1-30-25.docx]
+  EnterExpectedDate[Enter Expected Completion Date. Default end date is 30 days]
+  EnterCompletedDate[Enter date you completed the assignment]
+  Submit[Click Submit Update]
+  AfterSubmit[System records update and notifications continue as required]
+  EmailComplete[Email received: _STUDENT_NAME: has completed their intervention. Please review the attachment.]
+  ClickOpen2[Click Open Request]
+  OpenAttachment[Open the Attachment item (number and arrow) to view student's file]
+  ReviewRemediation[Review student's remediation submission]
+  LeaveComment[Leave a comment in the comment field]
+  ApproveDecline{Choose Approve or Decline}
+  End((End))
 
-Start((Start))
-End((End))
-
-%% Header nodes
-H_NOTIF[== CD Update Notifications ==]
-H_FINAL[== CD AOC Final Approval ==]
-
-%% ==========================
-%% CD UPDATE NOTIFICATIONS
-%% ==========================
-subgraph NOTIF
-  direction TB
-
-  N_E1[Email: STUDENT_NAME has been issued an AOC in Test Competency. Student has 7 days to appeal.]
-  N_E1B[No further action is required until you receive another email.]
-
-  N_WAIT{Has the student appealed within 7 days?}
-
-  N_E2[Email: STUDENT_NAME has not appealed. Please add the intervention plan within 7 days.]
-
-  N_OPEN[Click Open Request]
-  N_READ[Read issuer comments to determine the best intervention plan]
-  N_WRITE[Write the intervention plan in Competency Director One Intervention Plan]
-
-  N_OPT{How will you add the intervention?}
-  N_COPY[Copy and paste the intervention into the field]
-  N_ATTACH[Upload a file instead]
-
-  N_NOTE1[Note: Field limit is 4000 chars]
-  N_NOTE2[If longer, save to a Word file and upload]
-  N_NOTE3[Filename format: CIP_initials_date  e.g. CIP_JS_1-30-25.docx]
-
-  N_DATE[Enter Expected Completion Date (default 30 days)]
-  N_DONE_DATE[Enter the date you completed the assignment]
-  N_SUBMIT[Click Submit Update]
-end
-
-%% Connections for NOTIF
-Start --> H_NOTIF
-H_NOTIF --> N_E1
-N_E1 --> N_E1B --> N_WAIT
-N_WAIT -->|Appealed| N_APPEAL[Await appeal outcome] --> End
-N_WAIT -->|No Appeal| N_E2 --> N_OPEN --> N_READ --> N_WRITE --> N_OPT
-N_OPT --> N_COPY --> N_NOTE1
-N_OPT --> N_ATTACH --> N_NOTE1
-N_NOTE1 --> N_NOTE2 --> N_NOTE3 --> N_DATE --> N_DONE_DATE --> N_SUBMIT
-
-%% ==========================
-%% CD AOC FINAL APPROVAL
-%% ==========================
-subgraph FINAL
-  direction TB
-
-  F_EMAIL[Email: STUDENT_NAME has completed intervention - please review the attachment]
-  F_OPEN[Click Open Request]
-  F_ATTACH[Click the Attachment item (number + arrow) to open the appropriate attachment]
-  F_REVIEW[Review the student's remediation (attachment)]
-  F_COMMENT[Leave a comment in the comment field]
-  F_DECIDE{Approve or Decline?}
-  F_APPROVE[Choose Approve]
-  F_DECLINE[Choose Decline]
-end
-
-%% FINAL Flow
-N_SUBMIT --> H_FINAL
-H_FINAL --> F_EMAIL --> F_OPEN --> F_ATTACH --> F_REVIEW --> F_COMMENT --> F_DECIDE
-F_DECIDE -->|Approve| F_APPROVE --> End
-F_DECIDE -->|Decline| F_DECLINE --> End
-
-
+  Start --> Email1
+  Email1 --> Wait1
+  Wait1 --> DecisionAppeal
+  DecisionAppeal -- Yes, appealed --> Email1Outcome[You will receive another email describing the appeal outcome]
+  Email1Outcome --> End
+  DecisionAppeal -- No appeal --> EmailNoAppeal
+  EmailNoAppeal --> ClickOpen1
+  ClickOpen1 --> ReadComments
+  ReadComments --> EnterPlan
+  EnterPlan --> NoteCopyPaste
+  NoteCopyPaste --> NoteCharLimit
+  NoteCharLimit --> FileNaming
+  FileNaming --> EnterExpectedDate
+  EnterExpectedDate --> EnterCompletedDate
+  EnterCompletedDate --> Submit
+  Submit --> AfterSubmit
+  AfterSubmit --> EmailComplete
+  EmailComplete --> ClickOpen2
+  ClickOpen2 --> OpenAttachment
+  OpenAttachment --> ReviewRemediation
+  ReviewRemediation --> LeaveComment
+  LeaveComment --> ApproveDecline
+  ApproveDecline -- Approve --> End
+  ApproveDecline -- Decline --> End
 
 ```
 
