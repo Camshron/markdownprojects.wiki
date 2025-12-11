@@ -58,9 +58,9 @@ Before assigning a laptop:
 2. Confirm the **Service Tag (S/T)**.
 
 ### **Update Lifecycle Tracking**
-- Enter and confirm the employee and laptop information in the internal **Lifecycle Tracking Guide**.  
+- Enter and confirm the employee and laptop information in the internal [Lifecycle Tracking Guide](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1).  
 - This guide tracks when each employee’s laptop is due for life-cycling.
-
+- HTS has a [Lifecycle Dashboard](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth) but it does not alert us when a lifecycle is due.
 ---
 
 ## **3. Assisting New Employees with Initial Log-In**
