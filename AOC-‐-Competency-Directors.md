@@ -76,12 +76,12 @@ H_FINAL --> FINAL
 subgraph NOTIF
   direction TB
 
-  N_E1[Email: "{{Student Name}} has been issued an AOC in Test Competency. Student has 7 days to appeal."]
+  N_E1[Email: "Student Name has been issued an AOC in Test Competency. Student has 7 days to appeal."]
   N_E1B[No action required until next email.]
 
   N_WAIT{Has the student appealed within 7 days?}
 
-  N_E2[Email: "{{Student Name}} has not appealed. Please add the intervention plan within 7 days."]
+  N_E2[Email: "Student Name has not appealed. Please add the intervention plan within 7 days."]
 
   N_OPEN[Click "Open Request"]
   N_READ[Read issuer's comments to determine the best intervention plan]
