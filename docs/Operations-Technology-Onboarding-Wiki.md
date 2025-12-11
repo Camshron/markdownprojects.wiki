@@ -115,8 +115,8 @@ Fill out the service request with the following values:
 
 **Click** Submit.
 
-### Phone Number Assignment & 911 Acknowledgement
-    - CAITS will notify you once the new phone number has been assigned.
+**Phone Number Assignment & 911 Acknowledgement**
+- CAITS will notify you once the new phone number has been assigned.
     - Send the assigned phone number to the employee.
     - Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
 
