@@ -57,7 +57,7 @@ Ex. ```CIP_JS_1-30-25.docx```
 
 ### Workflow
 ```mermaid
- flowchart TD
+flowchart TD
 
 Start((Start))
 End((End))
@@ -72,26 +72,28 @@ H_FINAL[== CD AOC Final Approval ==]
 subgraph NOTIF
   direction TB
 
-  N_E1[Email: "&#123;&#123;Student Name&#125;&#125; has been issued an AOC in Test Competency. Student has 7 days to appeal."]
+  N_E1[Email: STUDENT_NAME has been issued an AOC in Test Competency. Student has 7 days to appeal.]
   N_E1B[No further action is required until you receive another email.]
 
   N_WAIT{Has the student appealed within 7 days?}
 
-  N_E2[Email: "&#123;&#123;Student Name&#125;&#125; has not appealed. Please add the intervention plan within 7 days."]
+  N_E2[Email: STUDENT_NAME has not appealed. Please add the intervention plan within 7 days.]
 
-  N_OPEN[Click "Open Request"]
-  N_READ[Read issuer's comments to determine the best intervention plan]
-  N_WRITE[Write the intervention plan in "Competency Director One Intervention Plan"]
+  N_OPEN[Click Open Request]
+  N_READ[Read issuer comments to determine the best intervention plan]
+  N_WRITE[Write the intervention plan in Competency Director One Intervention Plan]
 
   N_OPT{How will you add the intervention?}
-  N_COPY[Copy/paste the intervention directly into the field]
+  N_COPY[Copy and paste the intervention into the field]
   N_ATTACH[Upload a file instead]
 
-  N_NOTE[Note: <br>- Field limit is 4000 chars<br>- If longer, upload a Word file<br>- Filename format: CIP_(initials)_(date)  Example: CIP_JS_1-30-25.docx]
+  N_NOTE1[Note: Field limit is 4000 chars]
+  N_NOTE2[If longer, save to a Word file and upload]
+  N_NOTE3[Filename format: CIP_initials_date  e.g. CIP_JS_1-30-25.docx]
 
   N_DATE[Enter Expected Completion Date (default 30 days)]
   N_DONE_DATE[Enter the date you completed the assignment]
-  N_SUBMIT[Click "Submit Update"]
+  N_SUBMIT[Click Submit Update]
 end
 
 %% Connections for NOTIF
@@ -100,9 +102,9 @@ H_NOTIF --> N_E1
 N_E1 --> N_E1B --> N_WAIT
 N_WAIT -->|Appealed| N_APPEAL[Await appeal outcome] --> End
 N_WAIT -->|No Appeal| N_E2 --> N_OPEN --> N_READ --> N_WRITE --> N_OPT
-N_OPT --> N_COPY --> N_NOTE
-N_OPT --> N_ATTACH --> N_NOTE
-N_NOTE --> N_DATE --> N_DONE_DATE --> N_SUBMIT
+N_OPT --> N_COPY --> N_NOTE1
+N_OPT --> N_ATTACH --> N_NOTE1
+N_NOTE1 --> N_NOTE2 --> N_NOTE3 --> N_DATE --> N_DONE_DATE --> N_SUBMIT
 
 %% ==========================
 %% CD AOC FINAL APPROVAL
@@ -110,14 +112,14 @@ N_NOTE --> N_DATE --> N_DONE_DATE --> N_SUBMIT
 subgraph FINAL
   direction TB
 
-  F_EMAIL[Email: "&#123;&#123;Student Name&#125;&#125; has completed intervention — please review the attachment."]
-  F_OPEN[Click "Open Request"]
-  F_ATTACH[Click the "Attachment" item (number + arrow) to open the appropriate attachment]
+  F_EMAIL[Email: STUDENT_NAME has completed intervention - please review the attachment]
+  F_OPEN[Click Open Request]
+  F_ATTACH[Click the Attachment item (number + arrow) to open the appropriate attachment]
   F_REVIEW[Review the student's remediation (attachment)]
   F_COMMENT[Leave a comment in the comment field]
   F_DECIDE{Approve or Decline?}
-  F_APPROVE[Choose "Approve"]
-  F_DECLINE[Choose "Decline"]
+  F_APPROVE[Choose Approve]
+  F_DECLINE[Choose Decline]
 end
 
 %% FINAL Flow
@@ -125,6 +127,7 @@ N_SUBMIT --> H_FINAL
 H_FINAL --> F_EMAIL --> F_OPEN --> F_ATTACH --> F_REVIEW --> F_COMMENT --> F_DECIDE
 F_DECIDE -->|Approve| F_APPROVE --> End
 F_DECIDE -->|Decline| F_DECLINE --> End
+
 
 
 ```
