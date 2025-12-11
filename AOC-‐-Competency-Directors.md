@@ -59,7 +59,7 @@ Ex. ```CIP_JS_1-30-25.docx```
 ```mermaid
 flowchart TD
   Start((Start))
-  Email1[Email received: STUDENT NAME has been issued an AOC in Test Competency. Student has 7 days to appeal. You will receive another email with the outcome.]
+  Start -->|Email received: STUDENT NAME has been issued an AOC| Wait1[No action required until another email is received]
   Wait1[No action required until another email is received]
   DecisionAppeal{Did the student appeal within 7 days?}
   EmailNoAppeal[Email after 7 days: STUDENT NAME has not appealed. Please add the intervention plan within 7 days or you will continue receiving notifications about this AOC.]
@@ -81,8 +81,7 @@ flowchart TD
   ApproveDecline{Choose Approve or Decline}
   End((End))
 
-  Start --> Email1
-  Email1 --> Wait1
+ 
   Wait1 --> DecisionAppeal
   DecisionAppeal -- Yes appealed --> Email1Outcome[You will receive another email describing the appeal outcome]
   Email1Outcome --> End
