@@ -57,7 +57,7 @@ Ex. ```CIP_JS_1-30-25.docx```
 
 ### Workflow
 ```mermaid
-  flowchart TD
+ flowchart TD
 
 Start((Start))
 End((End))
@@ -66,22 +66,18 @@ End((End))
 H_NOTIF[== CD Update Notifications ==]
 H_FINAL[== CD AOC Final Approval ==]
 
-%% Attach headers to their subgraphs
-H_NOTIF --> NOTIF
-H_FINAL --> FINAL
-
 %% ==========================
 %% CD UPDATE NOTIFICATIONS
 %% ==========================
 subgraph NOTIF
   direction TB
 
-  N_E1[Email: "Student Name has been issued an AOC in Test Competency. Student has 7 days to appeal."]
+  N_E1[Email: "{{Student Name}} has been issued an AOC in Test Competency. Student has 7 days to appeal."]
   N_E1B[No action required until next email.]
 
   N_WAIT{Has the student appealed within 7 days?}
 
-  N_E2[Email: "Student Name has not appealed. Please add the intervention plan within 7 days."]
+  N_E2[Email: "{{Student Name}} has not appealed. Please add the intervention plan within 7 days."]
 
   N_OPEN[Click "Open Request"]
   N_READ[Read issuer's comments to determine the best intervention plan]
@@ -91,26 +87,22 @@ subgraph NOTIF
   N_COPY[Copy/paste the intervention directly into the field]
   N_ATTACH[Upload a file instead]
 
-  N_NOTE[Note:
-- Field limit is 4000 chars  
-- If longer, upload a Word file  
-- Filename format: CIP_(initials)_(date)  
-  Example: CIP_JS_1-30-25.docx]
+  N_NOTE[Note:\n- Field limit is 4000 chars\n- If longer, upload a Word file\n- Filename format: CIP_(initials)_(date)\nExample: CIP_JS_1-30-25.docx]
 
   N_DATE[Enter Expected Completion Date (default 30 days)]
   N_DONE_DATE[Enter the date you completed the assignment]
   N_SUBMIT[Click "Submit Update"]
 end
 
-%% NOTIF Flow
+%% Connections for NOTIF
 Start --> H_NOTIF
-H_NOTIF --> N_E1 --> N_E1B --> N_WAIT
+H_NOTIF --> N_E1
+N_E1 --> N_E1B --> N_WAIT
 N_WAIT -->|Appealed| N_APPEAL[Await appeal outcome] --> End
 N_WAIT -->|No Appeal| N_E2 --> N_OPEN --> N_READ --> N_WRITE --> N_OPT
 N_OPT --> N_COPY --> N_NOTE
 N_OPT --> N_ATTACH --> N_NOTE
 N_NOTE --> N_DATE --> N_DONE_DATE --> N_SUBMIT
-
 
 %% ==========================
 %% CD AOC FINAL APPROVAL
@@ -120,7 +112,7 @@ subgraph FINAL
 
   F_EMAIL[Email: "{{Student Name}} has completed intervention — please review the attachment."]
   F_OPEN[Click "Open Request"]
-  F_ATTACH[Click the “Attachment” item (number + arrow)]
+  F_ATTACH[Click the "Attachment" item (number + arrow)]
   F_REVIEW[Review student remediation]
   F_COMMENT[Leave a comment]
   F_DECIDE{Approve or Decline?}
