@@ -56,52 +56,26 @@ Ex. ```CIP_JS_1-30-25.docx```
 
 
 ### Workflow
-```mermaid
 flowchart TD
   Start((Start))
-  Start -->|Email received: STUDENT NAME has been issued an AOC| Wait1[No action required until another email is received]
-  Wait1[No action required until another email is received]
-  DecisionAppeal{Did the student appeal within 7 days?}
-  EmailNoAppeal[Email after 7 days: STUDENT NAME has not appealed. Please add the intervention plan within 7 days or you will continue receiving notifications about this AOC.]
-  ClickOpen1[Click Open Request]
-  ReadComments[Read issuer comments to determine best intervention plan]
-  EnterPlan[Write intervention in Competency Director One Intervention Plan field or the corresponding Competency Director Two or Three field]
-  NoteCopyPaste[Note: You can copy and paste into this field or add an attachment]
-  NoteCharLimit[Note: Interventions over 4000 characters will be cut off. If longer, add to a Word document and upload using the upload link]
-  FileNaming[File name example: CIP-JS-1-30-25.docx]
-  EnterExpectedDate[Enter Expected Completion Date. Default end date is 30 days]
-  EnterCompletedDate[Enter date you completed the assignment]
-  Submit[Click Submit Update]
-  AfterSubmit[System records update and notifications continue as required]
-  EmailComplete[Email received: STUDENT NAME has completed the intervention. Please review the attachment]
-  ClickOpen2[Click Open Request]
-  OpenAttachment[Open attachment item number and arrow to view student file]
-  ReviewRemediation[Review student remediation submission]
-  LeaveComment[Leave a comment in the comment field]
-  ApproveDecline{Choose Approve or Decline}
-  End((End))
-
- 
-  Wait1 --> DecisionAppeal
-  DecisionAppeal -- Yes appealed --> Email1Outcome[You will receive another email describing the appeal outcome]
-  Email1Outcome --> End
-  DecisionAppeal -- No appeal --> EmailNoAppeal
-  EmailNoAppeal --> ClickOpen1
-  ClickOpen1 --> ReadComments
-  ReadComments --> EnterPlan
-  EnterPlan --> NoteCopyPaste
-  NoteCopyPaste --> NoteCharLimit
-  NoteCharLimit --> FileNaming
-  FileNaming --> EnterExpectedDate
-  EnterExpectedDate --> EnterCompletedDate
-  EnterCompletedDate --> Submit
-  Submit --> AfterSubmit
-  AfterSubmit --> EmailComplete
-  EmailComplete --> ClickOpen2
-  ClickOpen2 --> OpenAttachment
-  OpenAttachment --> ReviewRemediation
-  ReviewRemediation --> LeaveComment
-  LeaveComment --> ApproveDecline
+  Start -->|Email received: STUDENT NAME issued an AOC, student has 7 days to appeal| WaitForEmail[Await next email]
+  WaitForEmail --> DecisionAppeal{Did the student appeal within 7 days?}
+  DecisionAppeal -- Yes -->|Receive email with appeal outcome| AppealOutcome[Review appeal outcome]
+  AppealOutcome --> End
+  DecisionAppeal -- No -->|After seven days no appeal, add intervention plan within 7 days or notifications continue| OpenRequest1[Open Request]
+  OpenRequest1 --> ReadComments[Read issuer comments to determine best intervention plan]
+  ReadComments --> EnterPlan[Enter intervention plan in Competency Director field]
+  EnterPlan -->|You may copy and paste into the field or add an attachment| UploadOption[Choose paste or upload]
+  UploadOption -->|If intervention is more than 4000 characters, save to a Word document and upload| EnterExpectedDate[Enter Expected Completion Date]
+  EnterExpectedDate -->|Default end date is 30 days unless changed| EnterCompletedDate[Enter date assignment completed]
+  EnterCompletedDate --> Submit[Click Submit Update]
+  Submit --> AfterSubmit[System records update and notifications continue as required]
+  AfterSubmit -->|You will receive email if student completes intervention| WaitForComplete[Await completion email]
+  WaitForComplete -->|Email received: STUDENT NAME completed intervention, please review attachment| OpenRequest2[Open Request]
+  OpenRequest2 -->|Open the attachment item listed with its number and arrow| OpenAttachment[Open student attachment]
+  OpenAttachment --> ReviewRemediation[Review student's remediation submission]
+  ReviewRemediation --> LeaveComment[Leave a comment in the comment field]
+  LeaveComment --> ApproveDecline{Choose Approve or Decline}
   ApproveDecline -- Approve --> End
   ApproveDecline -- Decline --> End
 
