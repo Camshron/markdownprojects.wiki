@@ -1,18 +1,10 @@
-## 9.1 Purpose
-
-Publish student-facing events to the LiveWhale Events Calendar.
-
-## 9.2 Scope
-
-All event submissions routed through Outlook and Smartsheet.
-
-## 9.3 Prerequisites
+## 9.1 Prerequisites
 
 - LiveWhale access  
 - Event details: date, time, location, description, contact  
 - Branding familiarity  
 
-## 9.4 Required Metadata
+## 9.2 Required Metadata
 
 - Title  
 - Event Type  
@@ -26,7 +18,7 @@ All event submissions routed through Outlook and Smartsheet.
 - Online Event?  
 - Cost (if applicable)
 
-## 9.5 Entering an Event
+## 9.3 Entering an Event
 
 1. Open LiveWhale → Create event.  
 2. Complete metadata fields using submission email.  
@@ -34,7 +26,7 @@ All event submissions routed through Outlook and Smartsheet.
 4. Save.  
 5. Confirm event displays correctly.
 
-## 9.6 QA Checks
+## 9.4 QA Checks
 
 Verify:
 
@@ -44,11 +36,11 @@ Verify:
 - Clean grammar  
 - Working URLs  
 
-## 9.7 Outcome
+## 9.5 Outcome
 
 Event is published, consistent, and ready for newsletter inclusion.
 
-## 9.8 Workflow
+## 9.6 Workflow
 
 ```mermaid
 flowchart TD
