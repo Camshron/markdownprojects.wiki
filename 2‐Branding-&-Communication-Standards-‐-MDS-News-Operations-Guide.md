@@ -1,48 +1,69 @@
 ## 2.1 Overview
-
 MD Student News follows [IU branding](https://www.iu.edu/brand/index.html) and plain-language standards.
 
-## 2.2 General Style
+<details>
+<summary><strong>2.2 General Style</strong></summary>
 
 - Use plain language.
 - Keep formatting consistent.
 - Use approved templates.
 
-## 2.3 Dates
+</details>
+
+<details>
+<summary><strong>2.3 Dates</strong></summary>
 
 - Sept. 4 or September 4  
 - No ordinal numbers (not 4th)  
 - Abbreviate months in full dates  
 - Omit year if current year  
 
-## 2.4 Times
+</details>
+
+<details>
+<summary><strong>2.4 Times</strong></summary>
 
 - 9 am ET (not 9:00 am ET)  
 - Use "Noon" instead of 12 pm  
 
-## 2.5 Headlines
+</details>
+
+<details>
+<summary><strong>2.5 Headlines</strong></summary>
 
 - Use sentence case.  
 - Include phase when relevant.  
 - Avoid title case except event names.
 
-## 2.6 Call-to-Action Guidelines
+</details>
+
+<details>
+<summary><strong>2.6 Call-to-Action Guidelines</strong></summary>
 
 Weak: "Phase 2 scheduling guidelines."  
 Strong: "Class of 2027: Read more about upcoming Phase 2 scheduling guidelines."
 
-## 2.7 Titles & Credentials
+</details>
+
+<details>
+<summary><strong>2.7 Titles & Credentials</strong></summary>
 
 - First reference: "Nick McLain, MD, PhD"  
 - Later: "McLain"  
 - Titles before name: capitalized  
-- Titles after name: lowercase
+- Titles after name: lowercase  
 
-## 2.8 Templates
+</details>
+
+<details>
+<summary><strong>2.8 Templates</strong></summary>
 
 Templates are provided for newsletters, SharePoint posts, LiveWhale events, and Smartsheet entries.
 
-## 2.9 Mindmap
+</details>
+
+<details>
+<summary><strong>2.9 Mindmap</strong></summary>
 
 ```mermaid
 mindmap
@@ -76,6 +97,5 @@ mindmap
       SharePoint posts
       LiveWhale events
       Smartsheet entries
-
 ```
 
