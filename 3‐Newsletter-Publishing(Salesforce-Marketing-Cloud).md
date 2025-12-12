@@ -1,10 +1,10 @@
-## 4.1 Prerequisites
+## 3.1 Prerequisites
 
 - Salesforce access and compliance training  
 - Access to publication lists and data extensions  
 - Access to Smartsheet and Outlook  
 
-## 4.2 Folder Structure
+## 3.2 Folder Structure
 
 ```
 Email Studio
@@ -12,14 +12,14 @@ Email Studio
     └── Folder named by date (YYYY-MM-DD)
 ```
 
-## 4.3 Editing Newsletter Draft
+## 3.3 Editing Newsletter Draft
 
 1. Open newsletter draft.
 2. Insert content from editorial calendar.
 3. Ensure formatting consistency.
 4. Save changes frequently.
 
-## 4.4 Required Versions
+## 3.4 Required Versions
 
 1. Stakeholders version  
 2. Phase-specific versions (P1Y1, P1Y2, Phase 2, Phase 3)  
@@ -28,7 +28,7 @@ Email Studio
 > [!Important]
 > Transactional template required for student communications.
 
-## 4.5 Stakeholders Version
+## 3.5 Stakeholders Version
 
 ### Data Extensions
 
@@ -42,7 +42,7 @@ MD Student News Stakeholders
 - Insert all content  
 - Schedule for Monday at 5:30 PM ET  
 
-## 4.6 Phase-Specific Versions
+## 3.6 Phase-Specific Versions
 
 ### Data Extension Paths
 
@@ -67,13 +67,13 @@ MD Student News Stakeholders
 - Select correct Data Extension  
 - Schedule at 5:30 PM ET  
 
-## 4.7 Weekly Events Newsletter
+## 3.7 Weekly Events Newsletter
 
 - Sent Tuesdays at 3:00 PM ET  
 - Uses Commercial template  
 - Publication List: Student Events  
 
-## 4.8 Pre-Delivery Review
+## 3.8 Pre-Delivery Review
 
 Checklist includes:
 
@@ -84,11 +84,11 @@ Checklist includes:
 - Listed dates are correct
 - Correct spelling & grammar
 
-## 4.9 Outcome
+## 3.9 Outcome
 
 Ensures MD Student News is accurate, segmented correctly, and delivered on schedule.
 
-## 4.10 Workflow
+## 3.10 Workflow
 
 ```mermaid
 
