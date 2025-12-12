@@ -1,4 +1,4 @@
-## Appendix A: Glossary
+## Appendix 10.1: Glossary
 
 | Term | Definition |
 |------|------------|
@@ -11,9 +11,9 @@
 | Sitecore | Legacy CMS |
 | Phase | Student cohort grouping |
 
-## Appendix B: Metadata Reference
+## Appendix 10.2: Metadata Reference
 
-### B.1 SharePoint
+### 10.2.1 SharePoint
 
 | Field | Required |
 |-------|----------|
@@ -24,7 +24,7 @@
 | Body Content | Yes |
 | Comments Off | Yes |
 
-### B.2 LiveWhale
+### 10.2.2 LiveWhale
 
 | Field | Required? |
 |--------|-----------|
@@ -38,7 +38,7 @@
 | Contact | Yes |
 | Campus | Yes |
 
-### B.3 Salesforce Data Extensions(File names
+### 10.2.3 Salesforce Data Extensions(File names
 
 
 **Stakeholders:** IN-MED → MD Student News Events → Stakeholders
@@ -53,11 +53,11 @@
 
 **LOA:** → LOAs_0825
 
-## Appendix C: Templates
+## Appendix 10.3: Templates
 
-### C.1 Folder Name
+### 10.3.1 Folder Name
 
-### C.2 Editorial Calendar Entry
+### 10.3.2 Editorial Calendar Entry
 
 | Field | Example |
 |--------|---------|
@@ -68,18 +68,13 @@
 | Contact | Jane Doe |
 | Date | 2025-07-22 |
 
-### C.3 Teams Budget Message
+### 10.3.3 Teams Budget Message
 
 Here is the budget for [Month Day, Year].
 "Please send edits by 10 am on Monday, [Month Day, Year]."
 
-## Appendix D: Screenshot Placeholders
+## Appendix 10.4: Screenshot Placeholders
 
 (Drop images here as needed.)
 
-## Appendix E: Revision Log
 
-| Version | Date | Description | Author |
-|---------|------|-------------|--------|
-| 1.0 | 12/05/25| Initial release | Joel R. Smith |
-| 1.6 | 12/09/25| Formatting Updates| Joel R. Smith|
