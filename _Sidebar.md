@@ -8,7 +8,7 @@
 - [6 - Web Publishing (Sharepoint)](https://github.com/Camshron/markdownprojects/wiki/7%E2%80%90Web-Publishing-(SharePoint))
 - [7 - Supplemental Web Publishing (Sitecore)](https://github.com/Camshron/markdownprojects/wiki/8%E2%80%90Supplemental-Web-Publishing-(Sitecore))
 - [8 - Event Publishing (LiveWhale)](https://github.com/Camshron/markdownprojects/wiki/8%E2%80%90Event-Publishing-(LiveWhale))
-- [9 - Roles & Responsibilities](https://github.com/Camshron/markdownprojects/wiki/10%E2%80%90Roles-&-Responsibilities)
+- [9 - Roles & Responsibilities](https://github.com/Camshron/markdownprojects/wiki/9%E2%80%90Roles-&-Responsibilities)
 - [10 - Appendices](https://github.com/Camshron/markdownprojects/wiki/11%E2%80%90Appendices)
 
 ## Area of Concern Cards
