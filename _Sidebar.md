@@ -2,7 +2,7 @@
 - [0 - Readme](https://github.com/Camshron/markdownprojects/wiki/0%E2%80%90Readme-%E2%80%90-MD-Student-News-Operational-Guide)
 - [1 - Introduction](https://github.com/Camshron/markdownprojects/wiki/1%E2%80%90Introduction-&-Governance-%E2%80%90-MD-Student-Operational-Guide)
 - [2 - Branding & Communications Standards](https://github.com/Camshron/markdownprojects/wiki/2%E2%80%90Branding-&-Communication-Standards-%E2%80%90-MDS-News-Operations-Guide)
-- [3 - System Access & Compliance Requirements](https://github.com/Camshron/markdownprojects/wiki/3%E2%80%90System-Access-&-Compliance-Requirements-%E2%80%90-MDS-News-Operational-Guide)
+- [3 - System Access](https://github.com/Camshron/markdownprojects/wiki/3%E2%80%90System-Access-&-Compliance-Requirements-%E2%80%90-MDS-News-Operational-Guide)
 - [4 - Newsletter Publishing (Saleforce)](https://github.com/Camshron/markdownprojects/wiki/4%E2%80%90Newsletter-Publishing(Salesforce-Marketing-Cloud))
 - [5 - Editorial Calendar Management (Smartsheet)](https://github.com/Camshron/markdownprojects/wiki/5%E2%80%90Editorial-Calendar-Management-(Smartsheet))
 - [6 - Content Intake & Email Workflow (Outlook)](https://github.com/Camshron/markdownprojects/wiki/6%E2%80%90Content-Intake-&-Email-Workflow-(Outlook))
