@@ -116,12 +116,15 @@ All content must be evaluated to ensure it is placed in the most appropriate pla
 - Only events sponsored by officially recognized IUSM student groups or offices may be listed.  
 - Non-affiliated events must not be published.
 
-### 3.5.2 Blog Posts
+### 3.5.2 Blog Posts - Sharepoint
+
 - Suitable for student stories or content relevant to broader audiences such as faculty, staff, or prospective students.
 
-### 3.5.3 Web Pages (Sitecore)
+### 3.5.3 Web Pages - Sitecore 
+
 - Content related to existing Sitecore pages (e.g., curricular updates) must be updated accordingly.  
 - Long-term or evergreen content should be redirected to a Sitecore page or blog post rather than included solely in the newsletter.
+
 
 ## 3.6 Revision History
 
