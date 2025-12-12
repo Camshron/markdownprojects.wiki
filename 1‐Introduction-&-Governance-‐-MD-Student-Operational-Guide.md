@@ -64,3 +64,4 @@ When prerequisites are met and workflows followed, MD Student News operations wi
 | Version | Date | Description | Author |
 |--------|-------|-------------|--------|
 | 1.0 | 12/05/2025 | Initial release | Joel R. Smith |
+| 2.0 | 12/12/2025 | Reorganized Intro | Joel R. Smith|
