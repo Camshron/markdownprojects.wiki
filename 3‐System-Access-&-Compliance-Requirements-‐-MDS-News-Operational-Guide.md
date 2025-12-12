@@ -103,6 +103,7 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Phase 1 Year 2  
 - Phase 2  
 - Phase 3
+- Stakeholders(The Stakeholder Edition is just a copy of the entire student newsletter.)
 
 **Adjusted Schedules:**
 - **Summer (mid-May–August):** Newsletter distributed every two weeks.  
@@ -114,9 +115,9 @@ All content must be evaluated to ensure it is placed in the most appropriate pla
 
 ### 3.5.1 Events Calendar (LiveWhale)
 - Only events sponsored by officially recognized IUSM student groups or offices may be listed.  
-- Non-affiliated events must not be published.
+- Non-affiliated events must not be published, or if a not affiliated event is promoted by A Faculty or Staff Member, that item may be added to SharePoint.
 
-### 3.5.2 Blog Posts - Sharepoint
+### 3.5.2 News Posts - SharePoint
 
 - Suitable for student stories or content relevant to broader audiences such as faculty, staff, or prospective students.
 
