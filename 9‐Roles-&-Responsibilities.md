@@ -1,4 +1,4 @@
-## 10.1 Communications Specialist
+## 9.1 Communications Specialist
 
 - Co-owns documentation  
 - Reviews/approves content  
@@ -7,7 +7,7 @@
 - Coordinates with Strategic Communications  
 - Oversees schedule and staff training  
 
-## 10.2 Curriculum Data Coordinator / Communications Backup
+## 9.2 Curriculum Data Coordinator / Communications Backup
 
 - Co-owns documentation
 - Maintains Editorial Calendar  
@@ -18,12 +18,12 @@
 - Sends stakeholder budget  
 - Acts as backup publisher  
 
-## 10.3 Multimedia Specialist
+## 9.3 Multimedia Specialist
 
 - Provides images and visual content  
 - Ensures media accessibility and brand alignment  
 
-## 10.4 Stakeholders
+## 9.4 Stakeholders
 
 - Submit content on time  
 - Provide accurate info  
@@ -31,13 +31,9 @@
 - Notify team of corrections  
 - Respond promptly when clarification needed  
 
-## 10.5 Collaboration Expectations
+## 9.5 Collaboration Expectations
 
 - Clear communication  
 - Cross-training  
 - Escalation of issues  
 - Support high-quality student communications  
-
-## 10.6 Outcome
-
-Defines accountability and ensures consistent operations.
