@@ -104,42 +104,7 @@ Templates are available for newsletters, SharePoint posts, LiveWhale events, and
 
 ---
 
-## 2.5 Mindmap
 
-```mermaid
-mindmap
-  root((Style Guide))
-    General Style
-      Use plain language
-      Keep formatting consistent
-      Use approved templates
-    Written Submissions
-      Sentence case
-      Avoid title case except event names
-      Include phase when relevant
-    Dates
-      Sept. 4 or September 4
-      No ordinal numbers
-      Abbreviate months
-      Omit year if current
-    Times
-      9 am ET
-      Use Noon
-    Headlines
-      Sentence case
-      Concise and clear
-    Call-to-Action
-      Strong vs weak examples
-    Titles & Credentials
-      First reference full credentials
-      Later surname only
-      Titles before = capitalized
-      Titles after = lowercase
-    Formatting & Technical
-      Image naming conventions
-      Hyperlink styles
-      Clean text submissions
-```
 
 
 
