@@ -1,4 +1,4 @@
-## 5.1 Submission Types
+## 4.1 Submission Types
 
 - Announcements  
 - Career Mentoring Corner  
@@ -7,7 +7,7 @@
 - Match on My Mind  
 - Wellness  
 
-## 5.2 Phase Assignments
+## 4.2 Phase Assignments
 
 - All Phases  
 - P1Y1  
@@ -15,7 +15,7 @@
 - Phase 2  
 - Phase 3  
 
-## 5.3 Entering New Items
+## 4.3 Entering New Items
 
 1. Add title.  
 2. Select submission type.  
@@ -24,23 +24,23 @@
 5. Add contact.  
 6. Set publication date.
 
-## 5.4 Linking SharePoint Articles
+## 4.4 Linking SharePoint Articles
 
 1. Right-click cell.
 2. Select Hyperlink.
 3. Paste URL.
 
-## 5.5 Repeat Submissions
+## 4.5 Repeat Submissions
 
 1. Add repeat date  
 2. Copy submission into future Outlook folder  
 3. Create future calendar entry  
 
-## 5.6 Event Tracking
+## 4.6 Event Tracking
 
 Use Date and Event Date fields appropriately.
 
-## 5.7 Status Text
+## 4.7 Status Text
 
 - Pending Entry  
 - On Events  
@@ -48,7 +48,7 @@ Use Date and Event Date fields appropriately.
 - On Sitecore  
 - On Hold  
 
-## 5.8 Sharing Editorial Budget
+## 4.8 Sharing Editorial Budget
 
 See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownprojects/wiki/Sharing-the-Editorial-Calendar) for details
 
@@ -60,11 +60,6 @@ See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownproje
 4. Set access to “Anyone with link”.  
 5. Copy the "Anyone can view this report online at:" link.
 6. Post in Teams with dates and link.
-
-
-## 5.9 Outcome
-
-Ensures clear planning, accurate publication, and stakeholder communication.
 
 ## 5.10 Workflow
 
