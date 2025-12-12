@@ -1,8 +1,4 @@
-## 5.1 Purpose
-
-Smartsheet is the authoritative planning tool for MD Student News.
-
-## 5.2 Submission Types
+## 5.1 Submission Types
 
 - Announcements  
 - Career Mentoring Corner  
@@ -11,7 +7,7 @@ Smartsheet is the authoritative planning tool for MD Student News.
 - Match on My Mind  
 - Wellness  
 
-## 5.3 Phase Assignments
+## 5.2 Phase Assignments
 
 - All Phases  
 - P1Y1  
@@ -19,7 +15,7 @@ Smartsheet is the authoritative planning tool for MD Student News.
 - Phase 2  
 - Phase 3  
 
-## 5.4 Entering New Items
+## 5.3 Entering New Items
 
 1. Add title.  
 2. Select submission type.  
@@ -28,23 +24,23 @@ Smartsheet is the authoritative planning tool for MD Student News.
 5. Add contact.  
 6. Set publication date.
 
-## 5.5 Linking SharePoint Articles
+## 5.4 Linking SharePoint Articles
 
 1. Right-click cell.
 2. Select Hyperlink.
 3. Paste URL.
 
-## 5.6 Repeat Submissions
+## 5.5 Repeat Submissions
 
 1. Add repeat date  
 2. Copy submission into future Outlook folder  
 3. Create future calendar entry  
 
-## 5.7 Event Tracking
+## 5.6 Event Tracking
 
 Use Date and Event Date fields appropriately.
 
-## 5.8 Status Text
+## 5.7 Status Text
 
 - Pending Entry  
 - On Events  
@@ -52,7 +48,7 @@ Use Date and Event Date fields appropriately.
 - On Sitecore  
 - On Hold  
 
-## 5.9 Sharing Editorial Budget
+## 5.8 Sharing Editorial Budget
 
 See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownprojects/wiki/Sharing-the-Editorial-Calendar) for details
 
@@ -66,11 +62,11 @@ See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownproje
 6. Post in Teams with dates and link.
 
 
-## 5.10 Outcome
+## 5.9 Outcome
 
 Ensures clear planning, accurate publication, and stakeholder communication.
 
-## 5.11 Workflow
+## 5.10 Workflow
 
 ```mermaid
   
