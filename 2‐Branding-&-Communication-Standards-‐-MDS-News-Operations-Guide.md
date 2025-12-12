@@ -78,48 +78,4 @@ mindmap
       Smartsheet entries
 
 ```
-```mermaid
-graph LR
-    A[Style Guide]
 
-    A --> B[General Style]
-    B --> B1[Use plain language]
-    B --> B2[Keep formatting consistent]
-    B --> B3[Use approved templates]
-
-    A --> C[Dates]
-    C --> C1[Sept. 4 or September 4]
-    C --> C2[No ordinal numbers]
-    C --> C3[Abbreviate months in full dates]
-    C --> C4[Omit year if current year]
-
-    A --> D[Times]
-    D --> D1[9 am ET not 9:00 am ET]
-    D --> D2[Use Noon instead of 12 pm]
-
-    A --> E[Headlines]
-    E --> E1[Use sentence case]
-    E --> E2[Include phase when relevant]
-    E --> E3[Avoid title case except event names]
-
-    A --> F[Call-to-Action Guidelines]
-    F --> F1[Weak example: Phase 2 scheduling guidelines]
-    F --> F2[Strong example: Class of 2027 CTA]
-
-    A --> G[Titles & Credentials]
-    G --> G1[First reference: Nick McLain, MD, PhD]
-    G --> G2[Later reference: McLain]
-    G --> G3[Titles before name: Capitalized]
-    G --> G4[Titles after name: lowercase]
-
-    A --> H[Templates]
-    H --> H1[Newsletters]
-    H --> H2[SharePoint posts]
-    H --> H3[LiveWhale events]
-    H --> H4[Smartsheet entries]
-
-
-
-
-
-```
