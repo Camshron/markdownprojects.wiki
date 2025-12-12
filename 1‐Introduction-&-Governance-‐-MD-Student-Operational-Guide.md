@@ -49,37 +49,36 @@ Communications staff, curriculum data coordinators, multimedia specialists, and 
 
 ## 1.6 SMART Outcomes
 
-### 1. Ensure newsletter accuracy and segmentation
-- **Specific:** Validate all content for correctness, audience targeting, and compliance.
-- **Measurable:** Achieve 100% accuracy in weekly newsletter segmentation.
-- **Time-bound:** Completed prior to each scheduled send.
+### 1. Ensure timely and accurate submission processing
+- **Specific:** Monitor the shared inbox daily and triage submissions promptly.
+- **Measurable:** Inbox remains cleared of unresolved items by end of each business day.
+- **Relevant:** Ensures timely preparation of newsletter content.
 
-### 2. Maintain an on-time publication schedule
-- **Specific:** Prepare, review, and schedule newsletters according to the established weekly workflow.
-- **Measurable:** 100% of issues delivered on schedule.
-- **Relevant:** Supports consistent communication across the MD program.
+### 2. Maintain compliance with branding, data governance, and publication standards
+- **Specific:** Review all submissions for adherence to IU branding, data governance rules, and communication standards.
+- **Measurable:** Zero compliance-related revisions required post-publication.
+- **Relevant:** Protects institutional integrity and consistency.
 
-### 3. Improve inbox and submission workflow efficiency
-- **Specific:** Organize and categorize incoming submissions for seamless processing.
-- **Measurable:** Reduce processing time for each submission and maintain an inbox free of unresolved items each week.
+### 3. Ensure all content contributors meet system training and access requirements
+- **Specific:** Confirm Salesforce training, platform permissions, and participation in the Salesforce Community of Practice.
+- **Measurable:** 100% of users meet prerequisites before performing newsletter-related tasks.
 
-### 4. Ensure compliance and proper categorization of content
-- **Specific:** Review articles for branding, formatting, and system compliance.
-- **Measurable:** Zero compliance-related revisions required after publication.
-- **Relevant:** Upholds IU communication and editorial standards.
+### 4. Maintain an accurate and up-to-date publication calendar
+- **Specific:** Update the editorial calendar weekly and distribute the updated version to stakeholders.
+- **Time-bound:** Updated version sent every Thursday afternoon.
+- **Measurable:** No missed updates in a four-week cycle.
 
-### 5. Publish accurate and consistent event listings
-- **Specific:** Verify each event’s date, time, location, and description.
-- **Measurable:** 100% of published events include complete and correct information.
-- **Time-bound:** Events published within 2 business days of submission.
+### 5. Ensure accessibility and functionality of all submission forms
+- **Specific:** Validate accessibility and usability of all forms used by contributors and stakeholders.
+- **Measurable:** 100% functionality confirmed through weekly checks.
 
-### 6. Deliver fully prepared SharePoint articles for newsletter inclusion
-- **Specific:** Format, edit, link, and schedule SharePoint posts according to guidelines.
-- **Measurable:** All SharePoint articles meet publication-ready criteria on first review.
+### 6. Publish only verified and approved events
+- **Specific:** Confirm that all events come from recognized IUSM student groups or offices and include complete details.
+- **Measurable:** 100% accuracy before publication.
 
-### 7. Strengthen operational accountability and consistency
-- **Specific:** Maintain clear documentation, roles, and workflows for MD Student News.
-- **Measurable:** No missed steps or unclear responsibilities in weekly procedures.
+### 7. Deliver accurate, segmented, and on-schedule newsletters
+- **Specific:** Prepare, review, segment, and schedule the newsletter according to established workflow standards.
+- **Measurable:** 100% on-time delivery with accurate audience segmentation.
 
 
 
