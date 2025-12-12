@@ -127,10 +127,3 @@ All content must be evaluated to ensure it is placed in the most appropriate pla
 - Long-term or evergreen content should be redirected to a Sitecore page or blog post rather than included solely in the newsletter.
 
 
-## 3.6 Revision History
-
-- **Version:** 1.0  
-- **Effective Date:** YYYY-MM-DD  
-- **Prepared by:** [Name / Role]  
-- **Approved by:** [Name / Role]
-
