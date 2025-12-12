@@ -79,7 +79,7 @@ mindmap
 
 ```
 ```mermaid
-graph TD
+graph LR
     A[Style Guide]
 
     A --> B[General Style]
