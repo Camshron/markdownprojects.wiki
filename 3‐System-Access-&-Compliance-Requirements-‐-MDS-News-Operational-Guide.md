@@ -3,8 +3,6 @@
 Each system below lists **Purpose**, **Access Requirements**, and **Compliance Requirements** to ensure consistent usage and adherence to institutional standards.
 
 ### 3.1.1 MD Student News Email Inbox
-**Purpose:** Central inbox for all newsletter submissions and event notifications.  
-**Platform:** Outlook
 
 **Access Requirements:**
 - **Email:** `mdsnews@iu.edu`  
@@ -15,7 +13,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Inbox must be monitored daily to ensure timely processing of submissions.
 
 ### 3.1.2 Salesforce Marketing Cloud
-**Purpose:** Used to build, format, and distribute the MD Student News newsletter.
 
 **Access Requirements:**
 - CAS-authenticated access to the **IN-MED-MSE** business unit.  
@@ -26,7 +23,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Users must maintain active membership in the Salesforce Community of Practice for updates and support.
 
 ### 3.1.3 Smartsheet – MD Student News Editorial Calendar
-**Purpose:** Planning tool for managing and scheduling newsletter submissions.
 
 **Access Requirements:**
 - Access provided by **Joel Smith**.
@@ -36,7 +32,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Stakeholders must receive the updated version by **Thursday afternoon**.
 
 ### 3.1.4 Smartsheet – Submission Forms
-**Purpose:** Collects and routes newsletter content and event submissions to the MD Student News inbox.
 
 **Access Requirements:**
 - **Newsletter Content Submission Form** – access provided by **Joel Smith**  
@@ -46,7 +41,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Forms must remain accessible and functional for all stakeholders.
 
 ### 3.1.5 Microsoft Teams – MD Student News Environment
-**Purpose:** Collaboration platform for communication, document sharing, and coordination with stakeholders.
 
 **Access Requirements:**
 - Access provided by **Nick McLain** or **Joel Smith**.
