@@ -24,7 +24,42 @@ Communications staff, curriculum data coordinators, multimedia specialists, and 
 - Editor: Joel R. Smith  
 - Reviewed annually or when workflows change.
 
-## 1.5 Revision History
+## 1.5 Prerequisites
+
+**Required System Access:**
+- Salesforce (with compliance training)
+- Smartsheet
+- Outlook
+  - Shared inbox
+- SharePoint
+- Sitecore
+- LiveWhale
+- Publication lists and data extensions
+
+**Required Inputs & Materials
+- Approved submission text
+- Clean, unformatted content
+- Event details (date, time, location, description, contact)
+
+**Required Knowledge**
+- Weekly newsletter schedule
+- IU branding standards
+- Familiarity with MD Student News processes
+- Communications Specialist approval when needed
+
+## 1.6 Outcomes
+When prerequisites are met and workflows followed, MD Student News operations will produce:
+
+- Accurate, segmented, and on-schedule newsletters
+- Clear planning and reliable publication processes
+- A well-organized inbox that supports accurate newsletter preparation
+- Compliant, properly categorized articles ready for workflow use
+- Consistent, publication-ready events suitable for newsletter inclusion
+- SharePoint articles that are formatted, linked, and scheduled correctly
+- Operational consistency with clear accountability across stakeholders and MD Student News staff.
+
+
+## 1.7 Revision History
 
 | Version | Date | Description | Author |
 |--------|-------|-------------|--------|
