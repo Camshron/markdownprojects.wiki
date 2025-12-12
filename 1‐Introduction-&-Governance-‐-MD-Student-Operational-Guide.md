@@ -21,7 +21,7 @@ Communications staff, curriculum data coordinators, multimedia specialists, and 
 ## 1.4 Ownership & Maintenance
 
 - Owner: Communications Specialist  
-- Editor: Joel R. Smith  
+- Technical Documentation: Joel R. Smith  
 - Reviewed annually or when workflows change.
 
 ## 1.5 Prerequisites
