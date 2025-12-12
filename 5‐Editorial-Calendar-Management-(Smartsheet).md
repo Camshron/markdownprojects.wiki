@@ -73,7 +73,8 @@ Ensures clear planning, accurate publication, and stakeholder communication.
 ## 5.11 Workflow
 
 ```mermaid
-flowchart TD
+  
+  flowchart TD
   Start([Start])
 
   A[Enter new item]
@@ -106,4 +107,5 @@ flowchart TD
   F3[Post in Teams with dates and link]
 
   Outcome[Outcome:]()
+
 ```
