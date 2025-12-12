@@ -1,10 +1,4 @@
-## 9.1 Prerequisites
-
-- LiveWhale access  
-- Event details: date, time, location, description, contact  
-- Branding familiarity  
-
-## 9.2 Required Metadata
+## 8.1 Required Metadata
 
 - Title  
 - Event Type  
@@ -18,7 +12,7 @@
 - Online Event?  
 - Cost (if applicable)
 
-## 9.3 Entering an Event
+## 8.2 Entering an Event
 
 1. Open LiveWhale → Create event.  
 2. Complete metadata fields using submission email.  
@@ -26,7 +20,7 @@
 4. Save.  
 5. Confirm event displays correctly.
 
-## 9.4 QA Checks
+## 8.3 QA Checks
 
 Verify:
 
@@ -36,11 +30,7 @@ Verify:
 - Clean grammar  
 - Working URLs  
 
-## 9.5 Outcome
-
-Event is published, consistent, and ready for newsletter inclusion.
-
-## 9.6 Workflow
+## 8.4 Workflow
 
 ```mermaid
 flowchart TD
