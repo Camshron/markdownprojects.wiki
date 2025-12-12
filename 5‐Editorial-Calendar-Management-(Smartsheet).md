@@ -69,3 +69,41 @@ See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownproje
 ## 5.10 Outcome
 
 Ensures clear planning, accurate publication, and stakeholder communication.
+
+## 5.11 Workflow
+
+```mermaid
+flowchart TD
+  Start([Start])
+
+  A[Enter new item]
+  A1[Add title]
+  A2[Select submission type]
+  A3[Assign phase]
+  A4[Select campus]
+  A5[Add contact]
+  A6[Set publication date]
+
+  B[Link SharePoint article]
+  B1[Right-click cell]
+  B2[Select Hyperlink]
+  B3[Paste URL]
+
+  C{Repeat submission?}
+  C1[Add repeat date]
+  C2[Copy submission into future Outlook folder]
+  C3[Create future calendar entry]
+
+  D[Event tracking]
+  D1[Use Date and Event Date fields appropriately]
+
+  E[Update status text]
+  E_list[Statuses: Pending Entry, On Events, On SharePoint, On Sitecore, On Hold]
+
+  F[Share editorial budget]
+  F1[Switch link access to Anyone with link]
+  F2[Copy shareable link]
+  F3[Post in Teams with dates and link]
+
+  Outcome[Outcome:]()
+```
