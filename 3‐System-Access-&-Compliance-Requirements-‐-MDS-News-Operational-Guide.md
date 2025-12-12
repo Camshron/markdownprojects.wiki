@@ -1,5 +1,3 @@
-# 3. System Access and Compliance Requirements
-
 ## 3.1 Required Systems and Platforms
 
 Each system below lists **Purpose**, **Access Requirements**, and **Compliance Requirements** to ensure consistent usage and adherence to institutional standards.
