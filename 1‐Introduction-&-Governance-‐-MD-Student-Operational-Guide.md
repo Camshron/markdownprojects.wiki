@@ -64,7 +64,8 @@ Communications staff, curriculum data coordinators, multimedia specialists, and 
 
 ## 1.6 Prerequisites
 
-**Required System Access:**
+### 1.6.1 Required System Access
+
 - Salesforce (with compliance training)
 - Smartsheet
 - Outlook
@@ -74,12 +75,14 @@ Communications staff, curriculum data coordinators, multimedia specialists, and 
 - LiveWhale
 - Publication lists and data extensions
 
-**Required Inputs & Materials**
+### 1.6.2 Required Inputs & Materials
+
 - Approved submission text
 - Clean, unformatted content
 - Event details (date, time, location, description, contact)
 
-**Required Knowledge**
+### 1.6.3 Required Knowledge
+
 - Weekly newsletter schedule
 - IU branding standards
 - Familiarity with MD Student News processes
