@@ -9,18 +9,11 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - **Username:** `mdsnews`  
 - **Password:** See Joel Smith for Password.
 
-**Compliance Requirements:**
-- Inbox must be monitored daily to ensure timely processing of submissions.
-
 ### 3.1.2 Salesforce Marketing Cloud
 
 **Access Requirements:**
 - CAS-authenticated access to the **IN-MED-MSE** business unit.  
 - Access must be requested through the IU internal request system.
-
-**Compliance Requirements:**
-- All users must complete the mandatory Salesforce training before using the platform.  
-- Users must maintain active membership in the Salesforce Community of Practice for updates and support.
 
 ### 3.1.3 Smartsheet – MD Student News Editorial Calendar
 
@@ -37,16 +30,10 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - **Newsletter Content Submission Form** – access provided by **Joel Smith**  
 - **Event Submission Form** – access provided by **Joel Smith**
 
-**Compliance Requirements:**
-- Forms must remain accessible and functional for all stakeholders.
-
 ### 3.1.5 Microsoft Teams – MD Student News Environment
 
 **Access Requirements:**
 - Access provided by **Nick McLain** or **Joel Smith**.
-
-**Compliance Requirements:**
-- All content shared must comply with IU data governance and communication standards.
 
 ### 3.1.6 LiveWhale Events Calendar
 **Purpose:** Repository for student events across all campuses and online programs.
@@ -55,9 +42,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Must have publishing and regular access for all campus and online calendars.  
 - Access provided by **Lynn Boak**.
 
-**Compliance Requirements:**
-- Only events sponsored by officially recognized IUSM student groups or offices may be published.
-
 ## 3.2 Required Training
 
 **Salesforce Marketing Cloud Training (Two-Part Series):**  
@@ -65,10 +49,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 
 **Salesforce Community of Practice:**  
 <https://salesforce.studios.iu.edu/support-community/index.html>
-
-**Compliance Requirements:**
-- All system users must complete Salesforce training before performing newsletter-related tasks.  
-- Participation in the Community of Practice is required for ongoing updates, support, and best practices.
 
 ## 3.3 Style and Formatting Standards
 
