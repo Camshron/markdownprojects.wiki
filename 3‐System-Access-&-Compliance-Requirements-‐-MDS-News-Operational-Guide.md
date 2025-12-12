@@ -1,144 +1,152 @@
-## 3.1 MD Student News Tools
+# 3. System Access and Compliance Requirements
+
+## 3.1 Required Systems and Platforms
+
+Each system below lists **Purpose**, **Access Requirements**, and **Compliance Requirements** to ensure consistent usage and adherence to institutional standards.
+
 ### 3.1.1 MD Student News Email Inbox
+**Purpose:** Central inbox for all newsletter submissions and event notifications.  
+**Platform:** Outlook
 
-#### Purpose: Central inbox for all newsletter submissions and event notifications.
+**Access Requirements:**
+- **Email:** `mdsnews@iu.edu`  
+- **Username:** `mdsnews`  
+- **Password:** `Goodbye4everlistservs!`
 
-Email: mdsnews@iu.edu
+**Compliance Requirements:**
+- Inbox must be monitored daily to ensure timely processing of submissions.
 
-Platform: Outlook
-
-Username: mdsnews
-
-Password: Goodbye4everlistservs!
-
-Compliance Requirement: Inbox must be monitored daily to ensure timely processing of submissions.
+---
 
 ### 3.1.2 Salesforce Marketing Cloud
+**Purpose:** Used to build, format, and distribute the MD Student News newsletter.
 
-Purpose: System used to build, format, and distribute the MD Student News newsletter.
+**Access Requirements:**
+- CAS-authenticated access to the **IN-MED-MSE** business unit.  
+- Access must be requested through the IU internal request system.
 
-Access Requirements:
+**Compliance Requirements:**
+- All users must complete the mandatory Salesforce training before using the platform.  
+- Users must maintain active membership in the Salesforce Community of Practice for updates and support.
 
-CAS-authenticated access to the IN-MED-MSE business unit.
-
-Access must be requested via the IU internal request process.
-
-Compliance Requirement:
-
-All users must complete mandatory Salesforce training prior to system use.
-
-Users must maintain active membership in the Salesforce Community of Practice for updates and troubleshooting support.
+---
 
 ### 3.1.3 Smartsheet – MD Student News Editorial Calendar
+**Purpose:** Planning tool for managing and scheduling newsletter submissions.
 
-Purpose: Serves as the planning tool for managing and scheduling newsletter submissions.
+**Access Requirements:**
+- Access provided by **Joel Smith**.
 
-Access Provider: Joel Smith
+**Compliance Requirements:**
+- Calendar must be updated weekly.  
+- Stakeholders must receive the updated version by **Thursday afternoon**.
 
-Compliance Requirement:
-
-Users must keep the calendar updated weekly and share with stakeholders by Thursday afternoon.
+---
 
 ### 3.1.4 Smartsheet – Submission Forms
+**Purpose:** Collects and routes newsletter content and event submissions to the MD Student News inbox.
 
-Purpose: Houses the forms used for newsletter content and event submissions, both of which feed directly into the MD Student News inbox.
+**Access Requirements:**
+- **Newsletter Content Submission Form** – access provided by **Joel Smith**  
+- **Event Submission Form** – access provided by **Joel Smith**
 
-Types:
+**Compliance Requirements:**
+- Forms must remain accessible and functional for all stakeholders.
 
-Newsletter Content Submission Form
+---
 
-Event Submission Form
+### 3.1.5 Microsoft Teams – MD Student News Environment
+**Purpose:** Collaboration platform for communication, document sharing, and coordination with stakeholders.
 
-Access Provider: Joel Smith
+**Access Requirements:**
+- Access provided by **Nick McLain** or **Joel Smith**.
 
-Compliance Requirement: Ensure forms remain accessible and functioning properly for stakeholders.
+**Compliance Requirements:**
+- All content shared must comply with IU data governance and communication standards.
 
-### 3.1.5 Teams Environment – MD Student News
-
-Purpose: Collaboration platform for team communication, file sharing, and coordination with stakeholders.
-
-Access Providers: Nick McLain or Joel Smith
-
-Compliance Requirement:
-
-Conversations and shared materials within Teams must follow IU data governance and communication standards.
+---
 
 ### 3.1.6 LiveWhale Events Calendar
+**Purpose:** Repository for student events across all campuses and online programs.
 
-Purpose: Repository for student events across all campuses and online programs.
+**Access Requirements:**
+- Must have publishing and regular access for all campus and online calendars.  
+- Access provided by **Lynn Boak**.
 
-Access Requirements:
+**Compliance Requirements:**
+- Only events sponsored by officially recognized IUSM student groups or offices may be published.
 
-Must have publishing and regular access for all campus and online calendars.
+---
 
-Access Provider: Lynn Boak
+## 3.2 Required Training
 
-Compliance Requirement:
+**Salesforce Marketing Cloud Training (Two-Part Series):**  
+<https://salesforce.studios.iu.edu/training/index.html>
 
-Only events sponsored by officially recognized IUSM student groups or offices may be published.
+**Salesforce Community of Practice:**  
+<https://salesforce.studios.iu.edu/support-community/index.html>
 
-### 3.2 Training Requirements
+**Compliance Requirements:**
+- All system users must complete Salesforce training before performing newsletter-related tasks.  
+- Participation in the Community of Practice is required for ongoing updates, support, and best practices.
 
-All personnel accessing Salesforce Marketing Cloud must complete the required two-part training prior to using the system:
-Training Link: https://salesforce.studios.iu.edu/training/index.html
+---
 
-Personnel supporting the newsletter process must also join the Salesforce Community of Practice for ongoing guidance and operational updates:
-Community Link: https://salesforce.studios.iu.edu/support-community/index.html
+## 3.3 Style and Formatting Standards
 
-### 3.3 Style and Formatting Compliance
 ### 3.3.1 Images
+- File naming convention: **Year-Month-Date_Keywords_HeightxWidth**  
+  - Example: `2019-03-11_Well-Being Index_500x250`  
+- Follow sizing instructions included in the Salesforce style block.
 
-File Naming Convention: Year-Month-Date_Keywords_HeightxWidth
-Example: 2019-03-11_Well-Being Index_500x250
-
-Image sizing must follow the requirements specified in the style block within Salesforce.
-
-###3.3.2 Hyperlinks
-
-Text hyperlinks: Underlined, blue (#006298)
-
-Call-to-action hyperlinks: Blue (#006298), no underline
+### 3.3.2 Hyperlinks
+- **Text hyperlinks:** Underlined, blue (`#006298`)  
+- **Call-to-action hyperlinks:** Blue (`#006298`), *not underlined*
 
 ### 3.3.3 Written Submissions
+- Must use sentence case with ending punctuation.  
+- Refer to the **IUSM Style Guide (page 47 onward)** for additional standards.
 
-All submissions must be in sentence case with ending punctuation.
+---
 
-Refer to the IUSM Style Guide (starting on page 47) for additional requirements.
+## 3.4 Newsletter Output and Frequency Requirements
 
-### 3.4 Output and Frequency Compliance
+**Standard Distribution:**
+- Five newsletters distributed weekly at **5:30 PM ET** during the academic year.
 
-Five newsletters are distributed weekly at 5:30 PM ET during the academic year.
+**Audience Segments:**
+- Phase 1 Year 1  
+- Phase 1 Year 2  
+- Phase 2  
+- Phase 3
 
-Audience segments include:
+**Adjusted Schedules:**
+- **Summer (mid-May–August):** Newsletter distributed every two weeks.  
+- **Winter Hiatus:** No newsletters sent from mid-December through the first full week of January.
 
-Phase 1 Year 1
+---
 
-Phase 1 Year 2
+## 3.5 Content Placement Requirements
 
-Phase 2
+All content must be evaluated to ensure it is placed in the most appropriate platform.
 
-Phase 3
-
-Summer Schedule: Newsletters are delivered every two weeks from mid-May through August.
-
-Winter Hiatus: No newsletters sent from mid-December until the first full week of January.
-
-### 3.5 Content Placement Requirements
-
-All content must be reviewed for appropriate placement:
-
-### 3.5.1 Events Calendar
-
-Only events sponsored by officially recognized IUSM student groups or offices may be included.
-
-Non-affiliated events must not be published.
+### 3.5.1 Events Calendar (LiveWhale)
+- Only events sponsored by officially recognized IUSM student groups or offices may be listed.  
+- Non-affiliated events must not be published.
 
 ### 3.5.2 Blog Posts
-
-Used for student stories or content relevant to wider audiences (faculty, staff, prospective students).
+- Suitable for student stories or content relevant to broader audiences such as faculty, staff, or prospective students.
 
 ### 3.5.3 Web Pages (Sitecore)
+- Content related to existing Sitecore pages (e.g., curricular updates) must be updated accordingly.  
+- Long-term or evergreen content should be redirected to a Sitecore page or blog post rather than included solely in the newsletter.
 
-Content connected to existing Sitecore pages should be updated accordingly (e.g., curricular updates).
+---
 
-Submissions should be evaluated for long-term value and redirected to Sitecore or a blog post when appropriate.
+## 3.6 Revision History
+
+- **Version:** 1.0  
+- **Effective Date:** YYYY-MM-DD  
+- **Prepared by:** [Name / Role]  
+- **Approved by:** [Name / Role]
+
