@@ -41,3 +41,39 @@ Strong: "Class of 2027: Read more about upcoming Phase 2 scheduling guidelines."
 ## 2.8 Templates
 
 Templates are provided for newsletters, SharePoint posts, LiveWhale events, and Smartsheet entries.
+
+## 2.9 Mindmap
+
+```mermaid
+mindmap
+  root((Style Guide))
+    General Style
+      Use plain language
+      Keep formatting consistent
+      Use approved templates
+    Dates
+      Sept. 4 or September 4
+      No ordinal numbers ("4" not "4th")
+      Abbreviate months in full dates
+      Omit year if current year
+    Times
+      9 am ET (not 9:00 am ET)
+      Use "Noon" instead of 12 pm
+    Headlines
+      Use sentence case
+      Include phase when relevant
+      Avoid title case except for event names
+    Call-to-Action Guidelines
+      Weak example: "Phase 2 scheduling guidelines."
+      Strong example: "Class of 2027: Read more about upcoming Phase 2 scheduling guidelines."
+    Titles & Credentials
+      First reference: "Nick McLain, MD, PhD"
+      Later reference: "McLain"
+      Titles before name = Capitalized
+      Titles after name = lowercase
+    Templates
+      Newsletters
+      SharePoint posts
+      LiveWhale events
+      Smartsheet entries
+```
