@@ -1,7 +1,5 @@
 ## 3.1 Required Systems and Platforms
 
-Each system below lists **Purpose**, **Access Requirements**, and **Compliance Requirements** to ensure consistent usage and adherence to institutional standards.
-
 ### 3.1.1 MD Student News Email Inbox
 
 **Access Requirements:**
@@ -20,10 +18,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 **Access Requirements:**
 - Access provided by **Joel Smith**.
 
-**Compliance Requirements:**
-- Calendar must be updated weekly.  
-- Stakeholders must receive the updated version by **Thursday afternoon**.
-
 ### 3.1.4 Smartsheet – Submission Forms
 
 **Access Requirements:**
@@ -36,7 +30,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Access provided by **Nick McLain** or **Joel Smith**.
 
 ### 3.1.6 LiveWhale Events Calendar
-**Purpose:** Repository for student events across all campuses and online programs.
 
 **Access Requirements:**
 - Must have publishing and regular access for all campus and online calendars.  
