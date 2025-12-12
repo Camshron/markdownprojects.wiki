@@ -11,7 +11,7 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 **Access Requirements:**
 - **Email:** `mdsnews@iu.edu`  
 - **Username:** `mdsnews`  
-- **Password:** `Goodbye4everlistservs!`
+- **Password:** See Joel Smith for Password.
 
 **Compliance Requirements:**
 - Inbox must be monitored daily to ensure timely processing of submissions.
