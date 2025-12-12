@@ -53,22 +53,22 @@ mindmap
       Use approved templates
     Dates
       Sept. 4 or September 4
-      No ordinal numbers ("4" not "4th")
+      No ordinal numbers — 4 not 4th
       Abbreviate months in full dates
       Omit year if current year
     Times
-      9 am ET (not 9:00 am ET)
-      Use "Noon" instead of 12 pm
+      9 am ET not 9:00 am ET
+      Use Noon instead of 12 pm
     Headlines
       Use sentence case
       Include phase when relevant
-      Avoid title case except for event names
+      Avoid title case except event names
     Call-to-Action Guidelines
-      Weak example: "Phase 2 scheduling guidelines."
-      Strong example: "Class of 2027: Read more about upcoming Phase 2 scheduling guidelines."
+      Weak example — Phase 2 scheduling guidelines
+      Strong example — Class of 2027: Read more about upcoming Phase 2 scheduling guidelines
     Titles & Credentials
-      First reference: "Nick McLain, MD, PhD"
-      Later reference: "McLain"
+      First reference — Nick McLain, MD, PhD
+      Later — McLain
       Titles before name = Capitalized
       Titles after name = lowercase
     Templates
@@ -76,4 +76,5 @@ mindmap
       SharePoint posts
       LiveWhale events
       Smartsheet entries
+
 ```
