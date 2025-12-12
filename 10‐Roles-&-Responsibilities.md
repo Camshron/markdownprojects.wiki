@@ -1,12 +1,4 @@
-## 10.1 Purpose
-
-Defines operational roles for MD Student News communications.
-
-## 10.2 Scope
-
-Applies to Communications Specialists, Curriculum Data Coordinators, Multimedia staff, and Stakeholders.
-
-## 10.3 Communications Specialist
+## 10.1 Communications Specialist
 
 - Co-owns documentation  
 - Reviews/approves content  
@@ -15,7 +7,7 @@ Applies to Communications Specialists, Curriculum Data Coordinators, Multimedia 
 - Coordinates with Strategic Communications  
 - Oversees schedule and staff training  
 
-## 10.4 Curriculum Data Coordinator / Communications Backup
+## 10.2 Curriculum Data Coordinator / Communications Backup
 
 - Co-owns documentation
 - Maintains Editorial Calendar  
@@ -26,12 +18,12 @@ Applies to Communications Specialists, Curriculum Data Coordinators, Multimedia 
 - Sends stakeholder budget  
 - Acts as backup publisher  
 
-## 10.5 Multimedia Specialist
+## 10.3 Multimedia Specialist
 
 - Provides images and visual content  
 - Ensures media accessibility and brand alignment  
 
-## 10.6 Stakeholders
+## 10.4 Stakeholders
 
 - Submit content on time  
 - Provide accurate info  
@@ -39,13 +31,13 @@ Applies to Communications Specialists, Curriculum Data Coordinators, Multimedia 
 - Notify team of corrections  
 - Respond promptly when clarification needed  
 
-## 10.7 Collaboration Expectations
+## 10.5 Collaboration Expectations
 
 - Clear communication  
 - Cross-training  
 - Escalation of issues  
 - Support high-quality student communications  
 
-## 10.8 Outcome
+## 10.6 Outcome
 
 Defines accountability and ensures consistent operations.
