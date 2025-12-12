@@ -36,7 +36,7 @@ Communications staff, curriculum data coordinators, multimedia specialists, and 
 - LiveWhale
 - Publication lists and data extensions
 
-**Required Inputs & Materials
+**Required Inputs & Materials**
 - Approved submission text
 - Clean, unformatted content
 - Event details (date, time, location, description, contact)
