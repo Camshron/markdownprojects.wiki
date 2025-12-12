@@ -33,7 +33,7 @@ Create a folder for each edition:
 3. Copy the submission into the future week's folder.  
 4. Maintain original in current week folder.
 
-## 6.7 Managing Auto-Responses
+## 6.7 Checking for Corrections or Changes
 
 - Review for corrected times, locations, or updates.  
 - Update Smartsheet and Outlook folders as needed.  
@@ -45,9 +45,44 @@ Ensure:
 
 - All submissions sorted  
 - Repeat items scheduled  
-- Auto-responses processed  
+- Corrections processed  
 - No orphaned emails  
 
 ## 6.9 Outcome
 
 A clear, organized inbox ensuring accurate newsletter preparation.
+
+## 6.10 Workflow
+
+```mermaid
+flowchart TD
+  Start([Start])
+  A[Open MDS News inbox]
+  B[Create weekly folder]
+  C[Move applicable submissions into folder]
+  D[Verify each entry exists in Smartsheet]
+  E{Repeat submission?}
+  E_yes[Identify repeat date in email]
+  E_add[Add repeat entry in Smartsheet]
+  E_copy[Copy submission into future week's folder]
+  E_keep[Maintain original in current week folder]
+  F[Check for Corrections or Changes]
+  F_review[Review for corrected times, locations, or updates]
+  F_update[Update Smartsheet and Outlook folders as needed]
+  F_decide{Significant content change?}
+  F_notify[Notify Communications Specialist]
+  G[Pre-newsletter inbox review: ensure all submissions sorted, repeat items scheduled, auto-responses processed, no orphaned emails]
+  H[Outcome: Clear, organized inbox for accurate newsletter preparation]
+  End([End])
+
+  Start --> A --> B --> C --> D --> E
+  E -->|Yes| E_yes --> E_add --> E_copy --> E_keep --> D
+  E -->|No| F
+  D --> F
+  F --> F_review --> F_update --> F_decide
+  F_decide -->|Yes| F_notify --> G
+  F_decide -->|No| G
+  G --> H --> End
+
+
+```
