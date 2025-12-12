@@ -3,7 +3,7 @@
 - [1 - Introduction](https://github.com/Camshron/markdownprojects/wiki/1%E2%80%90Introduction-&-Governance-%E2%80%90-MD-Student-Operational-Guide)
 - [2 - Branding & Communications Standards](https://github.com/Camshron/markdownprojects/wiki/2%E2%80%90Branding-&-Communication-Standards-%E2%80%90-MDS-News-Operations-Guide)
 - [3 - Newsletter Publishing - Salesforce](https://github.com/Camshron/markdownprojects/wiki/3%E2%80%90Newsletter-Publishing(Salesforce-Marketing-Cloud))
-- [4 - Editorial Calendar Management (Smartsheet)](https://github.com/Camshron/markdownprojects/wiki/5%E2%80%90Editorial-Calendar-Management-(Smartsheet))
+- [4 - Editorial Calendar Management (Smartsheet)](https://github.com/Camshron/markdownprojects/wiki/4%E2%80%90Editorial-Calendar-Management-(Smartsheet))
 - [5 - Content Intake & Email Workflow (Outlook)](https://github.com/Camshron/markdownprojects/wiki/6%E2%80%90Content-Intake-&-Email-Workflow-(Outlook))
 - [6 - Web Publishing (Sharepoint)](https://github.com/Camshron/markdownprojects/wiki/7%E2%80%90Web-Publishing-(SharePoint))
 - [7 - Supplemental Web Publishing (Sitecore)](https://github.com/Camshron/markdownprojects/wiki/8%E2%80%90Supplemental-Web-Publishing-(Sitecore))
