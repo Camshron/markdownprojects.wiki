@@ -16,8 +16,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 **Compliance Requirements:**
 - Inbox must be monitored daily to ensure timely processing of submissions.
 
----
-
 ### 3.1.2 Salesforce Marketing Cloud
 **Purpose:** Used to build, format, and distribute the MD Student News newsletter.
 
@@ -29,8 +27,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - All users must complete the mandatory Salesforce training before using the platform.  
 - Users must maintain active membership in the Salesforce Community of Practice for updates and support.
 
----
-
 ### 3.1.3 Smartsheet – MD Student News Editorial Calendar
 **Purpose:** Planning tool for managing and scheduling newsletter submissions.
 
@@ -40,8 +36,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 **Compliance Requirements:**
 - Calendar must be updated weekly.  
 - Stakeholders must receive the updated version by **Thursday afternoon**.
-
----
 
 ### 3.1.4 Smartsheet – Submission Forms
 **Purpose:** Collects and routes newsletter content and event submissions to the MD Student News inbox.
@@ -53,8 +47,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 **Compliance Requirements:**
 - Forms must remain accessible and functional for all stakeholders.
 
----
-
 ### 3.1.5 Microsoft Teams – MD Student News Environment
 **Purpose:** Collaboration platform for communication, document sharing, and coordination with stakeholders.
 
@@ -63,8 +55,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 
 **Compliance Requirements:**
 - All content shared must comply with IU data governance and communication standards.
-
----
 
 ### 3.1.6 LiveWhale Events Calendar
 **Purpose:** Repository for student events across all campuses and online programs.
@@ -75,8 +65,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 
 **Compliance Requirements:**
 - Only events sponsored by officially recognized IUSM student groups or offices may be published.
-
----
 
 ## 3.2 Required Training
 
@@ -89,8 +77,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 **Compliance Requirements:**
 - All system users must complete Salesforce training before performing newsletter-related tasks.  
 - Participation in the Community of Practice is required for ongoing updates, support, and best practices.
-
----
 
 ## 3.3 Style and Formatting Standards
 
@@ -107,8 +93,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - Must use sentence case with ending punctuation.  
 - Refer to the **IUSM Style Guide (page 47 onward)** for additional standards.
 
----
-
 ## 3.4 Newsletter Output and Frequency Requirements
 
 **Standard Distribution:**
@@ -124,8 +108,6 @@ Each system below lists **Purpose**, **Access Requirements**, and **Compliance R
 - **Summer (mid-May–August):** Newsletter distributed every two weeks.  
 - **Winter Hiatus:** No newsletters sent from mid-December through the first full week of January.
 
----
-
 ## 3.5 Content Placement Requirements
 
 All content must be evaluated to ensure it is placed in the most appropriate platform.
@@ -140,8 +122,6 @@ All content must be evaluated to ensure it is placed in the most appropriate pla
 ### 3.5.3 Web Pages (Sitecore)
 - Content related to existing Sitecore pages (e.g., curricular updates) must be updated accordingly.  
 - Long-term or evergreen content should be redirected to a Sitecore page or blog post rather than included solely in the newsletter.
-
----
 
 ## 3.6 Revision History
 
