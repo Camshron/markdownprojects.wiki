@@ -76,36 +76,45 @@ Ensures clear planning, accurate publication, and stakeholder communication.
   
   flowchart TD
   Start([Start])
+  Enter[Enter new item]
+  Title[Add title]
+  Type[Select submission type]
+  Phase[Assign phase]
+  Campus[Select campus]
+  Contact[Add contact]
+  PubDate[Set publication date]
 
-  A[Enter new item]
-  A1[Add title]
-  A2[Select submission type]
-  A3[Assign phase]
-  A4[Select campus]
-  A5[Add contact]
-  A6[Set publication date]
+  LinkSharePoint[Link SharePoint article]
+  RC[Right click cell]
+  Hyperlink[Select Hyperlink]
+  Paste[Paste URL]
 
-  B[Link SharePoint article]
-  B1[Right-click cell]
-  B2[Select Hyperlink]
-  B3[Paste URL]
+  RepeatDecision{Repeat submission?}
+  AddRepeat[Add repeat date]
+  CopyFuture[Copy submission into future Outlook folder]
+  CreateCal[Create future calendar entry]
 
-  C{Repeat submission?}
-  C1[Add repeat date]
-  C2[Copy submission into future Outlook folder]
-  C3[Create future calendar entry]
+  EventTracking[Event tracking]
+  UseDate[Use Date and Event Date fields appropriately]
 
-  D[Event tracking]
-  D1[Use Date and Event Date fields appropriately]
+  StatusUpdate[Update status text]
+  Statuses[Statuses - Pending Entry, On Events, On SharePoint, On Sitecore, On Hold]
 
-  E[Update status text]
-  E_list[Statuses: Pending Entry, On Events, On SharePoint, On Sitecore, On Hold]
+  ShareBudget[Share editorial budget]
+  SB1[Open report and click paper symbol]
+  SB2[Switch Read Only Full to ON and set access to Anyone with link]
+  SB3[Copy shareable link]
+  SB4[Post in Teams with dates and link]
 
-  F[Share editorial budget]
-  F1[Switch link access to Anyone with link]
-  F2[Copy shareable link]
-  F3[Post in Teams with dates and link]
+  Outcome[Outcome - clear planning, accurate publication, stakeholder communication]
+  End([End])
 
-  Outcome[Outcome:]()
+  Start --> Enter --> Title --> Type --> Phase --> Campus --> Contact --> PubDate --> LinkSharePoint
+  LinkSharePoint --> RC --> Hyperlink --> Paste --> RepeatDecision
+  RepeatDecision -->|Yes| AddRepeat --> CopyFuture --> CreateCal --> EventTracking
+  RepeatDecision -->|No| EventTracking
+  EventTracking --> UseDate --> StatusUpdate --> Statuses --> ShareBudget
+  ShareBudget --> SB1 --> SB2 --> SB3 --> SB4 --> Outcome --> End
+
 
 ```
