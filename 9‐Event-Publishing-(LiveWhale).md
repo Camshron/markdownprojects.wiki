@@ -50,6 +50,7 @@ Event is published, consistent, and ready for newsletter inclusion.
 
 ## 9.8 Workflow
 
+```mermaid
 flowchart TD
   Start([Start])
   A[Open LiveWhale and create event]
@@ -68,3 +69,5 @@ flowchart TD
   Start --> A --> B --> C --> D --> E --> F --> F_checks --> G
   G -->|Yes| G_yes --> H --> End
   G -->|No| G_no --> D
+
+```
