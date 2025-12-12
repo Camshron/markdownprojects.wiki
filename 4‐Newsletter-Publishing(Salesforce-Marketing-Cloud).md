@@ -95,3 +95,49 @@ Checklist includes:
 ## 4.12 Outcome
 
 Ensures MD Student News is accurate, segmented correctly, and delivered on schedule.
+
+## 4.13 Workflow
+
+```mermaid
+
+flowchart TD
+  Start([Start])
+  A[Open newsletter draft]
+  B[Insert content from editorial calendar]
+  C[Ensure formatting consistency]
+  D[Save changes frequently]
+  E[Create required versions: Stakeholders, Phase-specific, LOA, Transactional template for students]
+  E1{Which version to prepare?}
+  V1[Stakeholders version]
+  V1_steps[Use Commercial template, Insert all content, Schedule Monday at 5:30 PM ET, Data Extensions: Publication List, MD Student News Stakeholders]
+  V2[Phase-specific version]
+  V2_steps[Start from stakeholder version, Remove unrelated items, Apply Transactional template, Select correct Data Extension path, Schedule at 5:30 PM ET]
+  V2_path[Data Extension path example: IN-MED > MD Student News Events > AY 2025-2026 > P1Y1 P1Y2 P2 P3 LOAs]
+  V3[LOA version]
+  V3_steps[Create from stakeholder version, Include LOA items, Apply appropriate template and data extension]
+  V4[Transactional/Student communications]
+  V4_steps[Use Transactional template, Ensure student transactional template applied]
+  W[Weekly Events Newsletter setup]
+  W_steps[Sent Tuesdays at 3:00 PM ET, Uses Commercial template, Publication List: Student Events]
+  Q[Pre-delivery review checklist]
+  Q_checks[Confirm correct template, Confirm correct publication list, Verify working links, No missing content, Dates correct, Spelling and grammar clean]
+  G{Pre-delivery checks pass?}
+  G_yes[Proceed to publish and send]
+  G_no[Fix issues and repeat pre-delivery review]
+  Outcome[Outcome: MD Student News is accurate, segmented correctly, and delivered on schedule]
+  End([End])
+
+  Start --> A --> B --> C --> D --> E --> E1
+  E1 -->|Stakeholders| V1 --> V1_steps --> Q
+  E1 -->|Phase-specific| V2 --> V2_steps --> V2_path --> Q
+  E1 -->|LOA| V3 --> V3_steps --> Q
+  E1 -->|Transactional| V4 --> V4_steps --> Q
+  D --> W --> W_steps --> Q
+  Q --> Q_checks --> G
+  G -->|Yes| G_yes --> Outcome --> End
+  G -->|No| G_no --> D
+
+
+
+
+```
