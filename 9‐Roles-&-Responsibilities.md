@@ -7,7 +7,7 @@
 - Coordinates with Strategic Communications  
 - Oversees schedule and staff training  
 
-## 9.2 Curriculum Data Coordinator / Communications Backup
+## 9.2 Curriculum Data Coordinator / Communications Assistant
 
 - Co-owns documentation
 - Maintains Editorial Calendar  
