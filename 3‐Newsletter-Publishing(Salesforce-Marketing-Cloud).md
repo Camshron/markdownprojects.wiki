@@ -4,7 +4,7 @@
 - Access to publication lists and data extensions  
 - Access to Smartsheet and Outlook  
 
-## 3.2 Where Newsletters are Stored
+## 3.2 Where Newsletters are Stored in Saleforce
 
 ```
 Email Studio
