@@ -8,6 +8,7 @@
 | Transactional Template | Required for student emails |
 | LOA | Leave of Absence student |
 | LiveWhale | Event publishing platform |
+|SharePoint | Current CMS|
 | Sitecore | Legacy CMS |
 | Phase | Student cohort grouping |
 
