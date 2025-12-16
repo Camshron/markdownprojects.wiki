@@ -39,7 +39,7 @@
 ## 6.6 Workflow
 
 ```mermaid
-flowchart TD
+flowchart LR
   %% Section 6.1
   subgraph S1["6.1 Creating a News Post"]
     S1A["Log into SharePoint"]
