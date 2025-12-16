@@ -80,8 +80,10 @@ ST([Start])-->S1A
     S5A["Copy article URL"]
     S5B["Right-click Title/Link cell"]
     S5C["Select Hyperlink"]
-    S5D["Paste URL"] --> EN([End])
+    S5D["Paste URL"] 
   end
+
+    S5D --> En([End])
 
   %% Flow connections
   S1A --> S1B --> S1C --> S1D --> S2A
