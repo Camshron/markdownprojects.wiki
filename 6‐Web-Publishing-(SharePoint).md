@@ -35,3 +35,56 @@
 2. Right-click the Title/Link cell. 
 3. Hyperlink 
 4. Paste URL.
+
+## 6.6 Workflow
+
+```mermaid
+flowchart TD
+  %% Section 6.1
+  subgraph S1["6.1 Creating a News Post"]
+    S1A["Log into SharePoint"]
+    S1B["Select + New → News Post"]
+    S1C["Choose Blank template"]
+    S1D["Select Create Post"]
+  end
+
+  %% Section 6.2
+  subgraph S2["6.2 Entering Content"]
+    S2A["Add clear title\n(no punctuation like : ; –)"]
+    S2B["Set author to\nmdsnews@iu.edu"]
+    S2C["Paste content\n(format-minimized)"]
+    S2D["Disable comments"]
+  end
+
+  %% Section 6.3
+  subgraph S3["6.3 Metadata / Scheduling"]
+    S3A["Open Page details"]
+    S3B["Set schedule for\n3:00 PM on release day"]
+    S3C["Select relevant\nclass years"]
+    S3D["Save"]
+  end
+
+  %% Section 6.4
+  subgraph S4["6.4 Final Review"]
+    S4A["Check title & author"]
+    S4B["Verify content accuracy"]
+    S4C["Test all links"]
+    S4D["Ensure comments are off"]
+    S4E["Confirm scheduling is correct"]
+  end
+
+  %% Section 6.5
+  subgraph S5["6.5 Linking to Smartsheet"]
+    S5A["Copy article URL"]
+    S5B["Right-click Title/Link cell"]
+    S5C["Select Hyperlink"]
+    S5D["Paste URL"]
+  end
+
+  %% Flow connections
+  S1A --> S1B --> S1C --> S1D --> S2A
+  S2A --> S2B --> S2C --> S2D --> S3A
+  S3A --> S3B --> S3C --> S3D --> S4A
+  S4A --> S4B --> S4C --> S4D --> S4E --> S5A
+  S5A --> S5B --> S5C --> S5D
+```
