@@ -35,15 +35,15 @@ IU-SOM → Home → Blog → md-student-news → 2025 → Blog Article
 
 ```mermaid
 flowchart TD
+    A[Start: Creating a Blog Article] --> B[Open appropriate year folder]
+    B --> C[Select Blog Article]
+    C --> D[Enter title - no punctuation]
+    D --> E[Add a one-sentence teaser]
+    E --> F[Paste cleaned content]
+    F --> G[Include metadata]
+    G --> H[Save]
+    H --> I[Submit for review if required]
+    I --> J[Publish after approval]
+    J --> K[End]
 
-A[Start: Creating a Blog Article] --> B[Open appropriate year folder]
-B --> C[Select 'Blog Article']
-C --> D[Enter title (no punctuation)]
-D --> E[Add a one-sentence teaser]
-E --> F[Paste cleaned content]
-F --> G[Include metadata]
-G --> H[Save]
-H --> I[Submit for review (if required)]
-I --> J[Publish after approval]
-J --> K[End]
 ```
