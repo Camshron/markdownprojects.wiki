@@ -34,6 +34,8 @@ IU-SOM → Home → Blog → md-student-news → 2025 → Blog Article
 # Workflow
 
 ```mermaid
+flowchart TD
+
 A[Start: Creating a Blog Article] --> B[Open appropriate year folder]
 B --> C[Select 'Blog Article']
 C --> D[Enter title (no punctuation)]
