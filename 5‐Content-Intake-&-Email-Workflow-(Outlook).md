@@ -1,37 +1,37 @@
-## 6.1 Prerequisites
+## 5.1 Prerequisites
 
 - Access to the shared inbox  
 - Knowledge of weekly schedule  
 - Access to Smartsheet  
 
-## 6.2 Folder Structure
+## 5.2 Folder Structure
 
 Create a folder for each edition:
 
 >[!Note]
 > **Example:** 2025-07-22 Edition
 
-## 6.3 Organizing Submissions
+## 5.3 Organizing Submissions
 
 1. Open MDS News inbox.  
 2. Create the weekly folder.  
 3. Move all applicable submissions into the folder.  
 4. Verify each entry exists in Smartsheet.
 
-## 6.4 Handling Repeat Submissions
+## 5.4 Handling Repeat Submissions
 
 1. Identify repeat date in email.  
 2. Add repeat entry in Smartsheet.  
 3. Copy the submission into the future week's folder.  
 4. Maintain original in current week folder.
 
-## 6.5 Checking for Corrections or Changes
+## 5.5 Checking for Corrections or Changes
 
 - Review for corrected times, locations, or updates.  
 - Update Smartsheet and Outlook folders as needed.  
 - Notify Communications Specialist if content changes significantly.
 
-## 6.6 Pre-Newsletter Inbox Review
+## 5.6 Pre-Newsletter Inbox Review
 
 Ensure:
 
@@ -40,11 +40,11 @@ Ensure:
 - Corrections processed  
 - No orphaned emails  
 
-## 6.7 Outcome
+## 5.7 Outcome
 
 A clear, organized inbox ensuring accurate newsletter preparation.
 
-## 6.8 Workflow
+## 5.8 Workflow
 
 ```mermaid
 flowchart TD
