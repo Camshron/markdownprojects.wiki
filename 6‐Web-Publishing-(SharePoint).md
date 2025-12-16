@@ -40,6 +40,8 @@
 
 ```mermaid
 flowchart TD
+ST([Start])-->S1A
+
   %% Section 6.1
   subgraph S1["6.1 Creating a News Post"]
     S1A["Log into SharePoint"]
@@ -78,7 +80,7 @@ flowchart TD
     S5A["Copy article URL"]
     S5B["Right-click Title/Link cell"]
     S5C["Select Hyperlink"]
-    S5D["Paste URL"]
+    S5D["Paste URL"] --> EN([End])
   end
 
   %% Flow connections
@@ -86,5 +88,8 @@ flowchart TD
   S2A --> S2B --> S2C --> S2D --> S3A
   S3A --> S3B --> S3C --> S3D --> S4A
   S4A --> S4B --> S4C --> S4D --> S4E --> S5A
-  S5A --> S5B --> S5C --> S5D
+  S5A --> S5B --> S5C --> S5D 
+  
+
+
 ```
