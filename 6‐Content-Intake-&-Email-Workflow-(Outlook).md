@@ -63,7 +63,12 @@ flowchart TD
   F_update[Update Smartsheet and Outlook folders as needed]
   F_decide{Significant content change?}
   F_notify[Notify Communications Specialist]
-  G[Pre-newsletter inbox review: ensure all submissions sorted, repeat items scheduled, auto-responses processed, no orphaned emails]
+
+  G1[Confirm all submissions are sorted into correct folders]
+  G2[Ensure repeat items are scheduled appropriately]
+  G3[Process auto-responses]
+  G4[Check for stray or orphaned emails]
+
   H[Outcome: Clear, organized inbox for accurate newsletter preparation]
   End([End])
 
@@ -72,9 +77,8 @@ flowchart TD
   E -->|No| F
   D --> F
   F --> F_review --> F_update --> F_decide
-  F_decide -->|Yes| F_notify --> G
-  F_decide -->|No| G
-  G --> H --> End
-
+  F_decide -->|Yes| F_notify --> G1
+  F_decide -->|No| G1
+  G1 --> G2 --> G3 --> G4 --> H --> End
 
 ```
