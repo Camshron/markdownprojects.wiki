@@ -15,9 +15,9 @@
 ## 6.3 Metadata / Scheduling
 
 1. Open **Page details**  
-2. Set schedule for **3:00 PM** on release day  
-3. Select relevant class years  
-4. Save
+2. Select relevant class years  
+4. Save & Close
+5. Copy URL and add to Editorial Calendar.
 
 ## 6.4 Final Review
 
