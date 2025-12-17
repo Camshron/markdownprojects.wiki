@@ -63,9 +63,9 @@ ST([Start])-->S1A
   %% Section 6.3
   subgraph S3["6.3 Metadata / Scheduling"]
     S3A["Open Page details"]
-    S3B["Set schedule for 3:00 PM on release day"]
-    S3C["Select relevant class years"]
-    S3D["Save"]
+    S3B["Select relevant class years"]
+    S3C["Save & Close"]
+    S3D["Copy URL and add to Editorial Calendar"]
   end
 
   %% Section 6.4
