@@ -24,11 +24,11 @@
 
 Verify:
 
-- Correct times and dates  
-- Accurate locations or links  
-- Proper audience  
-- Clean grammar  
-- Working URLs  
+- [ ] Correct times and dates  
+- [ ] Accurate locations or links  
+- [ ] Proper audience  
+- [ ] Clean grammar  
+- [ ] Working URLs  
 
 ## 8.4 Workflow
 
