@@ -14,10 +14,10 @@ Email Studio
 
 ## 3.3 Editing Newsletter Draft
 
-1. Open newsletter draft.
-2. Insert content from editorial calendar.
-3. Ensure formatting consistency.
-4. Save changes frequently.
+1. **Open** newsletter draft.
+2. **Insert** content from editorial calendar.
+3. **Ensure** formatting consistency.
+4. **Save** changes frequently.
 
 ## 3.4 Required Versions
 
@@ -38,9 +38,9 @@ MD Student News Stakeholders
 
 ### Procedure
 
-- Use Commercial template  
-- Insert all content  
-- Schedule for Monday at 5:30 PM ET  
+- **Use** Commercial template  
+- **Insert** all content  
+- **Schedule** for Monday at 5:30 PM ET  
 
 ## 3.6 Phase-Specific Versions
 
@@ -61,17 +61,17 @@ MD Student News Stakeholders
 
 ### Procedure
 
-- Start from stakeholder version  
-- Remove unrelated items  
-- Apply Transactional template  
-- Select correct Data Extension  
-- Schedule at 5:30 PM ET  
+1. **Open** stakeholder version  
+2. **Remove** unrelated items  
+3. **Apply** Transactional template  
+4. **Select** correct Data Extension  
+5. **Schedule** at 5:30 PM ET  
 
 ## 3.7 Weekly Events Newsletter
 
-- Sent Tuesdays at 3:00 PM ET  
-- Uses Commercial template  
-- Publication List: Student Events  
+1. **Send** Tuesdays at 3:00 PM ET  
+2. **Use** Commercial template  
+3. **Publication List: Student Events  
 
 ## 3.8 Pre-Delivery Review
 
