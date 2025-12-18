@@ -8,10 +8,10 @@
 
 ## 6.2 Entering Content
 
-- **Add** a clear title; no punctuation like : ; –  
-- **Set** author to mdsnews@iu.edu  
-- **Paste** content (format-minimized)  
-- **Disable** comments  
+1. **Add** a clear title; no punctuation like : ; –  
+2. **Set** author to mdsnews@iu.edu  
+3. **Paste** content (format-minimized)  
+4. **Disable** comments  
 
 ## 6.3 Metadata / Scheduling
 
