@@ -11,11 +11,11 @@ IU-SOM → Home → Blog → md-student-news → 2025 → Blog Article
 
 ## 7.3 Creating a Blog Article
 
-1. Open appropriate year folder.  
-2. Select **Blog Article**.  
-3. Enter title (no punctuation).  
-4. Add a one-sentence teaser.  
-5. Paste cleaned content.  
+1. **Open** appropriate year folder.  
+2. **Select** Blog Article.  
+3. **Enter** title (no punctuation).  
+4. **Add** a one-sentence teaser.  
+5. **Paste** cleaned content.  
 
 ## 7.4 Metadata
 
@@ -27,9 +27,9 @@ IU-SOM → Home → Blog → md-student-news → 2025 → Blog Article
 
 ## 7.5 Approval & Publishing
 
-1. Save.  
-2. Submit for review (if required).  
-3. Publish after approval.
+1. **Save**.  
+2. **Submit** for review (if required).  
+3. **Publish** after approval.
 
 # Workflow
 
