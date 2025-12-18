@@ -17,24 +17,24 @@
 
 ## 4.3 Entering New Items
 
-1. Add title.  
-2. Select submission type.  
-3. Assign phase.  
-4. Select campus.  
-5. Add contact.  
-6. Set publication date.
+1. **Add** title.  
+2. **Select** submission type.  
+3. **Assign** phase.  
+4. **Select** campus.  
+5. **Add** contact.  
+6. **Set** publication date.
 
 ## 4.4 Linking SharePoint Articles
 
-1. Right-click cell.
-2. Select Hyperlink.
-3. Paste URL.
+1. **Right-click** cell.
+2. **Select** hyperlink.
+3. **Paste** URL.
 
 ## 4.5 Repeat Submissions
 
-1. Add repeat date  
-2. Copy submission into future Outlook folder  
-3. Create future calendar entry  
+1. **Add** repeat date  
+2. **Copy** submission into future Outlook folder  
+3. **Create** future calendar entry  
 
 ## 4.6 Event Tracking
 
@@ -55,11 +55,11 @@ See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownproje
 > [!Note] 
 > **Example:** December 2025 Report
 
-2. Click the paper symbol on the right that shows an arrow pointing up.
-3. Switch Read Only-Full to: ON
-4. Set access to “Anyone with link”.  
-5. Copy the "Anyone can view this report online at:" link.
-6. Post in Teams with dates and link.
+1. **Click** the paper symbol on the right that shows an arrow pointing up.
+2. **Switch** Read Only-Full to: ON
+3. **Set** access to “Anyone with link”.  
+4. ***Copy** the "Anyone can view this report online at:" link.
+5. **Post** in Teams with dates and link.
 
 ## 5.10 Workflow
 
