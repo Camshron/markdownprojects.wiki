@@ -25,20 +25,15 @@ Create a folder for each edition:
 3. **Copy** the submission into the future week's folder.  
 4. **Maintain** original in current week folder.
 
-## 5.5 Checking for Corrections or Changes
+## 5.5 Review & Process Updates
 
-- [ ] Review for corrected times, locations, or updates.  
-- [ ] Update Smartsheet and Outlook folders as needed.  
-- [ ] Notify Communications Specialist if content changes significantly.
-
-## 5.6 Pre-Newsletter Inbox Review
-
-Ensure:
-
-- [ ] All submissions sorted  
-- [ ] Repeat items scheduled  
-- [ ] Corrections processed  
-- [ ] No orphaned emails  
+- [ ] Check for corrected times, locations, or other updates
+- [ ] Update Smartsheet and Outlook folders as needed
+- [ ] Process all corrections
+- [ ] Ensure all submissions are sorted
+- [ ] Confirm repeat items are scheduled
+- [ ] Verify there are no orphaned emails
+- [ ] Notify Communications Specialist if content changes significantly
 
 ## 5.8 Workflow
 
