@@ -75,14 +75,13 @@ MD Student News Stakeholders
 
 ## 3.8 Pre-Delivery Review
 
-Checklist includes:
-
-- Correct template  
-- Correct publication list  
-- Working links  
-- No missing content  
-- Listed dates are correct
-- Correct spelling & grammar
+**Checklist includes:**
+- [ ] Correct template  
+- [ ] Correct publication list  
+- [ ] Working links  
+- [ ] No missing content  
+- [ ] Listed dates are correct
+- [ ] Correct spelling & grammar
 
 ## 3.9 Outcome
 
