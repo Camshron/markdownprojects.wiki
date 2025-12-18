@@ -22,13 +22,14 @@
 
 ## 6.4 Final Review
 
-> [!important]
-> Check:
-> - Correct title, author  
-> - Content accuracy  
-> - Links working  
-> - Comments off  
-> - Scheduling correct  
+> [!IMPORTANT]
+> **Pre-Publish Checklist**
+> - [ ] Title & author are correct
+> - [ ] Content is accurate
+> - [ ] All links work
+> - [ ] Comments are disabled
+> - [ ] Scheduling is correct
+
 
 ## 6.5 Linking to Smartsheet
 
