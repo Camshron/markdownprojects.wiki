@@ -15,7 +15,6 @@
 
 > [!Note]  
 > - You can copy and paste into this field.
-> - If the student has more than one AOC, you will see "Competency Director Two or Three Intervention Plan."
 > - If you prefer not to copy and paste into the comments field, you can add an attachment.
 > - If your intervention contains more than 4000 characters, it will be cut off.  So, add your intervention to a word document then upload it using the upload link at the bottom of the page.
 
