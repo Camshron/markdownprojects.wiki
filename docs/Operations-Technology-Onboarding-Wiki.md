@@ -56,7 +56,7 @@ Before assigning a laptop:
 1. Verify the **HTS number** with the employee (red label).  
 2. Confirm the **Service Tag (S/T)**.
 
-### 2.3**Update Lifecycle Tracking**
+### 2.3 **Update Lifecycle Tracking**
 - Enter and confirm the employee and laptop information in the internal [Lifecycle Tracking Guide](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1).  
 - This guide tracks when each employee’s laptop is due for life-cycling.
 - HTS has a [Lifecycle Dashboard](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth) but it does not alert us when a lifecycle is due.
@@ -115,9 +115,9 @@ Fill out the service request with the following values:
 1. **Click** Submit.
 
 2. **Phone Number Assignment & 911 Acknowledgement**
-- CAITS will notify you once the new phone number has been assigned.
-    - Send the assigned phone number to the employee.
-    - Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
+   - CAITS will notify you once the new phone number has been assigned.
+        - Send the assigned phone number to the employee.
+        - Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
 
 > [!Important]
 > Phone activation is **delayed until the 911 Acknowledgement form is completed**.
