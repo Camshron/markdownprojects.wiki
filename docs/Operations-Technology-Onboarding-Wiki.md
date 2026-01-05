@@ -29,7 +29,7 @@ To document the step-by-step process for setting up a new employee’s workspace
 
 ## **1. Setting Up a New Employee Workspace**
 
-### **Prepare Office Space**
+### 1.1 **Prepare Office Space**
 Ensure the following equipment is available and functional in the new employee’s workspace:
 
 - Two monitors  
@@ -38,7 +38,7 @@ Ensure the following equipment is available and functional in the new employee�
 - Web camera  
 - Speaker  
 
-### **Device Connectivity Check**
+### 1.2 **Device Connectivity Check**
 - Verify that all devices are connected and operational.  
 - Test monitors, docking station, webcam, keyboard/mouse, and audio output.
 
@@ -46,17 +46,17 @@ Ensure the following equipment is available and functional in the new employee�
 
 ## **2. Assign a Computer to the New Employee**
 
-### **Cleaning the Device**
+### 2.1 **Cleaning the Device**
 Before assigning a laptop:
 
 - Wipe the laptop with a microfiber cloth that is slightly damp (wrung out thoroughly).  
 - A Clorox wipe may be used **on the keyboard only**, not the screen.
 
-### **Confirm Equipment Information**
+### 2.2 **Confirm Equipment Information**
 1. Verify the **HTS number** with the employee (red label).  
 2. Confirm the **Service Tag (S/T)**.
 
-### **Update Lifecycle Tracking**
+### 2.3**Update Lifecycle Tracking**
 - Enter and confirm the employee and laptop information in the internal [Lifecycle Tracking Guide](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1).  
 - This guide tracks when each employee’s laptop is due for life-cycling.
 - HTS has a [Lifecycle Dashboard](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth) but it does not alert us when a lifecycle is due.
@@ -64,7 +64,7 @@ Before assigning a laptop:
 
 ## **3. Assisting New Employees with Initial Log-In**
 
-### **Connect Laptop to Eduroam**
+### 3.1 **Connect Laptop to Eduroam**
 1. Select the Wi-Fi icon (bottom right of screen).  
 2. Choose **Eduroam**.  
 3. Log in using:  
@@ -73,7 +73,7 @@ Before assigning a laptop:
 4. Return to the Windows login screen.  
 5. Log in using the employee’s **IU username (without domain)** and password.
 
-### **Verification**
+### 3.2 **Verification**
 - Ensure the employee successfully signs into their laptop.
 
 ---
@@ -89,17 +89,17 @@ Before assigning a laptop:
     - Search for and install **IU Universal Print Queue**.
     - Repeat Step 3.
 
-### If Access Still Fails
+### 4.1 If Access Still Fails
 If the employee still does not have access after setup, contact: [htshelp@iu.edu](htselp@iu.edu)
 
-## **5. Assigning a Phone Number
+## 5. Assigning a Phone Number
 
-### Access Telecom Services Request
+### 5.1 Access Telecom Services Request
 1. **Navigate** to the Telecom Services Request portal.
 2. **Click** Internal Services Requests.
 3. **Select** Internal to IU.
 
-### Initiate a Teams Call Service Request
+### 5.2 Initiate a Teams Call Service Request
 Fill out the service request with the following values:
 | **Field** | **Entry** |
 |-------|-------|
@@ -112,9 +112,9 @@ Fill out the service request with the following values:
 | **Equipment Deliver** | Only needed if requesting phone |
 | **Details** | Include building and office/cubicle number|
 
-**Click** Submit.
+1. **Click** Submit.
 
-**Phone Number Assignment & 911 Acknowledgement**
+2. **Phone Number Assignment & 911 Acknowledgement**
 - CAITS will notify you once the new phone number has been assigned.
     - Send the assigned phone number to the employee.
     - Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
