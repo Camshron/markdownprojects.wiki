@@ -1,4 +1,6 @@
-#### Workspace Preparation
+# Onboarding Workflows
+
+## Workspace Preparation
 
 ```mermaid
  flowchart TD
@@ -12,7 +14,7 @@
 
 ```
 
-#### Computer Assignment
+## Computer Assignment
 
 ```mermaid
 flowchart TD
@@ -27,7 +29,7 @@ flowchart TD
   Start --> A1 --> A2 --> A3 --> A4 --> End
 ```
 
-#### Initial Login Assistance
+## Initial Login Assistance
 ```mermaid
 flowchart TD
   Start((Start))
