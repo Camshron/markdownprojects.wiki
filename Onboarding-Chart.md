@@ -1,5 +1,3 @@
-# Onboarding Workflows
-
 ## Workspace Preparation
 
 ```mermaid
