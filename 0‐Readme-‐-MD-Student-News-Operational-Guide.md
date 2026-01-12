@@ -14,7 +14,7 @@
 Indiana University School of Medicine  
 Medical Student Education (MSE)
 
-This repository contains the complete operational documentation for **MD Student News**, the official student-facing communications workflow within the Indiana University School of Medicine’s Medical Student Education (MSE) division. The guide outlines the procedures, standards, and publishing workflows used to produce weekly newsletters, event communications, and web content across multiple platforms.
+This repository documents a structured approach to operational documentation and knowledge management, with real-world implementations. The guide outlines the procedures, standards, and publishing workflows used to produce weekly newsletters, event communications, and web content across multiple platforms.
 
 This documentation is structured to support onboarding, cross-training, and long-term continuity of communications operations.
 
