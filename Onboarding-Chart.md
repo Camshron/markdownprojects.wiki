@@ -1,79 +1,45 @@
+#### Workspace Preparation
+
 ```mermaid
  flowchart TD
-
   Start((Start))
-  End((End))
+  End((Workspace Ready))
 
-  %% subgraphs (independent branches)
-  subgraph PREP["Setting Up New Employee Workspace"]
-    direction TB
-    P1[Prepare office: monitors dock keyboard mouse webcam speaker]
-    P2[Verify device connectivity]
-    P1 --> P2
-  end
+  P1[Set up monitors, dock, keyboard, mouse, webcam, speaker]
+  P2[Verify all peripherals power on and connect]
 
-  subgraph ASSIGN["Assign a Computer"]
-    direction TB
-    A1[Wipe laptop with damp microfiber cloth]
-    A2[Assign laptop to employee]
-    A3[Confirm HTS and Service Tag]
-    A4[Update lifecycle tracking guide]
-    A1 --> A2 --> A3 --> A4
-  end
+  Start --> P1 --> P2 --> End
 
-  subgraph LOGIN["Initial Log-In Assistance"]
-    direction TB
-    L1[Connect to eduroam or wired network]
-    L2[Log into eduroam with full email and password]
-    L3[Return to login screen and sign in with username and password]
-    Vlogin{Login successful?}
-    L1 --> L2 --> L3 --> Vlogin
-    Vlogin -->|Yes| L_done[Log-in completed]
-    Vlogin -->|No| L1
-  end
+```
 
-  subgraph PRINT["Granting Printer Access"]
-    direction TB
-    PR1[Connect to IU network]
-    PR2[Open Universal Print path in File Explorer]
-    PR3[Install IU Universal Print Queue from Software Center if needed]
-    PR4[Contact htshelp@iu.edu if still failing]
-    Vprinter{Printer available?}
-    PR1 --> PR2 --> Vprinter
-    Vprinter -->|Yes| PR_done[Printer available]
-    Vprinter -->|No| PR3 --> PR2
-    Vprinter -->|Still No| PR4
-  end
+#### Computer Assignment
 
-  subgraph PHONE["Assigning a Phone Number"]
-    direction TB
-    PH1[Open Telecom Services Request]
-    PH2[Select Internal Services Requests then Internal to IU]
-    PH3[Open Teams Calls Service Request]
-    PH4[Fill Teams Calls request with required fields]
-    PH5[Submit request]
-    PH6[CAITS assigns phone number]
-    PH7[Notify employee and instruct 911 acknowledgement]
-    PH8[Phone activates after acknowledgement]
-    PH1 --> PH2 --> PH3 --> PH4 --> PH5 --> PH6 --> PH7 --> PH8
-  end
+```mermaid
+flowchart TD
+  Start((Start))
+  End((Computer Assigned))
 
-  %% Start branches to each subgraph entry (independent)
-  Start --> P1
-  Start --> A1
-  Start --> L1
-  Start --> PR1
-  Start --> PH1
+  A1[Physically clean laptop]
+  A2[Assign laptop to employee]
+  A3[Confirm HTS & Service Tag]
+  A4[Update lifecycle tracking documentation]
 
-  %% converge each branch to End (use final/completion nodes where appropriate)
-  P2 --> End
-  A4 --> End
-  L_done --> End
-  PR_done --> End
-  PH8 --> End
+  Start --> A1 --> A2 --> A3 --> A4 --> End
+```
 
-  %% Optional fallback path preserved (login repeated failures -> printer help)
-  Vlogin -- Repeated failures --> PR4
+#### Initial Login Assistance
+```mermaid
+flowchart TD
+  Start((Start))
+  End((Login Successful))
 
+  L1[Connect to eduroam or wired network]
+  L2[Authenticate to eduroam using full email and password]
+  L3[Return to login screen and sign in with username and password]
+  Vlogin{Login successful?}
 
+  Start --> L1 --> L2 --> L3 --> Vlogin
+  Vlogin -->|Yes| End
+  Vlogin -->|No| L4[Retry login steps or escalate to IT]
+  L4 --> L1
 ```
