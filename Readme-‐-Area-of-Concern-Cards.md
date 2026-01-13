@@ -10,7 +10,7 @@
 
 ![Multi-Page Documentation](https://img.shields.io/badge/Structure-Multi--Page-success)
 ![GitHub Wiki Ready](https://img.shields.io/badge/Documentation-GitHub_Wiki_Ready-blue)
-![VS Code](https://img.shields.io/badge/Editor-VS_Code-007ACC)
+![VS Code](https://img.shields.io/badge/Editor-VS_Code-purple)
 ![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black)
 
 
