@@ -6,8 +6,8 @@
 ![Smartsheet](https://img.shields.io/badge/Platform-Smartsheet-00A1E0)
 ![SharePoint](https://img.shields.io/badge/Platform-SharePoint-00A1E0)
 ![LiveWhale](https://img.shields.io/badge/Platform-LiveWhale-00A1E0)
+![Sitecore](https://img.shields.io/badge/Platform-CMS_Sitecore-00A1E0)
 
-![Sitecore](https://img.shields.io/badge/CMS-Sitecore-red)
 ![Multi-Page Documentation](https://img.shields.io/badge/Structure-Multi--Page-success)
 ![GitHub Wiki Ready](https://img.shields.io/badge/Documentation-GitHub_Wiki_Ready-blue)
 ![VS Code](https://img.shields.io/badge/Editor-VS_Code-007ACC)
