@@ -54,10 +54,8 @@ flowchart TD
   L4 --> L1
 ```
 
-### Page: Onboarding - Device Services
+### Page: [Granting Printer Access](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#4-granting-printer-access)
 📌 **Purpose:** Enable communication services
-
-#### 🖨 [Printer Access](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#4-granting-printer-access)
 
 ```mermaid
 flowchart TD
@@ -74,7 +72,8 @@ flowchart TD
   PR3 --> PR2
 ```
 
-#### ☎️ [Phone Number Assignment](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#5-assigning-a-phone-number)
+#### Page: [Phone Number Assignment](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#5-assigning-a-phone-number)
+📌 **Purpose:** Enable communication services
 
 ```mermaid
 flowchart TD
