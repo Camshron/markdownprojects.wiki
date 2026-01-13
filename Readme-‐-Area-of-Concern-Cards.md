@@ -15,22 +15,16 @@
 
 This repository documents a structured approach to operational documentation and knowledge management, with real-world implementations. The guide outlines the procedures, standards, and publishing workflows used to produce weekly newsletters, event communications, and web content across multiple platforms.
 
-This documentation is structured to support onboarding, cross-training, and long-term continuity of communications operations.
 
 ---
 
 ## 📘 Purpose of This Documentation
 
-The MD Student News Operational Guide was created to:
+The AOC Instructional Guides were created to:
 
-- Standardize publishing workflows across communications staff  
-- Ensure consistent application of IU branding and editorial standards  
-- Provide clear step-by-step procedures for all tools involved  
-- Support new staff through comprehensive onboarding documentation  
-- Reduce operational bottlenecks and maintain quality during staff transitions  
-- Preserve institutional knowledge across multiple systems and responsibilities  
+Show Students, Faculty, Lead Advisors, and Competency Directors how to navigate AOCs
 
-This guide is intended to serve as the **authoritative reference** for all MD Student News processes.
+
 
 ---
 
@@ -38,11 +32,11 @@ This guide is intended to serve as the **authoritative reference** for all MD St
 
 This documentation is designed for:
 
-- Communications Specialists  
-- Curriculum Data Coordinators  
-- Multimedia Specialists  
-- Interns or student workers assisting communications
-- Anyone cross-trained to support MD Student News operations  
+- Area of Concern Administrator
+- Competency Directors 
+- Faculty & Staff
+- Lead Advisors
+- Students
 
 No prior experience with the described platforms is required but it is helpful
 
@@ -52,17 +46,7 @@ No prior experience with the described platforms is required but it is helpful
 
 The operational guide consists of the following core sections:
 
-1. **Introduction & Governance**  
-2. **Branding and Communications Standards**  
-3. **System Access and Compliance Requirements**  
-4. **Newsletter Publishing (Salesforce Marketing Cloud)**  
-5. **Editorial Calendar Management (Smartsheet)**  
-6. **Content Intake & Email Workflow (Outlook)**  
-7. **Web Publishing (SharePoint)**  
-8. **Supplemental Web Publishing (Sitecore)**  
-9. **Event Publishing (LiveWhale)**  
-10. **Roles & Responsibilities**  
-11. **Appendices** (Glossary, metadata references, templates, revision log)
+
 
 Each section lives in its own Markdown file for clarity and modular navigation.
 
