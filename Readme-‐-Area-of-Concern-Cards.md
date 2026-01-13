@@ -1,10 +1,12 @@
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-orange)
 ![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-orange)
 ![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-orange)
+
 ![Salesforce Marketing Cloud](https://img.shields.io/badge/Platform-Salesforce_Marketing_Cloud-00A1E0)
-![Smartsheet](https://img.shields.io/badge/Platform-Smartsheet-1A73E8)
-![SharePoint](https://img.shields.io/badge/Platform-SharePoint-0078D4)
-![LiveWhale](https://img.shields.io/badge/Platform-LiveWhale-purple)
+![Smartsheet](https://img.shields.io/badge/Platform-Smartsheet-00A1E0)
+![SharePoint](https://img.shields.io/badge/Platform-SharePoint-00A1E0)
+![LiveWhale](https://img.shields.io/badge/Platform-LiveWhale-00A1E0)
+
 ![Sitecore](https://img.shields.io/badge/CMS-Sitecore-red)
 ![Multi-Page Documentation](https://img.shields.io/badge/Structure-Multi--Page-success)
 ![GitHub Wiki Ready](https://img.shields.io/badge/Documentation-GitHub_Wiki_Ready-blue)
