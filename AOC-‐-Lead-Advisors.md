@@ -27,8 +27,8 @@ Ex. ```CompIntComp_JS_1-30-25.docx```
 9. **Click** Submit to send it back to the Competency Director.
 
  
-<img width="500" height="220" alt="image" src="https://github.com/user-attachments/assets/0101d617-9eac-459c-8770-ee0a7a299eb6" />
+<img width="350" height="220" alt="image" src="https://github.com/user-attachments/assets/0101d617-9eac-459c-8770-ee0a7a299eb6" />
 
  
-<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/135a18b9-00be-4e12-a65f-1a77cef7b78c" />
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/135a18b9-00be-4e12-a65f-1a77cef7b78c" />
 
