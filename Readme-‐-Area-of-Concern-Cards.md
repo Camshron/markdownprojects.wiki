@@ -9,7 +9,7 @@
 ![Sitecore](https://img.shields.io/badge/Platform-CMS_Sitecore-00A1E0)
 
 ![Multi-Page Documentation](https://img.shields.io/badge/Structure-Multi--Page-success)
-![GitHub Wiki Ready](https://img.shields.io/badge/Documentation-GitHub_Wiki_Ready-blue)
+![GitHub Wiki Ready](https://img.shields.io/badge/Documentation-GitHub_Wiki-yellow)
 ![VS Code](https://img.shields.io/badge/Editor-VS_Code-purple)
 ![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black)
 
