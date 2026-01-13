@@ -17,7 +17,7 @@
 
 ## Computer Assignment
 
-### Page: ```Onboarding - Computer Assignment```
+### Page: [Onboarding - Computer Assignment](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#2-assign-a-computer-to-the-new-employee)
 📌 **Purpose:** Asset control and accountability.
 
 ```mermaid
