@@ -54,7 +54,7 @@ flowchart TD
   L4 --> L1
 ```
 
-### Page: ```Onboarding - Device Services```
+### Page: Onboarding - Device Services
 📌 **Purpose:** Enable communication services
 
 #### 🖨 [Printer Access](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#4-granting-printer-access)
