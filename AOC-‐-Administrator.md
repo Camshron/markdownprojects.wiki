@@ -9,3 +9,12 @@
 
 > [!NOTE]
 > These are the main tasks an AOC Administrator will perform regularly. The overall role includes additional responsibilities, and since the AOC process is still new, there may be bugs or workflow issues that the admin will need to troubleshoot.
+
+
+```mermaid
+      flowchart TD
+       LA1([Enter the correct Lead Advisor email])-->LA2[Verify that all other information is correct];
+       LA2-->LA3[Select Intervention Request];
+       LA3-->LA4([Click Send]);
+
+```
