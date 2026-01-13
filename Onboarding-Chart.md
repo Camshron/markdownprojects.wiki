@@ -1,5 +1,7 @@
 ## Workspace Preparation
 
+### Page: ```Onboarding - Workspace Preparation```
+
 ```mermaid
  flowchart TD
   Start((Start))
@@ -11,8 +13,11 @@
   Start --> P1 --> P2 --> End
 
 ```
+📌 **Purpose:** Physical readiness before system work begins.
 
 ## Computer Assignment
+
+### Page: ```Onboarding - Computer Assignment```
 
 ```mermaid
 flowchart TD
@@ -27,7 +32,12 @@ flowchart TD
   Start --> A1 --> A2 --> A3 --> A4 --> End
 ```
 
+📌 **Purpose:** Asset control and accountability.
+
 ## Initial Login Assistance
+
+### Page: ```Onboarding - Initial Login```
+
 ```mermaid
 flowchart TD
   Start((Start))
@@ -43,3 +53,43 @@ flowchart TD
   Vlogin -->|No| L4[Retry login steps or escalate to IT]
   L4 --> L1
 ```
+
+📌 **Purpose:** Ensure employee can authenticate and access systems.
+
+### Page: ```Onboarding - Device Services```
+
+#### 🖨 Printer Access
+
+```mermaid
+flowchart TD
+  Start((Start))
+  End((Printer Available))
+
+  PR1[Confirm IU network connectivity]
+  PR2[Open Universal Print path in File Explorer]
+  Vprinter{Printer available?}
+
+  Start --> PR1 --> PR2 --> Vprinter
+  Vprinter -->|Yes| End
+  Vprinter -->|No| PR3[Install IU Universal Print Queue via Software Center]
+  PR3 --> PR2
+```
+
+#### ☎️ Phone Number Assignment
+
+```mermaid
+flowchart TD
+  Start((Start))
+  End((Phone Active))
+
+  PH1[Open Telecom Services Request]
+  PH2[Select Internal Services → Teams Calls request]
+  PH3[Complete and submit request]
+  PH4[CAITS assigns phone number]
+  PH5[Notify employee and confirm 911 acknowledgement]
+  PH6[Phone activates after acknowledgement]
+
+  Start --> PH1 --> PH2 --> PH3 --> PH4 --> PH5 --> PH6 --> End
+```
+
+📌 **Purpose:** Enable communication services
