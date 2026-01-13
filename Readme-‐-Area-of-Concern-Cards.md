@@ -12,9 +12,7 @@
 ![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black)
 
 
-
 This repository documents a structured approach to operational documentation and knowledge management, with real-world implementations. The guide outlines the procedures, standards, and publishing workflows used to produce weekly newsletters, event communications, and web content across multiple platforms.
-
 
 ---
 
@@ -23,7 +21,6 @@ This repository documents a structured approach to operational documentation and
 The AOC Instructional Guides were created to:
 
 Show Students, Faculty, Lead Advisors, and Competency Directors how to navigate AOCs
-
 
 
 ---
@@ -61,7 +58,7 @@ This documentation is designed for GitHub-friendly navigation. You can:
 - Search across the repository for specific workflows or terms  
 - Copy procedures directly into internal training materials if needed  
 
-Each file is labeled for easy identification (e.g., `04-Newsletter-Publishing.md`).
+Each file is labeled for easy identification 
 
 ---
 
@@ -69,16 +66,10 @@ Each file is labeled for easy identification (e.g., `04-Newsletter-Publishing.md
 
 This documentation demonstrates operational proficiency with:
 
-- **Salesforce Marketing Cloud** (Email Studio, Data Extensions)  
-- **Microsoft SharePoint** (News posts, metadata, scheduling)  
 - **Smartsheet** (Editorial calendar, publishing workflow)  
-- **Outlook** (Intake management, submission handling)  
-- **LiveWhale** (Event publishing)  
-- **Sitecore** (Legacy CMS publishing)  
-- **Microsoft Teams** (Stakeholder communications)  
-- **Markdown & GitHub** (Technical documentation formatting and version control)
 
-These tools are widely used across enterprise and higher education environments.
+
+This tool are widely used across enterprise and higher education environments.
 
 ---
 
