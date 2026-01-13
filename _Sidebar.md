@@ -12,6 +12,7 @@
 - [10 - Appendices](https://github.com/Camshron/markdownprojects/wiki/10%E2%80%90Appendices)
 
 ## Area of Concern Cards
+- [Readme - Area of Concern Cards](https://github.com/Camshron/markdownprojects/wiki/Readme-%E2%80%90-Area-of-Concern-Cards)
 - [Administrator](https://github.com/Camshron/markdownprojects/wiki/AOC-%E2%80%90-Administrator)
 - [Competency Directors](https://github.com/Camshron/markdownprojects/wiki/AOC-%E2%80%90-Competency-Directors)
 - [Faculty & Staff](https://github.com/Camshron/markdownprojects/wiki/AOC-Form-for-Faculty-&-Staff)
