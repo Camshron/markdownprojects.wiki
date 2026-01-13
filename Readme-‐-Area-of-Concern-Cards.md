@@ -1,6 +1,6 @@
 ![Technical Writing](https://img.shields.io/badge/Skill-Technical_Writing-orange)
-![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-yellow)
-![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-blueviolet)
+![Process Documentation](https://img.shields.io/badge/Skill-Process_Documentation-orange)
+![Knowledge Management](https://img.shields.io/badge/Skill-Knowledge_Management-orange)
 ![Salesforce Marketing Cloud](https://img.shields.io/badge/Platform-Salesforce_Marketing_Cloud-00A1E0)
 ![Smartsheet](https://img.shields.io/badge/Platform-Smartsheet-1A73E8)
 ![SharePoint](https://img.shields.io/badge/Platform-SharePoint-0078D4)
