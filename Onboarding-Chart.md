@@ -35,7 +35,7 @@ flowchart TD
 
 ## Initial Login Assistance
 
-### Page: ```Onboarding - Initial Login```
+### Page: [Onboarding - Initial Login](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#3-assisting-new-employees-with-initial-log-in)
 📌 **Purpose:** Ensure employee can authenticate and access systems.
 
 ```mermaid
@@ -57,7 +57,7 @@ flowchart TD
 ### Page: ```Onboarding - Device Services```
 📌 **Purpose:** Enable communication services
 
-#### 🖨 Printer Access
+#### 🖨 [Printer Access](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#4-granting-printer-access)
 
 ```mermaid
 flowchart TD
@@ -74,7 +74,7 @@ flowchart TD
   PR3 --> PR2
 ```
 
-#### ☎️ Phone Number Assignment
+#### ☎️ [Phone Number Assignment](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#5-assigning-a-phone-number)
 
 ```mermaid
 flowchart TD
