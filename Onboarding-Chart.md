@@ -1,6 +1,6 @@
 ## Workspace Preparation
 
-### Page: ```Onboarding - Workspace Preparation```
+### Page: [Onboarding - Workspace Preparation](https://github.com/Camshron/markdownprojects/wiki/Operations-Technology-Onboarding-Wiki#1-setting-up-a-new-employee-workspace)
 📌 **Purpose:** Physical readiness before system work begins.
 
 ```mermaid
