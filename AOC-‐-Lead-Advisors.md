@@ -1,6 +1,7 @@
 ## Lead Advisor Update Notifications
 
 1. You will receive an email stating:
+
 > {{Student Name}} has been issued an AOC in {{Competencies}}. The student has been given 7 days to appeal. You will receive another email based on that outcome. 
 
 2. No further action is required until you receive an email that an intervention has been created.
