@@ -1,6 +1,7 @@
 ## Workspace Preparation
 
 ### Page: ```Onboarding - Workspace Preparation```
+📌 **Purpose:** Physical readiness before system work begins.
 
 ```mermaid
  flowchart TD
@@ -13,11 +14,11 @@
   Start --> P1 --> P2 --> End
 
 ```
-📌 **Purpose:** Physical readiness before system work begins.
 
 ## Computer Assignment
 
 ### Page: ```Onboarding - Computer Assignment```
+📌 **Purpose:** Asset control and accountability.
 
 ```mermaid
 flowchart TD
@@ -32,11 +33,10 @@ flowchart TD
   Start --> A1 --> A2 --> A3 --> A4 --> End
 ```
 
-📌 **Purpose:** Asset control and accountability.
-
 ## Initial Login Assistance
 
 ### Page: ```Onboarding - Initial Login```
+📌 **Purpose:** Ensure employee can authenticate and access systems.
 
 ```mermaid
 flowchart TD
@@ -54,9 +54,8 @@ flowchart TD
   L4 --> L1
 ```
 
-📌 **Purpose:** Ensure employee can authenticate and access systems.
-
 ### Page: ```Onboarding - Device Services```
+📌 **Purpose:** Enable communication services
 
 #### 🖨 Printer Access
 
@@ -91,5 +90,3 @@ flowchart TD
 
   Start --> PH1 --> PH2 --> PH3 --> PH4 --> PH5 --> PH6 --> End
 ```
-
-📌 **Purpose:** Enable communication services
