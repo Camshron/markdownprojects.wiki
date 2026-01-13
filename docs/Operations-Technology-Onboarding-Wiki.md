@@ -42,6 +42,7 @@ Ensure the following equipment is available and functional in the new employeeâ€
 - Verify that all devices are connected and operational.  
 - Test monitors, docking station, webcam, keyboard/mouse, and audio output.
 
+#### [View The Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#page-onboarding---workspace-preparation)
 ---
 
 ## **2. Assign a Computer to the New Employee**
@@ -60,6 +61,8 @@ Before assigning a laptop:
 - Enter and confirm the employee and laptop information in the internal [Lifecycle Tracking Guide](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1).  
 - This guide tracks when each employeeâ€™s laptop is due for life-cycling.
 - HTS has a [Lifecycle Dashboard](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth) but it does not alert us when a lifecycle is due.
+
+#### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#computer-assignment)
 ---
 
 ## **3. Assisting New Employees with Initial Log-In**
@@ -76,6 +79,7 @@ Before assigning a laptop:
 ### 3.2 **Verification**
 - Ensure the employee successfully signs into their laptop.
 
+#### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#page-onboarding---initial-login)
 ---
 
 ## **4. Granting Printer Access**
@@ -92,6 +96,8 @@ Before assigning a laptop:
 ### 4.1 If Access Still Fails
 If the employee still does not have access after setup, contact: [htshelp@iu.edu](htselp@iu.edu)
 
+#### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#-printer-access)
+---
 ## 5. Assigning a Phone Number
 
 ### 5.1 Access Telecom Services Request
@@ -121,5 +127,7 @@ Fill out the service request with the following values:
 
 > [!Important]
 > Phone activation is **delayed until the 911 Acknowledgement form is completed**.
+
+#### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#-printer-access)
  
 
