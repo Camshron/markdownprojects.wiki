@@ -7,7 +7,7 @@
 
 ## 7.2 Navigation Path
 
-IU-SOM → Home → Blog → md-student-news → 2025 → Blog Article
+```IU-SOM → Home → Blog → md-student-news → 2025 → Blog Article```
 
 ## 7.3 Creating a Blog Article
 
