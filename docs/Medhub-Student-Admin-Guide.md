@@ -1,5 +1,27 @@
 ## Basic Setup
+```mermaid
+flowchart TD
+    A[Faculty Request Received] --> B{Request from Course Director?}
+    B -- No --> X[Do Not Proceed]
+    B -- Yes --> C{Faculty in FORMS?}
 
+    C -- Yes --> D[Proceed to Add Faculty in MedHub]
+    C -- No --> E{Faculty in FAPPD?}
+
+    E -- Yes --> D
+    E -- No --> F{HRMS ID Exists?}
+
+    F -- No --> Y[Wait for HRMS Record Creation]
+    F -- Yes --> G[Check HRMS Hire Status]
+
+    G --> H{Visible in MedHub?}
+    H -- Yes --> D
+    H -- No --> I[Request GME Link to MedHub UME]
+
+
+
+
+```
 ### Add a new Faculty Member to MedHub
 
 1. Verify that the request is from a Course Director.
