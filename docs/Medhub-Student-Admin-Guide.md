@@ -142,8 +142,8 @@ Figure 5-School Admin Access
 7. In the near future it may be determined that the number of users with Settings/Lists access may also need to be limited to a few users.
 The following users are the only ones that should have the SECURITY setting currently.
 
-    - Mary Beth Sayre
-    - Andy Foster
+   
+    - Alison Banta
     - Joel Smith
 ---
 
