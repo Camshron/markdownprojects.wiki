@@ -68,15 +68,16 @@ Figure 1-User Management
 ---     
 Figure 2-Adding New Faculty
 
-8. Click Save
-The following information for the following fields can be found in FORMS
-    
-    - Title
-    - Specialty
-    - Employee ID
-    - Work Phone,
-    - Mail code(IUSM-Indianapolis, etc.)
-    - Work Address
+8. After clicking **Save**, verify the following fields are populated from **FORMS**:
+
+| Field        | Source | Notes                              |
+|-------------|--------|------------------------------------|
+| Title       | FORMS  | Use official appointment title     |
+| Specialty   | FORMS  | Must match faculty record          |
+| Employee ID | FORMS  | Required for system linkage        |
+| Work Phone  | FORMS  | Department phone preferred         |
+| Mail Code   | FORMS  | Example: IUSM-Indianapolis         |
+| Work Address| FORMS  | Use primary campus address         |
 
 9. Staff Type field: 
     - Faculty
