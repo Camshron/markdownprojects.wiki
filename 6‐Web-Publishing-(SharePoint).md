@@ -19,6 +19,7 @@
 2. **Select** relevant class years  
 4. **Save & Close**
 5. **Copy** URL and **Add** it to Editorial Calendar.
+6. [Refer to Section 10.2.1 of the Appendix](https://github.com/Camshron/markdownprojects/wiki/10%E2%80%90Appendices#1021-sharepoint) for the required information.
 
 ## 6.4 Final Review
 
