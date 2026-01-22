@@ -1,4 +1,7 @@
 ## Basic Setup
+
+
+### Adding New Faculty to MedHub.
 ```mermaid
 flowchart TD
     A[Faculty Request Received] --> B{Request from Course Director?}
