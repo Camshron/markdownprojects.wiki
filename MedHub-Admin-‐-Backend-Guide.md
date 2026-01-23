@@ -10,7 +10,7 @@
 
 #### Faculty Appointment Workflow
 
-<details>
+
 ``` mermaid
 flowchart TD
     A[Start] --> B[Go to One.IU → HRMS]
@@ -29,7 +29,7 @@ flowchart TD
     I -- Yes --> L[Continue MedHub Setup]
 
 ```
-</details>
+
 
 - If not found in **FORMS**, check **FAPPD**.
 - If not found but an **HRMS ID** exists:
