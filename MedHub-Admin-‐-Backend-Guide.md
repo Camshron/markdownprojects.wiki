@@ -7,6 +7,30 @@
 ### Pre-Verification
 - Verify that the request is from a **Course Director**.
 - **Always check FORMS** — never assume a faculty member in GME has a MSE Faculty Appointment.
+
+#### Faculty Appointment Workflow
+
+<details>
+``` mermaid
+flowchart TD
+    A[Start] --> B[Go to One.IU → HRMS]
+    B --> C[Click All HRMS eDocs]
+    C --> D[Enter University ID]
+    D --> E[Click Search]
+    E --> F[Open Hire Employee → Route Log]
+
+    F --> G{Is Route Log Approved?}
+    G -- Yes, processing --> H[Wait for DB Sync]
+    G -- No / Not found --> I{Faculty Visible in MedHub?}
+
+    I -- No --> J[Faculty may exist in GME only]
+    J --> K[Request GME to link user to MedHub UME]
+
+    I -- Yes --> L[Continue MedHub Setup]
+
+```
+</details>
+
 - If not found in **FORMS**, check **FAPPD**.
 - If not found but an **HRMS ID** exists:
   1. Go to **One.IU → HRMS**
