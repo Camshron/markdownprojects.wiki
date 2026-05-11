@@ -35,6 +35,8 @@ Ex. ```CompIntComp_JS_1-30-25.docx```
 
 # Lead Advisor Workflow
 
+
+```mermaid
 flowchart TD
     A([Start: Receive AOC email]) --> B["Email states:<br><br>{{Student Name}} has been issued an AOC in {{Competencies}}.<br>The student has been given 7 days to appeal.<br>You will receive another email based on that outcome."]
 
@@ -62,3 +64,5 @@ flowchart TD
     O --> P["Enter Intervention Completion Date"]
     P --> Q["Click Submit"]
     Q --> R([Submitted back to Competency Director])
+
+```
