@@ -62,4 +62,74 @@ This procedure applies to all faculty, staff, or authorized individuals responsi
 
 ### 6. **Click** Submit
 
+# Faculty & Staff AOC Workflow
+
+```mermaid
+
+flowchart TD
+    A([Start: Prepare to submit an AOC]) --> B["Gather all information and supporting materials before starting"]
+
+    B --> C{"Do you have everything ready?"}
+    C -->|No| D["Collect missing student details, issuer details, competency information, comments, and any supporting files"]
+    D --> B
+
+    C -->|Yes| E["Go to the designated Smartsheet AOC form"]
+
+    E --> F["Complete Student Information section"]
+    F --> G["Enter University ID, if known"]
+    G --> H["Enter Student First and Last Name"]
+    H --> I["Enter Student Email Address"]
+    I --> J["Enter Course, Clerkship, Elective, or Other"]
+    J --> K["Select Phase of Curriculum"]
+
+    K --> L{"Are all required student fields complete?"}
+    L -->|No| F
+    L -->|Yes| M["Complete Issuer Information section"]
+
+    M --> N["Enter who is issuing the AOC"]
+    N --> O["Enter issuer email address"]
+    O --> P{"Has the issuer discussed the AOC with the student?"}
+
+    P -->|No| Q["Discuss the AOC with the student before submitting"]
+    Q --> P
+
+    P -->|Yes| R["Check the box confirming the AOC was discussed with the student"]
+
+    R --> S["Add Competency and Comments"]
+    S --> T["Select Competency"]
+    T --> U{"Are there additional competencies to address?"}
+
+    U -->|Yes| V["Check the additional competencies box"]
+    V --> W["Add up to two more competencies"]
+    W --> X["Enter Issuer Comments"]
+
+    U -->|No| X["Enter Issuer Comments"]
+
+    X --> Y{"Upload supporting documentation?"}
+
+    Y -->|Yes| Z["Upload Word document with additional comments or supporting materials"]
+    Z --> AA["Use file naming convention:<br><br>AOC_(student initials)_(Date)<br><br>Example: AOC_JS_1-30-25.docx"]
+    AA --> AB["Confirm file name accurately reflects student initials and AOC submission date"]
+
+    Y -->|No| AC["Review form for completeness"]
+    AB --> AC
+
+    AC --> AD{"Are all required fields marked with a red asterisk complete?"}
+    AD -->|No| AE["Complete missing required fields"]
+    AE --> AC
+
+    AD -->|Yes| AF["Click Submit"]
+    AF --> AG([AOC submitted])
+
+
+
+
+
+
+
+
+
+
+
+```
  
