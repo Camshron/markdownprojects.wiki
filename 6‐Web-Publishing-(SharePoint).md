@@ -12,6 +12,10 @@
 2. **Set** author to mdsnews@iu.edu  
 3. **Paste** content (format-minimized)  
 4. **Disable** comments  
+5. **Add** the title.
+6. **Set** line spacing to 1.6.
+7. **Paste** text into SharePoint from a plain text editor. Use Control-Shift-V to paste without formatting.
+8. **Edit** further as needed if you did not do any editing before copying over to SharePoint.
 
 ## 6.3 Metadata / Scheduling
 
