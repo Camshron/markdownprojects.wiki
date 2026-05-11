@@ -31,6 +31,7 @@
 - [ ] Title & author are correct
 - [ ] Content is accurate
 - [ ] All links work
+- [ ] Line Spacing is 1.6
 - [ ] Comments are disabled
 - [ ] Scheduling is correct
 
