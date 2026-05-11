@@ -46,7 +46,7 @@
 ## 6.6 Workflow
 
 ```mermaid
-flowchart LR
+flowchart TB
 ST([Start])-->S1A
 
   %% Section 6.1
