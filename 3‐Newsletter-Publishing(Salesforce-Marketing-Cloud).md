@@ -16,8 +16,10 @@ Email Studio
 
 1. **Open** newsletter draft.
 2. **Insert** content from editorial calendar.
+  - Content should only be copied from a plain text editor, then pasted with control-shift-v
 3. **Ensure** formatting consistency.
-4. **Save** changes frequently.
+4. Make sure that the font type is Arial and the size is 16 for all body text.
+5. **Save** changes frequently.
 
 ## 3.4 Required Versions
 
