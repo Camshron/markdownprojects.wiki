@@ -109,7 +109,7 @@ ST([Start])-->S1A
 
 ```
 
-```d2
+```
 
 direction: down
 
