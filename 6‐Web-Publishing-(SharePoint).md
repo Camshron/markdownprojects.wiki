@@ -51,6 +51,7 @@ ST([Start])-->S1A
 
   %% Section 6.1
   subgraph S1["6.1 Creating a News Post"]
+  direction TD
     S1A["Log into SharePoint"]
     S1B1["Click + New"]
     S1B2["Select News Post"]
@@ -61,6 +62,7 @@ ST([Start])-->S1A
 
   %% Section 6.2
   subgraph S2["6.2 Entering Content"]
+  direction TD
     S2A["Add clear title (no punctuation like : ; –)"]
     S2B["Set author to mdsnews@iu.edu"]
     S2C["Paste content (format-minimized)"]
@@ -69,6 +71,7 @@ ST([Start])-->S1A
 
   %% Section 6.3
   subgraph S3["6.3 Metadata / Scheduling"]
+  direction TD
     S3A["Open Page details"]
     S3B["Select relevant class years"]
     S3C["Save & Close"]
@@ -77,6 +80,7 @@ ST([Start])-->S1A
 
   %% Section 6.4
   subgraph S4["6.4 Final Review"]
+  direction TD
     S4A["Check title and author"]
     S4B["Verify content accuracy"]
     S4C["Test all links"]
@@ -86,6 +90,7 @@ ST([Start])-->S1A
 
   %% Section 6.5
   subgraph S5["6.5 Linking to Smartsheet"]
+  direction TD
     S5A["Copy article URL"]
     S5B["Right-click Title/Link cell"]
     S5C["Select Hyperlink"]
