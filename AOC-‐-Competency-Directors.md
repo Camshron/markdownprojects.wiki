@@ -52,3 +52,57 @@ Ex. ```CIP_JS_1-30-25.docx```
 5. **Review** the student's remediation. 
 6. **Leave** a Comment in the comment field.
 7. **Choose** Decline or Approve
+
+
+# CD Workflow
+
+```mermaid
+
+flowchart TD
+    A([Start: CD receives AOC email]) --> B{Email type?}
+
+    %% CD Update Notifications
+    B -->|Initial AOC notification| C["Email states:<br><br>{{Student Name}} has been issued an AOC in Test Competency.<br>The student has been given 7 days to appeal.<br>You will receive another email based on that outcome."]
+    C --> D["No action required"]
+    D --> E["Wait for outcome email"]
+
+    E --> F{Did student appeal?}
+    F -->|Yes| G["Follow appeal outcome process<br><br>No intervention plan submitted yet"]
+    F -->|No appeal after 7 days| H["Email states:<br><br>{{Student Name}} has not appealed.<br>Please add the intervention plan within 7 days.<br>Otherwise, you will continue to get notifications regularly."]
+
+    H --> I["Click Open Request"]
+    I --> J["Read issuer's comments"]
+    J --> K["Determine the best intervention plan"]
+
+    K --> L{How will intervention plan be submitted?}
+    L -->|Text is 4,000 characters or fewer| M["Copy and paste or write plan in:<br><br>Competency Director One Intervention Plan"]
+    L -->|Text is more than 4,000 characters| N["Create Word document with intervention plan"]
+    N --> O["Name file:<br><br>CIP_(student initials)_(Date)<br><br>Example: CIP_JS_1-30-25.docx"]
+    O --> P["Upload document using upload link at bottom of page"]
+
+    M --> Q["Enter Expected Completion Date<br><br>Default end date: 30 days"]
+    P --> Q
+
+    Q --> R["Enter date assignment was completed"]
+    R --> S["Click Submit Update"]
+    S --> T([CD Update Notification process complete])
+
+    %% Final Approval
+    B -->|Intervention completed notification| U["Email states:<br><br>{{Student Name}} has completed their intervention.<br>Please review the attachment."]
+    U --> V["Click Open Request"]
+    V --> W["Click Attachment item<br><br>Look for item labeled Attachment with a number to the left and an arrow before it"]
+    W --> X["Open the appropriate student attachment"]
+    X --> Y["Review student's remediation"]
+    Y --> Z["Leave a comment in the comment field"]
+    Z --> AA{Decision}
+    AA -->|Approve| AB["Choose Approve"]
+    AA -->|Decline| AC["Choose Decline"]
+    AB --> AD([CD AOC Final Approval process complete])
+    AC --> AD
+
+
+
+
+
+
+```
