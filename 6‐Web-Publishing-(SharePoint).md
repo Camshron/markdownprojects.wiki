@@ -1,48 +1,118 @@
-## 6.1 Creating a News Post
+# 6. Creating an MD Student News SharePoint post
 
-1. **Log** into SharePoint.  
-2. **Select** + New
-3. **Select** News Post.  
-3. **Choose** Blank template.  
-4. **Select** Create Post.
+## 6.1 Creating a news post
 
-## 6.2 Entering Content
+1. Log in to SharePoint.
+2. Go to the MD Student News SharePoint site: <https://indiana.sharepoint.com/sites/MedNet-MDSN>.
+3. On the main page, select **+ New**.
+4. Select **News post**.
+5. Choose the **Blank** template.
+6. Select **Create post**.
 
-1. **Add** a clear title; no punctuation like : ; –  
-2. **Set** author to mdsnews@iu.edu  
-3. **Paste** content (format-minimized)  
-4. **Disable** comments  
-5. **Add** the title.
-6. **Set** line spacing to 1.6.
-7. **Paste** text into SharePoint from a plain text editor. Use Control-Shift-V to paste without formatting.
-8. **Edit** further as needed if you did not do any editing before copying over to SharePoint.
+## 6.2 Entering content
 
-## 6.3 Metadata / Scheduling
+1. Add a clear, sentence-case title.
+   - Do not use punctuation such as colons, semicolons or dashes.
+   - Include the deadline, when applicable.
+   - Make the main call to action clear.
 
-1. **Open** Page details  
-2. **Select** relevant class years  
-4. **Save & Close**
-5. **Copy** URL and **Add** it to Editorial Calendar.
-6. [Refer to Section 10.2.1 of the Appendix](https://github.com/Camshron/markdownprojects/wiki/10%E2%80%90Appendices#1021-sharepoint) for the required information.
+   **Example:** Apply by April 16 for orthopaedic scholarship
 
-## 6.4 Final Review
+2. Set the author to **mdsnews@iu.edu** or **IUSM MD Student News**, unless the submitter is in the system.
 
-**Pre-Publish Checklist**
-- [ ] Title & author are correct
-- [ ] Content is accurate
-- [ ] All links work
-- [ ] Line Spacing is 1.6
-- [ ] Comments are disabled
-- [ ] Scheduling is correct
+3. Before adding body text:
+   - Under **Overlap**, select **Fade**.
+   - Disable **Comments**.
+   - Turn off **You may also be interested in**.
 
+4. Paste the article text from a plain text editor using **Control + Shift + V** to paste without formatting.
 
-## 6.5 Linking to Smartsheet
+5. Make sure body text is set to **Normal**.
 
-1. **Copy** article URL. 
-2. **Right-click** the Title/Link cell. 
-3. **Click** hyperlink 
-4. **Paste** URL.
+6. Set line spacing to **1.6**.
+   - Use **Remove space before** and **Remove space after**.
+   - Use **1.2 spacing** for bullet points, if needed.
 
+7. Format section headers as **Heading 4, bold**.
+
+8. End the article with the main CTA in **Heading 2**, bold, 28-point font and centered.
+
+   **Example:** Apply Now
+
+9. Edit further in SharePoint as needed if the content was not fully edited before pasting.
+
+## 6.3 Images, metadata and scheduling
+
+1. Add a 16:9 banner image.
+   - Use **Set focal point** to control how the image displays.
+   - Under **Properties > Accessibility**, add alt text describing the image.
+
+2. Open **Page details**.
+
+3. Add a thumbnail image.
+   - Use a 6:4 version of the banner image when possible.
+
+4. Select the relevant class years or audience.
+   - This step is required for the post to publish on the main page.
+
+5. Under **Properties**, enter a short, clear page name in the **Name** field.
+   - Add the year for recurring items.
+
+   **Example:** `ortho-2026-scholarship.aspx`
+
+6. Under **Scheduling**, set **Publish at this time**.
+   - This is usually 5 p.m. on the Monday of the newsletter release.
+   - Click the checkmark to save the scheduled time.
+
+7. Select **Save & Close**.
+
+8. Copy the URL and add it to the Editorial Calendar.
+   - Refer to **Section 10.2.1 of the Appendix** for the required information.
+
+## 6.4 Adding the return button
+
+1. After the text box, click the red plus sign and add a **Button**.
+
+2. Use the following button settings:
+   - **Label:** Back to MD Student News
+   - **Link:** <https://indiana.sharepoint.com/sites/MedNet-MDSN>
+   - **Alignment:** Centered
+
+## 6.5 Final review
+
+Before publishing or scheduling, check the post in **Preview** mode on desktop and mobile.
+
+### Pre-publish checklist
+
+- [ ] Title and author are correct.
+- [ ] Content is accurate.
+- [ ] Body text is set to **Normal**.
+- [ ] Line spacing is **1.6**.
+- [ ] Section headers are formatted correctly.
+- [ ] CTA is formatted correctly.
+- [ ] Comments are disabled.
+- [ ] **You may also be interested in** is turned off.
+- [ ] Banner image and thumbnail image are added.
+- [ ] Image alt text is added.
+- [ ] Audience/class years are selected.
+- [ ] Page name is short and clear.
+- [ ] Scheduling is correct.
+- [ ] All links work.
+- [ ] All links open in a new tab.
+
+> **Note:** If you re-edit an article, check the **Publish Start Date** again. It often resets.
+
+## 6.6 Linking to Smartsheet
+
+1. Copy the article URL.
+2. Open Smartsheet.
+3. Right-click the **Title/Link** cell.
+4. Click **Hyperlink**.
+5. Paste the URL.
+
+## 6.7 After publishing
+
+Review the post again after a break. Check for typos and test links again. Use AI or Grammarly as needed.
 ## 6.6 Workflow
 
 ```mermaid
