@@ -113,7 +113,8 @@ Before publishing or scheduling, check the post in **Preview** mode on desktop a
 ## 6.7 After publishing
 
 Review the post again after a break. Check for typos and test links again. Use AI or Grammarly as needed.
-## 6.6 Workflow
+
+## 6.8 Workflow
 
 ```mermaid
 flowchart TD
