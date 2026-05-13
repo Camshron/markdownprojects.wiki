@@ -118,7 +118,7 @@ I specialize in:
 This repository serves as an example of my ability to build complete, structured documentation systems suitable for enterprise environments.
 
 --- 
-##🤝Contributors
+## 🤝Contributors
 
 **Nick McLain**
 Communications Specialist
