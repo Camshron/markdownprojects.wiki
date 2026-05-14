@@ -1,16 +1,18 @@
 ## 8.1 Required Metadata
 
-- Title  
-- Event Type  
-- Date & Time  
-- Audience  
-- Brief Summary  
-- Campus  
-- Location  
-- Details  
-- Contact Info  
-- Online Event?  
-- Cost (if applicable)
+| Field | Description |
+|---|---|
+| Title | Name of the event |
+| Event Type | Category or format of the event |
+| Date & Time | Event date and start/end time |
+| Audience | Intended audience |
+| Brief Summary | Short description of the event |
+| Campus | Associated campus |
+| Location | Physical location or venue |
+| Details | Additional event information |
+| Contact Info | Event contact name, email, or phone |
+| Online Event? | Indicates whether the event is virtual |
+| Cost | Required only if applicable |
 
 ## 8.2 Entering an Event
 
