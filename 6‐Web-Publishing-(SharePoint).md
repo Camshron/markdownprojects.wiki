@@ -103,7 +103,8 @@ Before publishing or scheduling, check the post in **Preview** mode on desktop a
 - [ ] All links work.
 - [ ] All links open in a new tab.
 
->[!Note] If you re-edit an article, check the **Publish Start Date** again. It often resets.
+>[!Note] 
+> If you re-edit an article, check the **Publish Start Date** again. It often resets.
 
 ## 6.6 Linking to Smartsheet
 
