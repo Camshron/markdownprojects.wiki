@@ -16,8 +16,8 @@
    - Include the deadline, when applicable.
    - Make the main call to action clear.
 
->[!Example] 
-> Apply by April 16 for orthopaedic scholarship
+>[!Note] 
+> **Example:** Apply by April 16 for orthopaedic scholarship
 
 2. Set the author to **mdsnews@iu.edu** or **IUSM MD Student News**, unless the submitter is in the system.
 
