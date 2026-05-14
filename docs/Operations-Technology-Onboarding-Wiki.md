@@ -83,7 +83,7 @@ Before assigning a laptop:
 1. If login does not work retry the above steps.
 2. If login doesn't work after a second try, escalate to IT.
 
-### 3.5 
+### 3.4 
 1.  If the laptop is brand new and has never been used by another person, it may need to be registered with DHCP an Unregistered device should automatically go to the registration page once you have logged in.
 
 #### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#page-onboarding---initial-login)
