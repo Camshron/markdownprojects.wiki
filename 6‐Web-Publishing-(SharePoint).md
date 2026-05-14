@@ -38,7 +38,8 @@
 
 8. End the article with the main CTA in **Heading 2**, bold, 28-point font and centered.
 
-   **Example:** Apply Now
+>[!Note}
+> **Example:** Apply Now
 
 9. Edit further in SharePoint as needed if the content was not fully edited before pasting.
 
@@ -59,7 +60,8 @@
 5. Under **Properties**, enter a short, clear page name in the **Name** field.
    - Add the year for recurring items.
 
-   **Example:** `ortho-2026-scholarship.aspx`
+>[!Note]
+> **Example:** `ortho-2026-scholarship.aspx`
 
 6. Under **Scheduling**, set **Publish at this time**.
    - This is usually 5 p.m. on the Monday of the newsletter release.
