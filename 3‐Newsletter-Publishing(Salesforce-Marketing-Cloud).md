@@ -21,16 +21,7 @@ Email Studio
 4. Make sure that the font type is Arial and the size is 16 for all body text.
 5. **Save** changes frequently.
 
-## 3.4 Required Versions
-
-- Stakeholders version  
-- Phase-specific versions (P1Y1, P1Y2, Phase 2, Phase 3)  
-- LOA version  
-
-> [!Important]
-> Transactional template required for student communications.
-
-## 3.5 Stakeholders Version
+## 3.4 Stakeholders Version
 
 ### Data Extensions
 
@@ -44,7 +35,7 @@ MD Student News Stakeholders
 - **Insert** all content  
 - **Schedule** for Monday at 5:30 PM ET  
 
-## 3.6 Phase-Specific Versions
+## 3.5 Phase-Specific Versions
 
 ### Data Extension Paths
 
@@ -69,13 +60,13 @@ MD Student News Stakeholders
 4. **Select** correct Data Extension  
 5. **Schedule** at 5:30 PM ET  
 
-## 3.7 Weekly Events Newsletter
+## 3.6 Weekly Events Newsletter
 
 1. **Send** Tuesdays at 3:00 PM ET  
 2. **Use** Commercial template  
 3. **Publication List: Student Events  
 
-## 3.8 Pre-Delivery Review
+## 3.7 Pre-Delivery Review
 
 **Checklist includes:**
 - [ ] Correct template  
@@ -85,11 +76,11 @@ MD Student News Stakeholders
 - [ ] Listed dates are correct
 - [ ] Correct spelling & grammar
 
-## 3.9 Outcome
+## 3.8 Outcome
 
 Ensures MD Student News is accurate, segmented correctly, and delivered on schedule.
 
-## 3.10 Workflow
+## 3.9 Workflow
 
 ```mermaid
 
