@@ -42,11 +42,11 @@ Use Date and Event Date fields appropriately.
 
 ## 4.7 Status Text
 
-- Pending Entry  
-- On Events  
-- On SharePoint  
-- On Sitecore  
-- On Hold  
+- On Hold
+- Pending Entry
+- Copied to Newsletter
+- Ready for Publishing
+- Event Cancelled  
 
 ## 4.8 Sharing Editorial Budget
 
