@@ -35,7 +35,7 @@ Create a folder for each edition:
 - [ ] Verify there are no orphaned emails
 - [ ] Notify Communications Specialist if content changes significantly
 
-## 5.8 Workflow
+## 5.6 Workflow
 
 ```mermaid
 flowchart TD
