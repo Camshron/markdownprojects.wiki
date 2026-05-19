@@ -1,5 +1,3 @@
-# 6. Creating an MD Student News SharePoint post
-
 ## 6.1 Creating a news post
 
 1. Log in to SharePoint.
