@@ -1,130 +1,122 @@
+# 1. Introduction and Governance
+
 ## 1.1 Purpose
 
-The MD Student News Operational Guide provides procedural instructions, standards, and reference materials for staff supporting MD Student News communications at IUSM Medical Student Education.
+The **MD Student News Operational Guide** provides procedures, standards, and reference materials for staff who support MD Student News communications at Indiana University School of Medicine.
+
+This guide is intended to help staff process submissions, prepare newsletter content, manage publishing workflows, and maintain consistent communication standards across MD Student News platforms.
 
 ## 1.2 Scope
 
-This manual covers:
+This manual covers the operational workflows required to support MD Student News, including:
 
-- Editorial planning  
-- Branding and style  
-- System access  
-- Newsletter development  
-- Web/event publishing  
-- Submission workflows  
-- Roles and responsibilities  
+- Submission intake and triage
+- Editorial planning
+- Newsletter preparation and publishing
+- Branding and style requirements
+- Web and event publishing
+- System access and compliance requirements
+- Roles and responsibilities
+- Maintenance and revision procedures
 
 ## 1.3 Audience
 
-Communications staff, curriculum data coordinators, multimedia specialists, and trained support staff.
+This guide is intended for staff and trained contributors who support MD Student News operations, including:
 
-## 1.4 Ownership & Maintenance
+- Communications specialists
+- Curriculum data coordinators
+- Multimedia specialists
+- Interns and student workers
+- Cross-trained team members
 
-- Owner: Communications Specialist  
-- Technical Documentation: Joel R. Smith  
-- Reviewed annually or when workflows change.
+No prior experience with every platform is required, but users should be familiar with basic communications workflows and follow the approval processes outlined in this guide.
 
-## 1.5 Tools & Platforms
+## 1.4 Ownership and Maintenance
 
-### 1.5.1 MD Student News Email Inbox
-- Receives newsletter submissions and event information  
-- Email: mdsnews@iu.edu  
-- Platform: Outlook  
-- Username: mdsnews  
-- Password: Access provided internally  
-- Communications flow into this inbox from submission forms and stakeholders  
+This guide is maintained to reflect current MD Student News workflows.
 
-### 1.5.2 Salesforce Marketing Cloud
-- Used to build and send the MD Student News newsletter  
-- Requires CAS-authenticated access to the **IN-MED-MSE** business unit  
-- Access must be requested through IU systems  
-- Supports segmentation, formatting, and delivery workflows  
+- **Owner:** Communications Specialist
+- **Technical Documentation:** Joel R. Smith
+- **Review Cycle:** Annually or when workflows change
 
-### 1.5.3 Smartsheet – Editorial Calendar
-- Tracks upcoming newsletter submissions and schedules  
-- Maintains weekly workflow visibility  
-- Access is provided by Joel Smith  
+Updates should be made when publishing procedures, system access, staff responsibilities, forms, calendars, or approval workflows change.
 
-### 1.5.4 Smartsheet – Submission Forms
-- Routes submission content directly to the MD Student News inbox  
-- Newsletter content submission form (access provided by Joel Smith)  
-- Event submission form (access provided by Joel Smith)  
+## 1.5 Required Access
 
-### 1.5.6 Teams Environment – MD Student News
-- Platform for team communication and coordination  
-- Used to share updates with collaborators and stakeholders  
-- Access provided by Nick McLain or Joel Smith  
+Users may need access to the following systems, depending on their role:
 
-### 1.5.7 LiveWhale Events Calendar
-- Platform for publishing and managing events  
-- Requires access to all campus and online calendars (publishing + regular views)  
-- Access provided by Lynn Boak  
-- Events published here appear in MD Student News  
-
-
-## 1.6 Prerequisites
-
-### 1.6.1 Required System Access
-
-- Salesforce (with compliance training)
-- Smartsheet
-- Outlook
-  - Shared inbox
-- SharePoint
+- MD Student News shared Outlook inbox
+- Salesforce Marketing Cloud
+- Smartsheet editorial calendar
+- Smartsheet submission forms
+- Microsoft SharePoint
 - Sitecore
 - LiveWhale
+- Microsoft Teams
 - Publication lists and data extensions
 
-### 1.6.2 Required Inputs & Materials
+Access is provided internally by the appropriate system owner or team lead.
+
+## 1.6 Required Inputs and Materials
+
+Common workflow inputs include:
 
 - Approved submission text
 - Clean, unformatted content
-- Event details (date, time, location, description, contact)
+- Complete event details
+- Approved images or supporting materials
+- Publication dates or scheduling instructions
+- Audience or segmentation requirements, when applicable
 
-### 1.6.3 Required Knowledge
+Event details should include date, time, location, description, sponsoring group or office, and contact information.
+
+## 1.7 Required Knowledge
+
+Before performing MD Student News tasks, users should understand:
 
 - Weekly newsletter schedule
-- IU branding standards
-- Familiarity with MD Student News processes
-- Communications Specialist approval when needed
+- Submission intake process
+- IU branding and editorial standards
+- Required approval steps
+- Accessibility expectations
+- Data governance and privacy requirements
+- Role-specific publishing responsibilities
 
-## 1.7 SMART Outcomes
+## 1.8 Operational Outcomes
 
-### 1.7.1 Ensure timely and accurate submission processing
-- **Specific:** Monitor the shared inbox daily and triage submissions promptly.
-- **Measurable:** Inbox remains cleared of unresolved items by end of each business day.
-- **Relevant:** Ensures timely preparation of newsletter content.
+This guide supports the following outcomes:
 
-### 1.7.2 Maintain compliance with branding, data governance, and publication standards
-- **Specific:** Review all submissions for adherence to IU branding, data governance rules, and communication standards.
-- **Measurable:** Zero compliance-related revisions required post-publication.
-- **Relevant:** Protects institutional integrity and consistency.
+### 1.8.1 Process submissions accurately and on time
 
-### 1.7.3 Ensure all content contributors meet system training and access requirements
-- **Specific:** Confirm Salesforce training, platform permissions, and participation in the Salesforce Community of Practice.
-- **Measurable:** 100% of users meet prerequisites before performing newsletter-related tasks.
+Staff should monitor the shared inbox, triage submissions promptly, and ensure content is routed or prepared according to the established workflow.
 
-### 1.7.3 Maintain an accurate and up-to-date publication calendar
-- **Specific:** Update the editorial calendar weekly and distribute the updated version to stakeholders.
-- **Time-bound:** Updated version sent every Thursday afternoon.
-- **Measurable:** No missed updates in a four-week cycle.
+### 1.8.2 Maintain branding, compliance, and publication standards
 
-### 1.7.4 Ensure accessibility and functionality of all submission forms
-- **Specific:** Validate accessibility and usability of all forms used by contributors and stakeholders.
-- **Measurable:** 100% functionality confirmed through weekly checks.
+Content should follow IU branding, editorial, accessibility, and data governance requirements before publication.
 
-### 1.7.5 Publish only verified and approved events
-- **Specific:** Confirm that all events come from recognized IUSM student groups or offices and include complete details.
-- **Measurable:** 100% accuracy before publication.
+### 1.8.3 Confirm training and access requirements
 
-### 1.7.6 Deliver accurate, segmented, and on-schedule newsletters
-- **Specific:** Prepare, review, segment, and schedule the newsletter according to established workflow standards.
-- **Measurable:** 100% on-time delivery with accurate audience segmentation.
+Users should complete required training and receive appropriate platform permissions before performing production tasks.
 
+### 1.8.4 Maintain the editorial calendar
 
-## 1.8 Revision History
+The editorial calendar should be updated regularly to support planning, visibility, and timely publication.
+
+### 1.8.5 Verify submission forms
+
+Submission forms should be checked periodically to confirm they remain accessible, functional, and routed correctly.
+
+### 1.8.6 Publish verified and approved events
+
+Events should be reviewed for completeness, accuracy, source validity, and publication readiness before inclusion in MD Student News.
+
+### 1.8.7 Deliver accurate and on-schedule newsletters
+
+Newsletter content should be prepared, reviewed, segmented, tested, and scheduled according to the established publishing workflow.
+
+## 1.9 Revision History
 
 | Version | Date | Description | Author |
-|--------|-------|-------------|--------|
+|---|---|---|---|
 | 1.0 | 12/05/2025 | Initial release | Joel R. Smith |
-| 2.0 | 12/12/2025 | Reorganized Intro | Joel R. Smith|
+| 2.0 | 12/12/2025 | Reorganized introduction | Joel R. Smith |
