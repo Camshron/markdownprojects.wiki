@@ -15,131 +15,87 @@
 
 ---
 
-## 📘 Purpose of This Documentation
+# MD Student News Operational Guide
 
-The MD Student News Operational Guide was created to:
+The **MD Student News Operational Guide** is a structured documentation set for managing newsletter, web, event, and editorial workflows supporting MD Student News communications at Indiana University School of Medicine.
 
-- Standardize publishing workflows across communications staff  
-- Ensure consistent application of IU branding and editorial standards  
-- Provide clear step-by-step procedures for all tools involved  
-- Support new staff through comprehensive onboarding documentation  
-- Reduce operational bottlenecks and maintain quality during staff transitions  
-- Preserve institutional knowledge across multiple systems and responsibilities  
+This guide demonstrates how operational knowledge, publishing procedures, platform access requirements, and editorial standards can be organized into a clear, maintainable documentation system.
 
-This guide is intended to serve as the **authoritative reference** for all MD Student News processes.
+## Documentation Purpose
 
----
+This guide was created to:
 
-## 👥 Intended Audience
+- Standardize MD Student News publishing workflows
+- Support consistent use of IU branding and editorial standards
+- Document procedures across multiple communications platforms
+- Preserve institutional knowledge during staff transitions
+- Support onboarding and cross-training for communications staff
 
-This documentation is designed for:
+The guide serves as the central reference for MD Student News processes.
 
-- Communications Specialists  
-- Curriculum Data Coordinators  
-- Multimedia Specialists  
-- Interns or student workers assisting communications
-- Anyone cross-trained to support MD Student News operations  
+## Documentation Contents
 
-No prior experience with the described platforms is required but it is helpful
+The documentation is organized into modular sections:
 
----
+1. Introduction & Governance
+2. Branding and Communications Standards
+3. System Access and Compliance Requirements
+4. Newsletter Publishing
+5. Editorial Calendar Management
+6. Content Intake & Email Workflow
+7. Web Publishing
+8. Supplemental Web Publishing
+9. Event Publishing
+10. Roles & Responsibilities
+11. Appendices
 
-## 📚 Documentation Overview
+Each section is maintained separately for easier navigation, editing, updating, and reuse.
 
-The operational guide consists of the following core sections:
+## Tools and Platforms Covered
 
-1. **Introduction & Governance**  
-2. **Branding and Communications Standards**  
-3. **System Access and Compliance Requirements**  
-4. **Newsletter Publishing (Salesforce Marketing Cloud)**  
-5. **Editorial Calendar Management (Smartsheet)**  
-6. **Content Intake & Email Workflow (Outlook)**  
-7. **Web Publishing (SharePoint)**  
-8. **Supplemental Web Publishing (Sitecore)**  
-9. **Event Publishing (LiveWhale)**  
-10. **Roles & Responsibilities**  
-11. **Appendices** (Glossary, metadata references, templates, revision log)
+This guide documents workflows involving:
 
-Each section lives in its own Markdown file for clarity and modular navigation.
+- Salesforce Marketing Cloud
+- Microsoft SharePoint
+- Smartsheet
+- Outlook
+- LiveWhale
+- Sitecore
+- Microsoft Teams
+- Markdown-based documentation
 
----
+These tools support newsletter production, content intake, editorial planning, web publishing, event promotion, and team coordination.
 
-## 🧭 How to Navigate This Repository
+## Intended Users
 
-This documentation is designed for GitHub-friendly navigation. You can:
+This documentation is designed for communications staff, curriculum data coordinators, multimedia specialists, interns, student workers, and cross-trained team members who support MD Student News operations.
 
-- Browse source `.md` files in this repository  
-- Use the **GitHub Wiki** for a structured sidebar navigation experience  
-- Search across the repository for specific workflows or terms  
-- Copy procedures directly into internal training materials if needed  
-
-Each file is labeled for easy identification (e.g., `04-Newsletter-Publishing.md`).
-
----
-
-## 🛠️ Tools, Systems, and Platforms Covered
-
-This documentation demonstrates operational proficiency with:
-
-- **Salesforce Marketing Cloud** (Email Studio, Data Extensions)  
-- **Microsoft SharePoint** (News posts, metadata, scheduling)  
-- **Smartsheet** (Editorial calendar, publishing workflow)  
-- **Outlook** (Intake management, submission handling)  
-- **LiveWhale** (Event publishing)  
-- **Sitecore** (Legacy CMS publishing)  
-- **Microsoft Teams** (Stakeholder communications)  
-- **Markdown & GitHub** (Technical documentation formatting and version control)
-
-These tools are widely used across enterprise and higher education environments.
-
----
-
-## ✍️ About the Author
+## About the Author
 
 **Joel R. Smith**  
 Technical Writer | Curriculum Data Coordinator
 
-I specialize in:
+I specialize in operational workflow documentation, multi-platform publishing processes, knowledge base development, higher education communications, standard operating procedures, and technical writing using Markdown and structured documentation practices.
 
-- Operational workflow documentation  
-- Multi-platform publishing processes  
-- Knowledge base development  
-- Higher education communications  
-- Standard operating procedures (SOPs)  
-- Technical writing using GitHub, Markdown, and modern documentation tools  
+This guide serves as an example of my ability to build clear, maintainable documentation systems for enterprise and higher education environments.
 
-This repository serves as an example of my ability to build complete, structured documentation systems suitable for enterprise environments.
+## Contributors
 
---- 
-## 🤝Contributors
-
-**Nick McLain**
+**Nick McLain**  
 Communications Specialist
 
----
+## Maintenance
 
-## 🔄 Maintenance & Updates
+This guide is reviewed annually or when workflows change.
 
-This guide is reviewed and updated as workflows evolve.
+- **Owner:** Communications Specialist
+- **Technical Documentation:** Joel R. Smith
+- **Version:** 2.0
 
-- **Owner:** Joel R. Smith  
-- **Review Cycle:** Annual or as needed  
-- **Version:** 1.0  
+Authorized contributors may suggest updates through the team’s standard review and approval process.
 
-Contributions from authorized team members are welcome through standard GitHub pull requests or issue submissions.
+## License
 
----
+This documentation is provided for reference and portfolio use.
 
-## 📄 License
-
-This documentation is provided for reference and portfolio use.  
 All institutional names and properties remain the intellectual property of Indiana University.
-
----
-
-## 📬 Contact
-
-For questions about this documentation, workflow design, or technical writing services, please contact:
-
-**Joel R. Smith**  
-_Email: [jsmith@fcband@gmail.com](jsmithfcband@gmail.com)_
