@@ -13,13 +13,6 @@
 ![VS Code](https://img.shields.io/badge/Editor-VS_Code-purple)
 ![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black)
 
-
-
-
-This repository documents a structured approach to operational documentation and knowledge management, with real-world implementations. The guide outlines the procedures, standards, and publishing workflows used to produce weekly newsletters, event communications, and web content across multiple platforms.
-
-This documentation is structured to support onboarding, cross-training, and long-term continuity of communications operations.
-
 ---
 
 ## 📘 Purpose of This Documentation
