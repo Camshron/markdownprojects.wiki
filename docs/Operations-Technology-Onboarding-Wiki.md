@@ -126,7 +126,7 @@ If the employee still does not have access after setup, contact: [htshelp@iu.edu
 
 #### 5.1 Access Telecom Services Request
 
-1. **Navigate** to the Telecom Services Request portal.
+1. **Navigate** to the [Telecom Services Request portal](https://uits.iu.edu/services/wifi-and-networks/telecommunications/index.html).
 2. **Click** Internal Services Requests.
 3. **Select** Internal to IU.
 
@@ -153,17 +153,12 @@ Fill out the service request with the following values:
 #### 5.4 Complete the 911 Acknowledgement
 
 1. Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
-2. Confirm the 911 Acknowledgement has been completed.
+2. Wait for the Telecom group to confirm that the 911 Acknowledgement has been completed.
 
-> [!Important]
-> The phone number is not assigned or provided until the 911 Acknowledgement form is completed.
+#### 5.5 Confirm Activation and Share the Phone Number
 
-#### 5.5 Receive and Share the Phone Number
-
-1. CAITS will notify you once the new phone number has been assigned.
-2. Send the assigned phone number to the employee.
-
-#### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#phone-number-assignment)
+1. Wait for CAITS or the Telecom group to confirm that phone access has been activated.
+2. Once phone access has been activated, send the assigned phone number to the employee.
 
  
 
