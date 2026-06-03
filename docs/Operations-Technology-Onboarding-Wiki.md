@@ -1,4 +1,4 @@
-## New Employee Workspace Setup
+# New Employee Workspace Setup
 
 ---
 
@@ -23,118 +23,147 @@ To document the step-by-step process for setting up a new employee’s workspace
 | **Onboarding** | The process of integrating a new employee into the organization. |
 | **Service Tag (S/T)** | An alphanumeric code used to determine laptop warranty expiration. |
 
+
 ---
 
-# **Procedure**
+## Procedure
 
-## **1. Setting Up a New Employee Workspace**
+### 1. Setting Up a New Employee Workspace
 
-### 1.1 **Prepare Office Space**
+#### 1.1 Prepare Office Space
+
 Ensure the following equipment is available and functional in the new employee’s workspace:
 
-- Two monitors  
-- Docking station  
-- Mouse and keyboard  
-- Web camera  
-- Speaker  
+- Two monitors
+- Docking station
+- Mouse and keyboard
+- Web camera
+- Speaker
 
-### 1.2 **Device Connectivity Check**
-- Verify that all devices are connected and operational.  
+#### 1.2 Check Device Connectivity
+
+- Verify that all devices are connected and operational.
 - Test monitors, docking station, webcam, keyboard/mouse, and audio output.
 
 #### [View The Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#page-onboarding---workspace-preparation)
 ---
 
-## **2. Assign a Computer to the New Employee**
+### 2. Assigning a Computer to the New Employee
 
-### 2.1 **Cleaning the Device**
+#### 2.1 Clean the Device
+
 Before assigning a laptop:
 
-- Wipe the laptop with a microfiber cloth that is slightly damp (wrung out thoroughly).  
+- Wipe the laptop with a microfiber cloth that is slightly damp and wrung out thoroughly.
 - A Clorox wipe may be used **on the keyboard only**, not the screen.
 
-### 2.2 **Confirm Equipment Information**
-1. Verify the **HTS number** with the employee (red label).  
+#### 2.2 Confirm Equipment Information
+
+1. Verify the **HTS number** with the employee. This is the red label.
 2. Confirm the **Service Tag (S/T)**.
 
-### 2.3 **Update Lifecycle Tracking**
-- Enter and confirm the employee and laptop information in the internal [Lifecycle Tracking Guide](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1).  
+#### 2.3 Update Lifecycle Tracking
+
+- Enter and confirm the employee and laptop information in the internal [Lifecycle Tracking Guide](https://app.smartsheet.com/sheets/9qxxw4pg32x8G7m6Xhc9pxJ7Vm95MX74v2vGwfV1).
 - This guide tracks when each employee’s laptop is due for life-cycling.
-- HTS has a [Lifecycle Dashboard](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth) but it does not alert us when a lifecycle is due.
+- HTS has a [Lifecycle Dashboard](https://tableau.bi.iu.edu/#/site/prd/views/HTSAssetInventory/Summary?:iid=1&:redirect=auth), but it does not alert us when a lifecycle is due.
 
 #### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#computer-assignment)
 ---
 
-## **3. Assisting New Employees with Initial Log-In**
+### 3. Assisting New Employees with Initial Login
 
-### 3.1 **Connect Laptop to Eduroam**
-1. Select the Wi-Fi icon (bottom right of screen).  
-2. Choose **Eduroam**.  
-3. Log in using:  
-   - **Username:** full IU email address  
-   - **Password:** employee’s IU passphrase  
-4. Return to the Windows login screen.  
-5. Log in using the employee’s **IU username (without domain)** and password.
+#### 3.1 Connect Laptop to Eduroam
 
-### 3.2 **Verification**
+1. Select the Wi-Fi icon in the bottom right of the screen.
+2. Choose **Eduroam**.
+3. Log in using:
+   - **Username:** Full IU email address
+   - **Password:** Employee’s IU passphrase
+4. Return to the Windows login screen.
+5. Log in using the employee’s **IU username without the domain** and password.
+
+#### 3.2 Verify Login
+
 - Ensure the employee successfully signs into their laptop.
 
-### 3.3
-1. If login does not work retry the above steps.
-2. If login doesn't work after a second try, escalate to IT.
+#### 3.3 Troubleshoot Login Issues
 
-### 3.4 
-1.  If the laptop is brand new and has never been used by another person, it may need to be registered with DHCP an Unregistered device should automatically go to the registration page once you have logged in.
+1. If login does not work, retry the steps above.
+2. If login does not work after a second try, escalate to IT.
+
+#### 3.4 Register a New Laptop with DHCP
+
+If the laptop is brand new and has never been used by another person, it may need to be registered with DHCP. An unregistered device should automatically go to the registration page once you have logged in.
 
 #### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#page-onboarding---initial-login)
 ---
 
-## **4. Granting Printer Access**
+### 4. Granting Printer Access
 
-1. Confirm the employee is connected to Eduroam or a wired IU network.  
-2. Restart or log off/on and check if the printer appears.  
-3. In File Explorer, paste the following UNC path and press Enter: 
-> \\universal.print.iu.edu\Universal_IU_Print
-4. If nothing appears:
+#### 4.1 Confirm Network Connection
+
+1. Confirm the employee is connected to Eduroam or a wired IU network.
+2. Restart or log off and log back on, then check if the printer appears.
+
+#### 4.2 Add the Universal Print Queue
+
+1. In File Explorer, paste the following UNC path and press Enter:
+
+   ```text
+   \\universal.print.iu.edu\Universal_IU_Print
+2. If nothing appears:
     - Open **Software Center** (search “Software Center”).
     - Search for and install **IU Universal Print Queue**.
     - Repeat Step 3.
 
-### 4.1 If Access Still Fails
+### 4.3 If Access Still Fails
 If the employee still does not have access after setup, contact: [htshelp@iu.edu](htselp@iu.edu)
 
 #### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#-printer-access)
 ---
-## 5. Assigning a Phone Number
+### 5. Assigning a Phone Number
 
-### 5.1 Access Telecom Services Request
+#### 5.1 Access Telecom Services Request
+
 1. **Navigate** to the Telecom Services Request portal.
 2. **Click** Internal Services Requests.
 3. **Select** Internal to IU.
 
-### 5.2 Initiate a Teams Call Service Request
+#### 5.2 Initiate a Teams Call Service Request
+
 Fill out the service request with the following values:
+
 | **Field** | **Entry** |
-|-------|-------|
+|-----------|-----------|
 | **Submitted For:** | Another User |
 | **Account Number** | 1280098 |
 | **Campus** | IN-Indianapolis |
 | **New number needed?** | Yes |
-| **Equipment** | No-we just use headsets|
+| **Equipment** | No — we just use headsets |
 | **USB Type** | Only needed if requesting phone |
-| **Equipment Deliver** | Only needed if requesting phone |
-| **Details** | Include building and office/cubicle number|
+| **Equipment Delivery** | Only needed if requesting phone |
+| **Details** | Include building and office/cubicle number |
+
+#### 5.3 Submit the Request
 
 1. **Click** Submit.
+2. CAITS will follow up with the 911 Acknowledgement requirement.
 
-2. **Phone Number Assignment & 911 Acknowledgement**
-   - CAITS will notify you once the new phone number has been assigned.
-        - Send the assigned phone number to the employee.
-        - Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
+#### 5.4 Complete the 911 Acknowledgement
+
+1. Instruct the employee to complete the [911 Acknowledgement](https://iunetworks-fireform.eas.iu.edu/online/form/authen/e911) form.
+2. Confirm the 911 Acknowledgement has been completed.
 
 > [!Important]
-> Phone activation is **delayed until the 911 Acknowledgement form is completed**.
+> The phone number is not assigned or provided until the 911 Acknowledgement form is completed.
 
-#### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#-printer-access)
+#### 5.5 Receive and Share the Phone Number
+
+1. CAITS will notify you once the new phone number has been assigned.
+2. Send the assigned phone number to the employee.
+
+#### [View the Workflow](https://github.com/Camshron/markdownprojects/wiki/Onboarding-Chart#phone-number-assignment)
+
  
 
