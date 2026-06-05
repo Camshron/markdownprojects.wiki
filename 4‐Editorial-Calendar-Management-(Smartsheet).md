@@ -67,7 +67,7 @@ See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownproje
   
   flowchart TD
   Start([Start])
-  Enter[Enter new item]
+  Enter[/Enter new item/]
   Title[Add title]
   Type[Select submission type]
   Phase[Assign phase]
@@ -75,36 +75,36 @@ See [Releasing the Editorial Calendar](https://github.com/Camshron/markdownproje
   Contact[Add contact]
   PubDate[Set publication date]
 
-  LinkSharePoint[Link SharePoint article]
+  LinkSharePoint[[Link SharePoint article]]
   RC[Right click cell]
   Hyperlink[Select Hyperlink]
-  Paste[Paste URL]
+  Paste[/Paste URL/]
 
   RepeatDecision{Repeat submission?}
   AddRepeat[Add repeat date]
   CopyFuture[Copy submission into future Outlook folder]
   CreateCal[Create future calendar entry]
 
-  EventTracking[Event tracking]
+  EventTracking{{Event tracking}}
   UseDate[Use Date and Event Date fields appropriately]
 
   StatusUpdate[Update status text]
-  Statuses[Statuses - Pending Entry, On Events, On SharePoint, On Sitecore, On Hold]
+  
 
-  ShareBudget[Share editorial budget]
+  ShareBudget{{Share editorial budget}}
   SB1[Open report and click paper symbol]
   SB2[Switch Read Only Full to ON and set access to Anyone with link]
-  SB3[Copy shareable link]
+  SB3[/Copy shareable link/]
   SB4[Post in Teams with dates and link]
 
-  Outcome[Outcome - clear planning, accurate publication, stakeholder communication]
+  Outcome([Outcome - clear planning, accurate publication, stakeholder communication])
   End([End])
 
   Start --> Enter --> Title --> Type --> Phase --> Campus --> Contact --> PubDate --> LinkSharePoint
   LinkSharePoint --> RC --> Hyperlink --> Paste --> RepeatDecision
   RepeatDecision -->|Yes| AddRepeat --> CopyFuture --> CreateCal --> EventTracking
   RepeatDecision -->|No| EventTracking
-  EventTracking --> UseDate --> StatusUpdate --> Statuses --> ShareBudget
+  EventTracking --> UseDate --> StatusUpdate --> ShareBudget
   ShareBudget --> SB1 --> SB2 --> SB3 --> SB4 --> Outcome --> End
 
 
