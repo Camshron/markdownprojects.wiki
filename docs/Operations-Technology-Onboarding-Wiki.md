@@ -160,7 +160,7 @@ Fill out the service request with the following values:
 1. Wait for CAITS or the Telecom group to confirm that phone access has been activated.
 2. Once phone access has been activated, send the assigned phone number to the employee.
  
-### 6 Create a Standard Signature Line for Emails.
+### 6. Create a Standard Signature Line for Emails.
 
 1. Open up the Signature Line Generator App.
 2. Add employee's first and last name, title, department (MSE), and phone number
