@@ -1,6 +1,4 @@
-Welcome to my Markdown Projects Wiki!
-
-This Wiki contains all of the tutorial documents that I have created.
+Welcome to my Process/Technical Documentation Wiki
 
 <!-- Platforms / Systems (Blue) -->
 ![Salesforce Marketing Cloud](https://img.shields.io/badge/Applications-Salesforce_Marketing_Cloud-3498db)
