@@ -16,7 +16,7 @@ Email Studio
 
 1. **Open** newsletter draft.
 2. **Insert** content from editorial calendar.
-  - Content should only be copied from a plain text editor, then pasted with control-shift-v
+- Content should only be copied from a plain text editor, then pasted with control-shift-v
 3. **Ensure** formatting consistency.
 4. Make sure that the font type is Arial and the size is 16 for all body text.
 5. **Save** changes frequently.
@@ -32,6 +32,7 @@ MD Student News Stakeholders
 ### Procedure
 
 - **Use** Commercial template  
+  - C-Medical Student Education - IU School of Medicine (mdsnews)
 - **Insert** all content  
 - **Schedule** for Monday at 5:30 PM ET  
 
@@ -56,14 +57,16 @@ MD Student News Stakeholders
 
 1. **Open** stakeholder version  
 2. **Remove** unrelated items  
-3. **Apply** Transactional template  
+3. **Apply** Commercial template 
+- C-Medical Student Education - IU School of Medicine (mdsnews)
 4. **Select** correct Data Extension  
 5. **Schedule** at 5:30 PM ET  
 
 ## 3.6 Weekly Events Newsletter
 
 1. **Send** Tuesdays at 3:00 PM ET  
-2. **Use** Commercial template  
+2. **Use** Commercial template
+- C-Medical Student Education - IU School of Medicine (mdsnews)  
 3. **Publication List: Student Events  
 
 ## 3.7 Pre-Delivery Review
