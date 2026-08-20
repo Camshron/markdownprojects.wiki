@@ -88,7 +88,6 @@ Ensures MD Student News is accurate, segmented correctly, and delivered on sched
 ```mermaid
 
 flowchart TD
-  flowchart TD
   Start([Start])
   A[Open newsletter draft]
   B[Add editorial calendar content]
