@@ -100,14 +100,7 @@ flowchart TD
   V1_steps[Commercial template<br/>All content<br/>Send Mon 5:30 pm ET<br/>Stakeholder data extensions]
 
   V2[Phase-specific]
-  V2_steps[Copy stakeholder version<br/>Remove unrelated items<br/>Use Transactional template<br/>Select phase data extension<br/>Send 5:30 pm ET]
-  V2_path[Example path:<br/>IN-MED > MD Student News Events ><br/>AY 2025-2026 > Phase/LOA groups]
-
-  V3[LOA]
-  V3_steps[Copy stakeholder version<br/>Include LOA items<br/>Apply correct template & data extension]
-
-  V4[Student transactional]
-  V4_steps[Use Transactional template]
+  V2_steps[Copy stakeholder version<br/>Remove unrelated items<br/>Select phase data extension<br/>Send 5:30 pm ET]
 
   W[Weekly Events Newsletter]
   W_steps[Send Tue 3 pm ET<br/>Commercial template<br/>Student Events publication list]
@@ -121,17 +114,6 @@ flowchart TD
 
   Outcome[Accurate, segmented & on-time delivery]
   End([End])
-
-  Start --> A --> B --> C --> D --> E --> E1
-  E1 -->|Stakeholders| V1 --> V1_steps --> Q
-  E1 -->|Phase-specific| V2 --> V2_steps --> V2_path --> Q
-  E1 -->|LOA| V3 --> V3_steps --> Q
-  E1 -->|Transactional| V4 --> V4_steps --> Q
-  D --> W --> W_steps --> Q
-  Q --> Q_checks --> G
-  G -->|Yes| G_yes --> Outcome --> End
-  G -->|No| G_no --> D
-
 
 
 
