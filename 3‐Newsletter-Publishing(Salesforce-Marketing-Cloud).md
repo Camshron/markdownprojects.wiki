@@ -88,30 +88,39 @@ Ensures MD Student News is accurate, segmented correctly, and delivered on sched
 ```mermaid
 
 flowchart TD
+  flowchart TD
   Start([Start])
   A[Open newsletter draft]
-  B[Insert content from editorial calendar]
-  C[Ensure formatting consistency]
-  D[Save changes frequently]
-  E[Create required versions: Stakeholders, Phase-specific, LOA, Transactional template for students]
-  E1{Which version to prepare?}
-  V1[Stakeholders version]
-  V1_steps[Use Commercial template, Insert all content, Schedule Monday at 5:30 PM ET, Data Extensions: Publication List, MD Student News Stakeholders]
-  V2[Phase-specific version]
-  V2_steps[Start from stakeholder version, Remove unrelated items, Apply Transactional template, Select correct Data Extension path, Schedule at 5:30 PM ET]
-  V2_path[Data Extension path example: IN-MED > MD Student News Events > AY 2025-2026 > P1Y1 P1Y2 P2 P3 LOAs]
-  V3[LOA version]
-  V3_steps[Create from stakeholder version, Include LOA items, Apply appropriate template and data extension]
-  V4[Transactional/Student communications]
-  V4_steps[Use Transactional template, Ensure student transactional template applied]
-  W[Weekly Events Newsletter setup]
-  W_steps[Sent Tuesdays at 3:00 PM ET, Uses Commercial template, Publication List: Student Events]
-  Q[Pre-delivery review checklist]
-  Q_checks[Confirm correct template, Confirm correct publication list, Verify working links, No missing content, Dates correct, Spelling and grammar clean]
-  G{Pre-delivery checks pass?}
-  G_yes[Proceed to publish and send]
-  G_no[Fix issues and repeat pre-delivery review]
-  Outcome[Outcome: MD Student News is accurate, segmented correctly, and delivered on schedule]
+  B[Add editorial calendar content]
+  C[Check formatting]
+  D[Save regularly]
+  E[Create newsletter versions]
+  E1{Which version?}
+
+  V1[Stakeholders]
+  V1_steps[Commercial template<br/>All content<br/>Send Mon 5:30 pm ET<br/>Stakeholder data extensions]
+
+  V2[Phase-specific]
+  V2_steps[Copy stakeholder version<br/>Remove unrelated items<br/>Use Transactional template<br/>Select phase data extension<br/>Send 5:30 pm ET]
+  V2_path[Example path:<br/>IN-MED > MD Student News Events ><br/>AY 2025-2026 > Phase/LOA groups]
+
+  V3[LOA]
+  V3_steps[Copy stakeholder version<br/>Include LOA items<br/>Apply correct template & data extension]
+
+  V4[Student transactional]
+  V4_steps[Use Transactional template]
+
+  W[Weekly Events Newsletter]
+  W_steps[Send Tue 3 pm ET<br/>Commercial template<br/>Student Events publication list]
+
+  Q[Pre-delivery review]
+  Q_checks[Template<br/>Publication list<br/>Links<br/>Content<br/>Dates<br/>Spelling & grammar]
+
+  G{Checks pass?}
+  G_yes[Publish & send]
+  G_no[Fix issues & recheck]
+
+  Outcome[Accurate, segmented & on-time delivery]
   End([End])
 
   Start --> A --> B --> C --> D --> E --> E1
