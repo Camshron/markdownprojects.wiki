@@ -118,8 +118,6 @@ flowchart TD
 Start --> A --> B --> C --> D --> E --> E1
   E1 -->|Stakeholders| V1 --> V1_steps --> Q
   E1 -->|Phase-specific| V2 --> V2_steps --> V2_path --> Q
-  E1 -->|LOA| V3 --> V3_steps --> Q
-  E1 -->|Transactional| V4 --> V4_steps --> Q
   D --> W --> W_steps --> Q
   Q --> Q_checks --> G
   G -->|Yes| G_yes --> Outcome --> End
