@@ -137,7 +137,6 @@ Fill out the service request with the following values:
 | **Field** | **Entry** |
 |-----------|-----------|
 | **Submitted For:** | Another User |
-| **Account Number** | 1280098 |
 | **Campus** | IN-Indianapolis |
 | **New number needed?** | Yes |
 | **Equipment** | No — we just use headsets |
