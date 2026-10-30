@@ -32,7 +32,7 @@ MD Student News Stakeholders
 ### Procedure
 
 - **Use** Commercial template  
-   - C-Medical Student Education - IU School of Medicine (mdsnews)
+   - T-Medical Student Education - IU School of Medicine (mdsnews)
 - **Insert** all content  
 - **Schedule** for Monday at 5:30 PM ET  
 
