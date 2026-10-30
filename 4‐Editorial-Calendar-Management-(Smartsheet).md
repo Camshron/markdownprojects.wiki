@@ -11,9 +11,9 @@
 
 - All Phases  
 - P1Y1 {Class Year}  
-- P1Y2<Class Year>    
-- Phase<Class Year>  
-- Phase<Class Year>  
+- P1Y2 {Class Year}   
+- Phase {Class Year}  
+- Phase {Class Year}  
 
 ## 4.3 Entering New Items
 
