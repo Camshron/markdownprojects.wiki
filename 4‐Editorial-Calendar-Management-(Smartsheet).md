@@ -10,10 +10,10 @@
 ## 4.2 Phase Assignments
 
 - All Phases  
-- P1Y1  
-- P1Y2  
-- Phase 2  
-- Phase 3  
+- P1Y1<Class Year>  
+- P1Y2<Class Year>    
+- Phase<Class Year>  
+- Phase<Class Year>  
 
 ## 4.3 Entering New Items
 
