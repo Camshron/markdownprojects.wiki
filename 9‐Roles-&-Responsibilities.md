@@ -21,7 +21,8 @@
 ## 9.3 Multimedia Specialist
 
 - Provides images and visual content  
-- Ensures media accessibility and brand alignment  
+- Ensures media accessibility and brand alignment 
+- Provides additional editing support 
 
 ## 9.4 Stakeholders
 
