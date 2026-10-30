@@ -19,7 +19,10 @@ Email Studio
    - Content should only be copied from a plain text editor, then pasted with control-shift-v
 3. **Ensure** formatting consistency.
 4. Make sure that the font type is Arial and the size is 16 for all body text.
-5. **Save** changes frequently.
+5. Images should be 1x1(150px by 150 px).
+   - Add URL to images
+6. **Make sure** URL in CTA matches URL in image. 
+7. **Save** changes frequently.
 
 ## 3.4 Stakeholders Version
 
@@ -31,7 +34,7 @@ MD Student News Stakeholders
 
 ### Procedure
 
-- **Use** Commercial template  
+- **Use** Transactional template  
    - T-Medical Student Education - IU School of Medicine (mdsnews)
 - **Insert** all content  
 - **Schedule** for Monday at 5:30 PM ET  
@@ -44,11 +47,11 @@ MD Student News Stakeholders
 └─IN-MED
     └─MD Student News Events
        └─AY 2025-2026  
-          |P1Y1_Class of 2029_0725
-          |P1Y2_Class of 2028
-          |P2_Class of 2027
-          |P3_Class of 2026
-          |LOAs_0825  
+          |P1Y1_Class of 2030
+          |P1Y2_Class of 2029
+          |P2_Class of 2028
+          |P3_Class of 2027
+           
 
 ```
 
